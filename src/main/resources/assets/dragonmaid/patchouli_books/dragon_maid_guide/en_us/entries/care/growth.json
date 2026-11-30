@@ -1,0 +1,31 @@
+{
+  "name": "Raising a Dragon",
+  "icon": "iceandfire:dragon_meal",
+  "category": "dragonmaid:care",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Feeding Your Dragon",
+      "text": "Both forms share health, hunger, and age. Bring food for the journey. Growth pauses while injured; $(l:dragonmaid:care/injury)healing comes first$(/l).",
+      "item": "iceandfire:dragon_meal",
+      "link_recipe": false
+    },
+    {
+      "type": "dragonmaid:illustration_scene",
+      "image": "dragonmaid:textures/gui/book/illustrations/scene_08_feeding.png",
+      "text": "A bite to eat, then on we go."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Shedding Scales",
+      "text": "After maturity, further growth can shed scales of the dragon's own color, naturally or from ordinary dragon meal, in either form. The default maturity threshold is 125 days.$(br2)Scales enter its pack first; excess drops on the ground. Global settings control maturity age, scale count and chance."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dragonmaid:wild_dragon_trial_bait",
+      "link_recipe": false,
+      "text": "Use Buckthorn Dragon Meal on a stage I–IV wild dragon to feed it by hand.$(br2)Sneak and use it on the ground to set it down. Nearby wild dragons will follow the scent and eat it."
+    }
+  ]
+}

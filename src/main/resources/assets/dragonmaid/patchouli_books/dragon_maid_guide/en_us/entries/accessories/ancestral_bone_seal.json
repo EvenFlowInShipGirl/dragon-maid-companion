@@ -1,0 +1,39 @@
+{
+  "name": "Ancestral Bone Seal",
+  "icon": "dragonmaid:ancestral_bone_seal",
+  "category": "dragonmaid:accessories",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "dragonmaid:ancestral_bone_seal",
+      "title": "Ancestral Bone Seal",
+      "link_recipe": false,
+      "text": "A dragon’s skull holds some of the strength it had in life. Bring the skull and the Ancestral Bone Seal to an anvil, and your companion can carry that strength with them. They can wear the seal in either dragon or human form."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Crafting",
+      "recipe": "dragonmaid:ancestral_bone_seal",
+      "text": ""
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Three Kinds of Dragon Skull",
+      "text": "Each skull strengthens the breath of its own kind and helps your companion withstand attacks from dragons of that kind. Each also passes on a different gift.$(br)Fire dragon skulls strengthen melee attacks and help your companion deal more damage to ice dragons."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ice dragon skulls toughen your companion’s scales and give them an edge against fire dragons.$(br)Lightning dragon skulls help your companion recover sooner after using their breath and deal more damage to both fire and ice dragons.$(br2)Skulls from older dragons grant stronger bonuses. The cost matches the dragon’s growth stage, from one level for stage I to five for stage V. Hold Shift to see the bonuses already in the seal."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Before You Reforge the Seal",
+      "text": "If you have dragon skulls you mean to use, now is the time. When you craft Echoes of the Living, it keeps every dragon skull bonus, but from then on it accepts only beast skulls to awaken imprints."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Once it becomes the Stone of the Final Mark, you can temper it with dragon skulls again and keep awakening beast imprints as well."
+    }
+  ]
+}

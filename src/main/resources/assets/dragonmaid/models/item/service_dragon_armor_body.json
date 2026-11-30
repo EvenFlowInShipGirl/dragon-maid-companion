@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dragonmaid:item/service_dragon_armor_body_dye",
+    "layer1": "dragonmaid:item/service_dragon_armor_body_trim"
+  }
+}

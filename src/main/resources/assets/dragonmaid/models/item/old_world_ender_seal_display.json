@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:item/generated",
+  "display": {
+    "gui": {
+      "translation": [0.381, 0, 0],
+      "scale": [1.5238, 1.5238, 1]
+    }
+  }
+}

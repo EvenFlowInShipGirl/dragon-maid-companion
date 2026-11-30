@@ -1,0 +1,46 @@
+{
+  "type": "dragonmaid:living_bone_seal",
+  "category": "equipment",
+  "pattern": [
+    "ABC",
+    "DSE",
+    "FGH"
+  ],
+  "key": {
+    "A": {
+      "item": "iceandfire:amphithere_feather"
+    },
+    "B": [
+      {
+        "item": "iceandfire:hippogryph_egg"
+      },
+      {
+        "item": "iceandfire:hippogryph_talon"
+      }
+    ],
+    "C": {
+      "item": "iceandfire:stymphalian_bird_feather"
+    },
+    "D": {
+      "item": "iceandfire:cyclops_eye"
+    },
+    "S": {
+      "item": "dragonmaid:ancestral_bone_seal"
+    },
+    "E": {
+      "item": "iceandfire:cockatrice_eye"
+    },
+    "F": {
+      "item": "iceandfire:troll_tusk"
+    },
+    "G": {
+      "item": "iceandfire:hydra_fang"
+    },
+    "H": {
+      "item": "iceandfire:sea_serpent_fang"
+    }
+  },
+  "result": {
+    "item": "dragonmaid:living_bone_seal"
+  }
+}

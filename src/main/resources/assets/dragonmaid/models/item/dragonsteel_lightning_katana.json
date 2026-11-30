@@ -1,0 +1,6 @@
+{
+  "parent": "dragonmaid:item/dragonsteel_katana_handheld",
+  "textures": {
+    "layer0": "dragonmaid:item/dragonsteel_lightning_katana"
+  }
+}

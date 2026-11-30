@@ -1,0 +1,27 @@
+{
+  "name": "护佑纹章",
+  "icon": "dragonmaid:warding_emblem",
+  "category": "dragonmaid:accessories",
+  "sortnum": 2,
+  "advancement": "dragonmaid:book/warding_emblem",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "铁铸的纹章",
+      "item": "dragonmaid:warding_emblem",
+      "link_recipe": false,
+      "text": "护佑纹章为幼龙补足护甲。伙伴长大后，纹章会把部分护甲转为护甲韧性，让它更能扛住重击。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "纹章的合成",
+      "recipe": "dragonmaid:warding_emblem",
+      "text": "在工作台中央放命名牌，上、下、左、右各放一个铁块，四角留空。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "随成长变化",
+      "text": "一、二阶：4 点护甲$(br)三阶：3 点护甲、1 点韧性$(br)四阶：2 点护甲、2 点韧性$(br)五阶：1 点护甲、3 点韧性$(br2)按伙伴的真实生长阶段计算。龙形、人形和缩小后的龙形都能生效。"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "item.dragonmaid.dragon_maid_guide",
+  "landing_text": "book.dragonmaid.landing",
+  "subtitle": "book.dragonmaid.subtitle",
+  "version": 41,
+  "use_resource_pack": true,
+  "dont_generate_book": true,
+  "custom_book_item": "dragonmaid:dragon_maid_guide",
+  "book_texture": "patchouli:textures/gui/book_red.png",
+  "show_toasts": true,
+  "use_blocky_font": true,
+  "i18n": true,
+  "text_overflow_mode": "resize"
+}

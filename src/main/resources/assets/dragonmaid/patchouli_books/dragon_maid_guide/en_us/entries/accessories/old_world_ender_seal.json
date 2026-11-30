@@ -1,0 +1,52 @@
+{
+  "name": "Stone of the Final Mark",
+  "icon": "dragonmaid:old_world_ender_seal",
+  "category": "dragonmaid:accessories",
+  "sortnum": 22,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I saw the old world, where dragons blotted out the sun.$(br2)I saw the breath of dragons consume the fertile fields."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I saw you wearing the bone seal, listening to the cries of the living rise from a field of bones.$(br2)I saw a dragonslayer carve the final words of the age of dragons with a mortal blade."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The Rite at the Dragon’s Bones",
+      "text": "Wear the Ring of the Seven Curses and seek the remains of a wild stage V dragon. The bones of a wild stage V dragon you come across on your travels will serve. To perform the rite, you must have borne the curses for at least 99.5%% of your time in this world."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Rite Materials",
+      "text": "Hold Echoes of the Living in your main hand and an Evil Stone in your off hand. Right-click the remains without sneaking. The stone is spent, and Echoes of the Living becomes the Stone of the Final Mark.$(br2)This rite requires Enigmatic Legacy and Curios."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lightning strikes the ground around the bones, then strikes you. For a few seconds, more bolts strike farther out. In the Overworld, the storm lasts two minutes."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "A Mortal Blade",
+      "text": "Place the stone in your companion’s accessory slot to give it the original dragon skull bonuses and all awakened imprints.$(br2)To wear it yourself, equip the Ring of the Seven Curses and put the seal in your charm slot."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "When you find another dragon skull, take it to an anvil to temper the seal further. A beast’s skull can still awaken any imprint you have yet to learn.",
+      "title": "Further Tempering"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The dragons of old have recognized you as one worthy of their strength. The power that once fed their breath is yours to wield, as dragons and dragonkin do. What once helped your dragon recover after a breath now quickens your attacks."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mortals and demigods can draw on the power of dragon skulls. Most bonuses carry over in full. Without the claws and scales of dragons and dragonkin, you gain half the extra damage against hostile fire and ice dragons and half the damage reduction against hostile fire, ice, and lightning dragons."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "With default settings, a fully tempered seal grants +30%% ranged damage, +25%% melee damage, and +25%% attack speed. Against a hostile fire or ice dragon, the extra bonus brings ranged damage to +55%% and melee damage to +50%%."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  B",
+    "GB ",
+    "HG "
+  ],
+  "key": {
+    "B": {
+      "item": "iceandfire:dragonsteel_lightning_ingot"
+    },
+    "G": {
+      "item": "iceandfire:wither_shard"
+    },
+    "H": {
+      "item": "iceandfire:witherbone"
+    }
+  },
+  "result": {
+    "item": "dragonmaid:dragonsteel_lightning_jian"
+  }
+}

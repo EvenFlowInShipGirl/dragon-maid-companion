@@ -1,0 +1,6 @@
+{
+  "parent": "dragonmaid:item/old_world_ender_seal_display",
+  "textures": {
+    "layer0": "dragonmaid:item/old_world_ender_seal_echo"
+  }
+}

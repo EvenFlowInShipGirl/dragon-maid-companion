@@ -1,0 +1,14 @@
+// Local recording support only. This source set is never included in the release jar.
+def replayCompat = sourceSets.create('replayRegistryCompat') {
+    java.srcDir 'devtools/replay-registry-compat/src/main/java'
+    resources.srcDir 'devtools/replay-registry-compat/src/main/resources'
+    compileClasspath = sourceSets.main.runtimeClasspath
+    runtimeClasspath = output + sourceSets.main.runtimeClasspath
+}
+tasks.named(replayCompat.compileJavaTaskName, JavaCompile).configure {
+    options.compilerArgs += ['-proc:none']
+}
+minecraft.runs.client {
+    mods { dragonmaid_replay_compat { source replayCompat } }
+    args '--mixin.config', 'dragonmaid-replay-compat.mixins.json'
+}

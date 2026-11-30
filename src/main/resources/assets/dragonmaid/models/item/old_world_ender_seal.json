@@ -1,0 +1,20 @@
+{
+  "parent": "dragonmaid:item/old_world_ender_seal_display",
+  "textures": {
+    "layer0": "dragonmaid:item/old_world_ender_seal"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "dragonmaid:seal_stage": 0.5
+      },
+      "model": "dragonmaid:item/old_world_ender_seal_echo"
+    },
+    {
+      "predicate": {
+        "dragonmaid:seal_stage": 1
+      },
+      "model": "dragonmaid:item/old_world_ender_seal_awakened"
+    }
+  ]
+}

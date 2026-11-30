@@ -1,0 +1,22 @@
+{
+  "name": "护佑吊坠",
+  "icon": "dragonmaid:guardian_pendant",
+  "category": "dragonmaid:accessories",
+  "sortnum": 10,
+  "advancement": "dragonmaid:book/guardian_pendant",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "护甲与误伤保护",
+      "item": "dragonmaid:guardian_pendant",
+      "link_recipe": false,
+      "text": "这枚吊坠保留$(l:dragonmaid:accessories/warding_emblem)护佑纹章$(/l)的护甲与韧性，也能防止主人误伤。$(br2)两种形态均生效。护甲和韧性可与其他饰品叠加，免误伤效果只能生效一次。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "吊坠的合成",
+      "recipe": "dragonmaid:guardian_pendant",
+      "text": "将$(l:dragonmaid:accessories/warding_emblem)护佑纹章$(/l)与$(l:dragonmaid:accessories/guardian_tag)守护铭牌$(/l)放入合成栏，位置随意。"
+    }
+  ]
+}

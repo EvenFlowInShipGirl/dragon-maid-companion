@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dragonmaid:item/living_bone_seal"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "dragonmaid:seal_stage": 0.5
+      },
+      "model": "dragonmaid:item/living_bone_seal_echo"
+    },
+    {
+      "predicate": {
+        "dragonmaid:seal_stage": 1
+      },
+      "model": "dragonmaid:item/living_bone_seal_awakened"
+    }
+  ]
+}

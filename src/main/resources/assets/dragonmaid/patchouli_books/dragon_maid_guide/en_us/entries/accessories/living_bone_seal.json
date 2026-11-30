@@ -1,0 +1,45 @@
+{
+  "name": "Echoes of the Living",
+  "icon": "dragonmaid:living_bone_seal",
+  "category": "dragonmaid:accessories",
+  "sortnum": 21,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I saw the old world, where dragons blotted out the sun.$(br2)I saw the breath of dragons consume the fertile fields.$(br2)I saw you wearing the bone seal, listening to the cries of the living rise from a field of bones.$(br2)I saw dragons trample one another’s nests into graves."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Crafting",
+      "recipe": "dragonmaid:living_bone_seal",
+      "text": ""
+    },
+    {
+      "type": "patchouli:text",
+      "title": "What the Bones Remember",
+      "text": "The Ancestral Bone Seal holds what remains of the spirits of fallen dragons. Work the remains of eight beasts into the seal, and dragons and dragonkin can learn from their skulls what those creatures knew in life."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The seal keeps its dragon skull bonuses, whether your companion wears it in dragon or human form.$(br2)Bring Echoes of the Living and a beast’s skull to an anvil to awaken its imprint. The first costs five levels of experience, and each new one costs a level more. All awakened imprints work together."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "When Wounded",
+      "text": "$(l)Wrath · Cyclops$()$(br)Weakens an enemy that wounds your companion.$(br2)$(l)Sloth · Troll$()$(br)Softens direct hits from arrows and other projectiles."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Greed · Hydra$()$(br)Over the next second, your companion recovers some of the health lost to the hit.$(br2)$(l)Pride · Cockatrice$()$(br)Inflicts Wither on an enemy that wounds your companion."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "On the Hunt",
+      "text": "$(l)Wave Rider · Sea Serpent$()$(br)Your companion gathers strength for the next strike while in water or rain.$(br2)$(l)Dive · Hippogryph$()$(br)Your companion gathers strength for the next blow as they descend."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Swiftness · Amphithere$()$(br)Your companion flies faster.$(br2)$(l)Cunning · Stymphalian Bird$()$(br)Landing several hits in a row makes later blows more powerful."
+    }
+  ]
+}

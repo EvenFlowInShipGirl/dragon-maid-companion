@@ -1,0 +1,31 @@
+{
+  "name": "Rending Claw",
+  "icon": "dragonmaid:rending_claw",
+  "category": "dragonmaid:accessories",
+  "sortnum": 16,
+  "advancement": "dragonmaid:book/rending_claw",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "The Reach of a Strike",
+      "item": "dragonmaid:rending_claw",
+      "link_recipe": false,
+      "text": "A hippogryph talon keeps its sharpness after death. Bound into this charm, its strength carries the dragon’s claws and bites farther."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Crafting the Claw",
+      "recipe": "dragonmaid:rending_claw",
+      "text": ""
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Breaking the Line",
+      "text": "Melee damage increases by 15%% in both forms. Ordinary claw sweeps in human form and bites in dragon form reach 20%% farther. It cannot be worn with the Wild Pendant or Hunter King Pendant."
+    },
+    {
+      "type": "patchouli:text",
+      "text": ""
+    }
+  ]
+}

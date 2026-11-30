@@ -1,0 +1,22 @@
+{
+  "name": "毒焰之心",
+  "icon": "dragonmaid:venomfang_pendant",
+  "category": "dragonmaid:accessories",
+  "sortnum": 13,
+  "advancement": "dragonmaid:book/venomfang_pendant",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "生命的回路",
+      "item": "dragonmaid:venomfang_pendant",
+      "link_recipe": false,
+      "text": "九头蛇的毒牙融进龙心，火龙的近战和龙焰便带上了毒，自己也不再怕中毒。近战能从目标身上汲取生机，空手出招或普通甩尾时，扫到的其他敌人也能补回一点生命。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "毒焰之心的合成",
+      "recipe": "dragonmaid:venomfang_pendant",
+      "text": ""
+    }
+  ]
+}

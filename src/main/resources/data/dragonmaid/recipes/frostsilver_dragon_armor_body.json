@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "CBC",
+    "BAB",
+    "CBC"
+  ],
+  "key": {
+    "A": {
+      "item": "dragonmaid:service_dragon_armor_body"
+    },
+    "B": {
+      "item": "minecraft:iron_nugget"
+    },
+    "C": {
+      "item": "minecraft:snow_block"
+    }
+  },
+  "result": {
+    "item": "dragonmaid:frostsilver_dragon_armor_body",
+    "count": 1
+  }
+}

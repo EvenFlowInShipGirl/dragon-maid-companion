@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  B",
+    " B ",
+    "HL "
+  ],
+  "key": {
+    "B": {
+      "tag": "minecraft:stone_tool_materials"
+    },
+    "H": {
+      "item": "minecraft:bamboo"
+    },
+    "L": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "item": "dragonmaid:stone_katana"
+  }
+}

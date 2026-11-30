@@ -1,0 +1,115 @@
+import groovy.json.JsonOutput
+import groovy.json.JsonSlurper
+
+// The working sources retain the second-release feature. Only this release's
+// generated resources are filtered; normal runClient keeps the complete book/model.
+def withoutRecall = providers.gradleProperty('releaseWithoutRecall')
+        .map { value -> value.toBoolean() }.getOrElse(false)
+
+if (withoutRecall) {
+    def originalResourceRoots = sourceSets.main.resources.srcDirs.toList()
+    def generatedResources = layout.buildDirectory.dir('generated/recall-release-resources')
+    def recallMixins = [
+            'DragonRecallMixin', 'RecallEntityMixin', 'RecallTameMixin',
+            'RecallServerLevelAccessor', 'RecallEntityManagerAccessor', 'RecallEntityStorageAccessor'
+    ] as Set
+    def excludedPaths = [
+            'assets/dragonmaid/blockstates/dragon_recall_altar.json',
+            'assets/dragonmaid/models/block/dragon_recall_altar.json',
+            'assets/dragonmaid/models/block/dragon_recall_altar_base.json',
+            'assets/dragonmaid/models/block/dragon_recall_altar_gem.json',
+            'assets/dragonmaid/models/item/dragon_recall_altar.json',
+            'assets/dragonmaid/textures/block/recall_altar_*.png',
+            'assets/dragonmaid/patchouli_books/dragon_maid_guide/zh_cn/entries/care/dragon_recall_altar.json',
+            'assets/dragonmaid/patchouli_books/dragon_maid_guide/en_us/entries/care/dragon_recall_altar.json',
+            'data/dragonmaid/loot_tables/blocks/dragon_recall_altar.json',
+            'data/dragonmaid/recipes/dragon_recall_altar.json',
+            'data/dragonmaid/advancements/book/dragon_recall_altar.json',
+            'data/dragonmaid/advancements/recipes/misc/dragon_recall_altar.json',
+            'data/dragonmaid/tags/items/dragonforge_bricks.json'
+    ]
+    def writeJson = { File file, Object value ->
+        file.setText(JsonOutput.prettyPrint(JsonOutput.toJson(value)) + '\n', 'UTF-8')
+    }
+    def assertNoRecallReferences = { File resourceRoot ->
+        fileTree(resourceRoot).matching { include '**/*.json' }.each { File resource ->
+            String content = resource.getText('UTF-8')
+            if (content.contains('dragonmaid:dragon_recall_altar')
+                    || content.contains('dragonmaid:dragonforge_bricks')
+                    || content.contains('screen.dragonmaid.recall.')
+                    || content.contains('message.dragonmaid.recall.')
+                    || content.contains('block.dragonmaid.dragon_recall_altar')
+                    || content.contains('tooltip.dragonmaid.dragon_recall_altar')) {
+                throw new GradleException("Recall-only resource reference remains in release output: ${resource}")
+            }
+        }
+        // Reject newly added altar assets as well, so the explicit removal list
+        // cannot silently become incomplete when the second release develops.
+        def leftovers = fileTree(resourceRoot).matching {
+            include excludedPaths
+            include '**/*dragon_recall_altar*', '**/dragon_recall_altar/**'
+        }.files
+        if (!leftovers.empty) {
+            throw new GradleException("Recall-only files remain in release output: ${leftovers}")
+        }
+        File mixinsFile = new File(resourceRoot, 'dragonmaid.mixins.json')
+        if (mixinsFile.exists()) {
+            def mixins = new JsonSlurper().parse(mixinsFile, 'UTF-8')
+            if ((mixins.mixins ?: []).any { recallMixins.contains(it) }) {
+                throw new GradleException('Recall-only mixins remain in release output')
+            }
+        }
+    }
+
+    def generateReleaseResources = tasks.register('generateRecallReleaseResources', Sync) {
+        from originalResourceRoots
+        into generatedResources
+        exclude excludedPaths
+        includeEmptyDirs = false
+        inputs.property('releaseWithoutRecall', true)
+        doLast {
+            File root = generatedResources.get().asFile
+            fileTree(new File(root, 'assets/dragonmaid/lang')).matching { include '*.json' }.each { File file ->
+                Map language = new JsonSlurper().parse(file, 'UTF-8') as Map
+                language.keySet().removeAll { key ->
+                    String name = key.toString()
+                    name.startsWith('screen.dragonmaid.recall.')
+                            || name.startsWith('message.dragonmaid.recall.')
+                            || name.contains('dragon_recall_altar')
+                }
+                writeJson(file, language)
+            }
+            // Keep any unrelated tag members if these shared files grow later.
+            fileTree(new File(root, 'data/minecraft/tags/blocks')).matching { include '**/*.json' }.each { File file ->
+                Map tag = new JsonSlurper().parse(file, 'UTF-8') as Map
+                if (tag['values'] instanceof List) {
+                    List filtered = tag['values'].findAll { value ->
+                        (value instanceof Map ? value.id : value) != 'dragonmaid:dragon_recall_altar'
+                    }
+                    if (filtered.size() != tag['values'].size()) {
+                        tag['values'] = filtered
+                        writeJson(file, tag)
+                    }
+                }
+            }
+            File mixinsFile = new File(root, 'dragonmaid.mixins.json')
+            Map mixins = new JsonSlurper().parse(mixinsFile, 'UTF-8') as Map
+            mixins.mixins = mixins.mixins.findAll { !recallMixins.contains(it) }
+            writeJson(mixinsFile, mixins)
+            assertNoRecallReferences(root)
+        }
+    }
+
+    sourceSets.main.resources.setSrcDirs([generatedResources])
+    tasks.named('processResources', ProcessResources).configure {
+        dependsOn generateReleaseResources
+        inputs.property('releaseWithoutRecall', true)
+        // A prior development output must never silently leak into a release.
+        // The parent release profile uses a separate build directory as well.
+        doLast {
+            // ProcessResources does not remove files that are no longer in its inputs.
+            project.delete(fileTree(destinationDir).matching { include excludedPaths })
+            assertNoRecallReferences(destinationDir)
+        }
+    }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  B",
+    "GB ",
+    "HG "
+  ],
+  "key": {
+    "B": {
+      "tag": "forge:ingots/gold"
+    },
+    "G": {
+      "item": "minecraft:gold_nugget"
+    },
+    "H": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "dragonmaid:golden_jian"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "parent": "dragonmaid:item/companion_katana_handheld",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [0, -90, 55],
+      "translation": [0, 7.3989, -1.3046],
+      "scale": [1.0625, 1.0625, 1.0625],
+      "right_rotation": [180, 0, -90]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [0, 90, -55],
+      "translation": [0, 7.3989, -1.3046],
+      "scale": [1.0625, 1.0625, 1.0625],
+      "right_rotation": [180, 0, 90]
+    }
+  }
+}

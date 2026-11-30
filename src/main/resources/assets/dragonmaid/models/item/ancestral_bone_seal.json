@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dragonmaid:item/ancestral_bone_seal"
+  },
+  "overrides": [
+    { "predicate": { "dragonmaid:bone_seal_stage": 0.5 }, "model": "dragonmaid:item/ancestral_bone_seal_restored" },
+    { "predicate": { "dragonmaid:bone_seal_stage": 1 }, "model": "dragonmaid:item/ancestral_bone_seal_awakened" }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MMM",
+    "MHM",
+    "BBB"
+  ],
+  "key": {
+    "M": {
+      "item": "iceandfire:fire_dragon_flesh"
+    },
+    "H": {
+      "item": "iceandfire:fire_dragon_heart"
+    },
+    "B": {
+      "item": "minecraft:glass_bottle"
+    }
+  },
+  "result": {
+    "item": "iceandfire:fire_dragon_blood",
+    "count": 3
+  }
+}

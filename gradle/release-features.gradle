@@ -1,0 +1,42 @@
+// Development keeps the next-release feature. Distribution is built separately.
+def withoutRecall = providers.gradleProperty('releaseWithoutRecall').map { it.toBoolean() }.getOrElse(false)
+def withRecall = providers.gradleProperty('releaseWithRecall').map { it.toBoolean() }.getOrElse(false)
+def featureSources = layout.buildDirectory.dir('generated/sources/buildFeatures/java')
+def generateFeatures = tasks.register('generateBuildFeatures') {
+    inputs.property('recall', !withoutRecall)
+    outputs.dir(featureSources)
+    doLast {
+        File target = new File(featureSources.get().asFile, 'com/example/dragonmaid/BuildFeatures.java')
+        target.parentFile.mkdirs()
+        target.setText("package com.example.dragonmaid;\npublic final class BuildFeatures {\n"
+                + "    public static final boolean RECALL = ${!withoutRecall};\n"
+                + "    private BuildFeatures() {}\n}\n", 'UTF-8')
+    }
+}
+sourceSets.main.java.srcDir(featureSources)
+tasks.named('compileJava').configure { dependsOn generateFeatures }
+tasks.named('jar', Jar).configure {
+    doFirst {
+        if (!withoutRecall && !withRecall && !providers.gradleProperty('includeRecallDevelopmentJar').map { it.toBoolean() }.getOrElse(false)) {
+            throw new GradleException('Select -PreleaseWithRecall=true or -PreleaseWithoutRecall=true for distribution.')
+        }
+    }
+    if (withoutRecall || withRecall) {
+        exclude 'com/example/dragonmaid/gametest/**'
+        exclude 'data/dragonmaid/structures/empty.nbt'
+    }
+    if (withoutRecall) {
+        exclude 'com/example/dragonmaid/recall/**'
+        exclude 'com/example/dragonmaid/block/DragonRecallAltarBlock*'
+        exclude 'com/example/dragonmaid/block/RecallAltarBlockEntity*'
+        exclude 'com/example/dragonmaid/client/RecallAltarRenderer*'
+        exclude 'com/example/dragonmaid/menu/RecallMenu*'
+        exclude 'com/example/dragonmaid/client/RecallScreen*'
+        exclude 'com/example/dragonmaid/network/RecallRosterMessage*'
+        exclude 'com/example/dragonmaid/network/RecallRequestMessage*'
+        ['DragonRecallMixin','RecallEntityMixin','RecallTameMixin','RecallServerLevelAccessor',
+         'RecallEntityManagerAccessor','RecallEntityStorageAccessor'].each { name ->
+            exclude "com/example/dragonmaid/mixin/${name}*"
+        }
+    }
+}

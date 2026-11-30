@@ -1,0 +1,209 @@
+import org.gradle.api.artifacts.transform.TransformAction
+import org.gradle.api.artifacts.transform.TransformParameters
+import org.gradle.api.artifacts.transform.TransformOutputs
+import org.gradle.api.artifacts.transform.InputArtifact
+import org.gradle.api.attributes.Attribute
+import org.gradle.api.file.FileSystemLocation
+import org.gradle.api.provider.Provider
+import org.gradle.api.tasks.PathSensitive
+import org.gradle.api.tasks.PathSensitivity
+
+import java.util.zip.ZipEntry
+import java.util.zip.ZipFile
+import java.util.zip.ZipOutputStream
+import java.nio.charset.StandardCharsets
+import groovy.json.JsonOutput
+import groovy.json.JsonSlurper
+import org.objectweb.asm.ClassReader
+import org.objectweb.asm.ClassWriter
+import org.objectweb.asm.Opcodes
+import org.objectweb.asm.tree.ClassNode
+import org.objectweb.asm.tree.JumpInsnNode
+import org.objectweb.asm.tree.LabelNode
+import org.objectweb.asm.tree.MethodInsnNode
+import org.objectweb.asm.tree.VarInsnNode
+
+buildscript {
+    repositories { mavenCentral() }
+    dependencies { classpath 'org.ow2.asm:asm-tree:9.8' }
+}
+
+// Recordium 5338821 embeds an incomplete javax.annotation package. In Forge
+// userdev it clashes with Minecraft's complete jsr305 module before mods load.
+// Transform only the runtime artifact; keep the downloaded JAR and jsr305 intact.
+// The same release also omits its existing first-person hand accessor from the
+// mixin list. Register that one accessor so spectating a recorded player works.
+// Its spectator input drain also loops after consumeClick returns false. Repair
+// that single branch so the outer key iterator can advance instead of freezing.
+// Its GUI unregister method registers on Forge's event bus again, leaving closed
+// pause-menu recording buttons active over other screens. Correct that call only.
+abstract class RecordiumDevAnnotations implements TransformAction<TransformParameters.None> {
+    @InputArtifact
+    @PathSensitive(PathSensitivity.NAME_ONLY)
+    abstract Provider<FileSystemLocation> getInputArtifact()
+
+    static byte[] repairGuiUnregister(byte[] original) {
+        def reader = new ClassReader(original)
+        def node = new ClassNode()
+        reader.accept(node, 0)
+        def unregister = node.methods.find { it.name == 'unregister' && it.desc == '()V' }
+        if (node.name != 'com/replaymod/lib/de/johni0702/minecraft/gui/utils/EventRegistrations' || unregister == null) {
+            throw new GradleException('Unexpected Recordium GUI event registration class')
+        }
+        def calls = unregister.instructions.toArray().findAll {
+            it instanceof MethodInsnNode && it.owner == 'net/minecraftforge/eventbus/api/IEventBus'
+        }
+        if (calls.size() != 1 || calls[0].opcode != Opcodes.INVOKEINTERFACE ||
+                calls[0].name != 'register' || calls[0].desc != '(Ljava/lang/Object;)V') {
+            throw new GradleException('Recordium GUI unregister no longer matches the known defect')
+        }
+        calls[0].name = 'unregister'
+        // The descriptor and stack effect are identical. Preserve the registration
+        // method, ReplayMod callback cleanup, and all existing stack map frames.
+        def writer = new ClassWriter(reader, 0)
+        node.accept(writer)
+        return writer.toByteArray()
+    }
+
+    static byte[] repairSpectatorInput(byte[] original) {
+        def node = new ClassNode()
+        def reader = new ClassReader(original)
+        reader.accept(node, 0)
+        def update = node.methods.find { it.name == 'update' && it.desc == '(F)V' }
+        if (node.name != 'com/replaymod/replay/camera/SpectatorCameraController' || update == null) {
+            throw new GradleException('Unexpected Recordium spectator controller')
+        }
+        def instructions = update.instructions.toArray()
+        def iteratorTests = instructions.findAll {
+            it instanceof MethodInsnNode && it.owner == 'java/util/Iterator' && it.name == 'hasNext' && it.desc == '()Z'
+        }
+        def brokenBranches = instructions.findAll {
+            it instanceof JumpInsnNode && it.opcode == Opcodes.IFEQ &&
+                    nextInstruction(it.label) == previousInstruction(it.previous)
+        }
+        if (iteratorTests.size() != 1 || brokenBranches.size() != 1) {
+            throw new GradleException('Recordium spectator input loop no longer matches the known defect')
+        }
+        def branch = brokenBranches[0]
+        def consume = previousInstruction(branch)
+        def loadKey = previousInstruction(consume)
+        def repeat = nextInstruction(branch.next)
+        def loadIterator = previousInstruction(iteratorTests[0])
+        if (!(consume instanceof MethodInsnNode) || consume.owner != 'net/minecraft/client/KeyMapping' ||
+                consume.name != 'consumeClick' || consume.desc != '()Z' ||
+                !(loadKey instanceof VarInsnNode) || loadKey.opcode != Opcodes.ALOAD ||
+                !(repeat instanceof JumpInsnNode) || repeat.opcode != Opcodes.GOTO ||
+                nextInstruction(repeat.label) != loadKey ||
+                !(loadIterator instanceof VarInsnNode) || loadIterator.opcode != Opcodes.ALOAD) {
+            throw new GradleException('Unexpected Recordium spectator input instructions')
+        }
+        def nextKey = new LabelNode()
+        update.instructions.insertBefore(loadIterator, nextKey)
+        branch.label = nextKey
+        // Both branch targets already have stack map frames; keep all frames
+        // and the constant pool instead of loading Minecraft classes in Gradle.
+        def writer = new ClassWriter(reader, 0)
+        node.accept(writer)
+        return writer.toByteArray()
+    }
+
+    static byte[] repairSpectateClick(byte[] original) {
+        def reader = new ClassReader(original)
+        def node = new ClassNode()
+        reader.accept(node, 0)
+        def input = node.methods.find { it.name == 'handleInputEvents' && it.desc == '()V' }
+        if (node.name != 'com/replaymod/replay/camera/CameraEntity' || input == null) {
+            throw new GradleException('Unexpected Recordium camera input handler')
+        }
+        def branches = input.instructions.toArray().findAll {
+            it instanceof JumpInsnNode && it.opcode == Opcodes.IFEQ &&
+                    nextInstruction(it.next) instanceof JumpInsnNode &&
+                    nextInstruction(it.next).opcode == Opcodes.GOTO &&
+                    it.label == nextInstruction(it.next).label
+        }
+        if (branches.size() != 1) {
+            throw new GradleException('Recordium spectate click loop no longer matches the known defect')
+        }
+        def branch = branches[0]
+        def consume = previousInstruction(branch)
+        def repeat = nextInstruction(branch.next)
+        def end = nextInstruction(repeat.next)
+        if (!(consume instanceof MethodInsnNode) || consume.owner != 'net/minecraft/client/KeyMapping' ||
+                consume.name != 'consumeClick' || consume.desc != '()Z' ||
+                nextInstruction(branch.label).opcode != Opcodes.ALOAD || end.opcode != Opcodes.RETURN) {
+            throw new GradleException('Unexpected Recordium spectate click instructions')
+        }
+        def done = new LabelNode()
+        input.instructions.insertBefore(end, done)
+        branch.label = done
+        def writer = new ClassWriter(reader, 0)
+        node.accept(writer)
+        return writer.toByteArray()
+    }
+
+    static def nextInstruction(def node) {
+        while (node != null && node.opcode < 0) node = node.next
+        return node
+    }
+
+    static def previousInstruction(def node) {
+        node = node.previous
+        while (node != null && node.opcode < 0) node = node.previous
+        return node
+    }
+
+    @Override
+    void transform(TransformOutputs outputs) {
+        def input = inputArtifact.get().asFile
+        if (!input.name.startsWith('recordium-1017695-5338821')) {
+            outputs.file(input)
+            return
+        }
+        def output = outputs.file(input.name.replace('.jar', '-dev.jar'))
+        new ZipFile(input).withCloseable { zip ->
+            new ZipOutputStream(new FileOutputStream(output)).withCloseable { result ->
+                zip.entries().each { entry ->
+                    if (!entry.name.startsWith('javax/annotation/')) {
+                        def copy = new ZipEntry(entry.name)
+                        copy.time = entry.time
+                        result.putNextEntry(copy)
+                        if (!entry.directory) {
+                            zip.getInputStream(entry).withCloseable { stream ->
+                                if (entry.name == 'replaymod.mixins.json') {
+                                    def config = new JsonSlurper().parseText(new String(stream.readAllBytes(), StandardCharsets.UTF_8))
+                                    if (config.package != 'com.replaymod.mixin' || !(config.client instanceof List)) {
+                                        throw new GradleException('Unexpected Recordium mixin configuration')
+                                    }
+                                    if (!config.client.contains('FirstPersonRendererAccessor')) {
+                                        config.client.add('FirstPersonRendererAccessor')
+                                    }
+                                    result.write(JsonOutput.toJson(config).getBytes(StandardCharsets.UTF_8))
+                                } else if (entry.name == 'com/replaymod/replay/camera/SpectatorCameraController.class') {
+                                    result.write(repairSpectatorInput(stream.readAllBytes()))
+                                } else if (entry.name == 'com/replaymod/replay/camera/CameraEntity.class') {
+                                    result.write(repairSpectateClick(stream.readAllBytes()))
+                                } else if (entry.name == 'com/replaymod/lib/de/johni0702/minecraft/gui/utils/EventRegistrations.class') {
+                                    result.write(repairGuiUnregister(stream.readAllBytes()))
+                                } else {
+                                    stream.transferTo(result)
+                                }
+                            }
+                        }
+                        result.closeEntry()
+                    }
+                }
+            }
+        }
+    }
+}
+
+def devAnnotations = Attribute.of('dragonmaid.recordium-dev-annotations', Boolean)
+dependencies {
+    attributesSchema.attribute(devAnnotations)
+    artifactTypes.getByName('jar').attributes.attribute(devAnnotations, false)
+    registerTransform(RecordiumDevAnnotations) {
+        from.attribute(devAnnotations, false)
+        to.attribute(devAnnotations, true)
+    }
+}
+configurations.runtimeClasspath.attributes.attribute(devAnnotations, true)

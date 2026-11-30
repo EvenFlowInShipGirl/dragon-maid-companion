@@ -1,0 +1,31 @@
+{
+  "name": "旅人的手册",
+  "icon": "dragonmaid:dragon_maid_guide",
+  "category": "dragonmaid:getting_started",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "领取与使用手册",
+      "text": "默认情况下，第一次进入世界会收到这本手册，并留下“新的旅程”进度。背包满了，它可能就落在脚边。$(br2)手持书本，对空气右键即可翻开。重登和重生不会再发；如果弄丢，用一本普通书和一份冰火手稿就能重新合成。",
+      "item": "dragonmaid:dragon_maid_guide",
+      "link_recipe": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "dragonmaid:dragon_maid_guide",
+      "text": "一本普通书加一份冰火手稿，随意摆放即可合成。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "出发前的准备",
+      "text": "远行前，带上命名牌、几本书和伙伴爱吃的食物。普通书、冰火手稿和经验之瓶可以用来学习；龙食则留给需要吃饭的伙伴。$(br2)龙骨、命名牌和龙鳞还能制成守护铭牌。做好后，翻到$(l:dragonmaid:accessories/companions)龙的装备$(/l)，为它戴上。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "如果没有收到书",
+      "text": "首次赠书可以在全局配置中关闭，但“新的旅程”进度与手册配方仍会保留。$(br2)没有收到书时，用普通书与冰火手稿合成即可；重登和重生不会补发。"
+    }
+  ],
+  "advancement": "dragonmaid:book/dragon_maid_guide"
+}

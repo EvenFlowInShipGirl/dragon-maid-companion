@@ -1,0 +1,22 @@
+{
+  "name": "Venomflame Heart",
+  "icon": "dragonmaid:venomfang_pendant",
+  "category": "dragonmaid:accessories",
+  "sortnum": 13,
+  "advancement": "dragonmaid:book/venomfang_pendant",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Life in the Blood",
+      "item": "dragonmaid:venomfang_pendant",
+      "link_recipe": false,
+      "text": "Hydra fangs give a fire dragon venom in its claws and breath, and ward off poison. Its strikes draw life from their target. Barehanded attacks and regular tail sweeps draw a little life from other foes they catch."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Crafting the Heart",
+      "recipe": "dragonmaid:venomfang_pendant",
+      "text": ""
+    }
+  ]
+}

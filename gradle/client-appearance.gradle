@@ -1,0 +1,67 @@
+// IDEA uses prepareRun*Compile before launching; Gradle's run tasks depend on it
+// too. Configure lazily so client-derived runs created by later init scripts are
+// covered without changing their username or putting test assets in the mod JAR.
+tasks.matching { task ->
+    task.name.startsWith('prepareRun') && task.name.endsWith('Compile')
+}.configureEach { prepareTask ->
+    prepareTask.doLast {
+        def runs = project.extensions.getByName('minecraft').runs
+        def run = runs.find { it.prepareCompileTaskName == prepareTask.name }
+        def client = runs.findByName('client')
+        if (run == null || client == null) return
+
+        // Parents remain RunConfig objects after ForgeGradle merges their values.
+        // Traverse that graph explicitly; flattening a config can expose its args.
+        Set<Object> visited = Collections.newSetFromMap(new IdentityHashMap<Object, Boolean>())
+        Map<Object, Boolean> clientIdentity = new IdentityHashMap<Object, Boolean>()
+        clientIdentity.put(client, true)
+        def readParents = run.getClass().getMethod('getParents')
+        Deque<Object> pending = new ArrayDeque<Object>()
+        pending.add(run)
+        boolean usesClient = false
+        while (!pending.isEmpty()) {
+            def current = pending.removeFirst()
+            if (!visited.add(current)) continue
+            // Some ForgeGradle parent configs are deserialized with no Groovy metaclass.
+            // A Java identity lookup also works for those server-side parent objects.
+            if (clientIdentity.containsKey(current)) {
+                usesClient = true
+                break
+            }
+            for (def parent : readParents.invoke(current, [] as Object[])) {
+                if (parent != null) pending.addLast(parent)
+            }
+        }
+        if (!usesClient) return
+
+        File normalRuntime = project.file('run').canonicalFile
+        File runtime = project.file(run.workingDirectory).canonicalFile
+        // Normal runClient already owns the canonical files. Never rewrite it.
+        if (runtime == normalRuntime) return
+
+        File source = new File(normalRuntime, 'CustomSkinLoader').canonicalFile
+        File destination = new File(runtime, 'CustomSkinLoader').canonicalFile
+        if (destination.toPath().startsWith(source.toPath())) {
+            throw new GradleException("Cannot prepare ${run.name} appearance inside the normal skin source directory")
+        }
+        if (!new File(source, 'CustomSkinLoader.json').isFile()) {
+            throw new GradleException("Cannot prepare ${run.name} appearance: run/CustomSkinLoader/CustomSkinLoader.json is missing")
+        }
+        if (project.fileTree(new File(source, 'LocalSkin/skins')).matching { include '**/*.png' }.isEmpty()) {
+            throw new GradleException("Cannot prepare ${run.name} appearance: no PNG skin exists in run/CustomSkinLoader/LocalSkin/skins")
+        }
+
+        // Only the local appearance inputs are needed. Copy (not Sync) preserves
+        // unrelated target files and excludes caches, logs, plugins and client IDs.
+        project.copy {
+            from source
+            into destination
+            include 'CustomSkinLoader.json'
+            include 'LocalSkin/skins/**/*.png'
+            include 'LocalSkin/capes/**/*.png'
+            include 'LocalSkin/elytras/**/*.png'
+            includeEmptyDirs = false
+        }
+        logger.info("Prepared local player appearance for ${run.name} in ${runtime}")
+    }
+}

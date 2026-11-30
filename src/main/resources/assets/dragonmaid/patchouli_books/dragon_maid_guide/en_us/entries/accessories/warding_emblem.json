@@ -1,0 +1,27 @@
+{
+  "name": "Warding Emblem",
+  "icon": "dragonmaid:warding_emblem",
+  "category": "dragonmaid:accessories",
+  "sortnum": 2,
+  "advancement": "dragonmaid:book/warding_emblem",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Wrought in Iron",
+      "item": "dragonmaid:warding_emblem",
+      "link_recipe": false,
+      "text": "The Warding Emblem gives young dragons extra armor. As they mature, some of that armor becomes armor toughness, helping them withstand heavier blows."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Crafting the Emblem",
+      "recipe": "dragonmaid:warding_emblem",
+      "text": "A central name tag, surrounded above, below, left, and right by four iron blocks; leave corners empty."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Protection as They Grow",
+      "text": "Stages I and II: 4 armor$(br)Stage III: 3 armor, 1 toughness$(br)Stage IV: 2 armor, 2 toughness$(br)Stage V: 1 armor, 3 toughness$(br2)Uses the dragon's true growth stage in dragon, humanoid, and miniature form."
+    }
+  ]
+}

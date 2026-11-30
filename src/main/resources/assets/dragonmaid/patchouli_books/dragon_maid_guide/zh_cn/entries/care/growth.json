@@ -1,0 +1,31 @@
+{
+  "name": "喂养与成长",
+  "icon": "iceandfire:dragon_meal",
+  "category": "dragonmaid:care",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "喂食与成长",
+      "text": "不管是龙形还是人形，伙伴的生命、饥饿和年龄都是同一份。带好它爱吃的食物，旅途中记得喂养。$(br2)重伤时，成长会暂时停下。先陪它$(l:dragonmaid:care/injury)把伤养好$(/l)，以后还有时间慢慢长大。",
+      "item": "iceandfire:dragon_meal",
+      "link_recipe": false
+    },
+    {
+      "type": "dragonmaid:illustration_scene",
+      "image": "dragonmaid:textures/gui/book/illustrations/scene_08_feeding.png",
+      "text": "先吃一口，再走下一程。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "自然落鳞",
+      "text": "家养龙成熟后，再长大时会落下与自己颜色相同的鳞片。自然成长和普通龙食都算，龙形与人形也一样。默认成熟门槛为125天。$(br2)落鳞先收入伙伴的行囊，装不下才落在地上。成熟天数、落鳞数量与概率都能在全局配置中调整。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dragonmaid:wild_dragon_trial_bait",
+      "link_recipe": false,
+      "text": "手持鼠李香龙食，右键一至四阶野龙即可喂食。$(br2)也可以按住 Shift 右键地面放下龙食，附近的野龙闻到味道就会过来吃。"
+    }
+  ]
+}

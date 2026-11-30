@@ -1,0 +1,31 @@
+{
+  "name": "Wild Pendant",
+  "icon": "dragonmaid:wild_pendant",
+  "category": "dragonmaid:accessories",
+  "sortnum": 15,
+  "advancement": "dragonmaid:book/wild_pendant",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "A Dragon's Heartbeat",
+      "item": "dragonmaid:wild_pendant",
+      "link_recipe": false,
+      "text": "A dragon heart answers the pulse of a living dragon, preserving the potions' power within the pendant. Its wearer fights harder at close quarters."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Crafting the Pendant",
+      "recipe": "dragonmaid:wild_pendant",
+      "text": ""
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Closing on Prey",
+      "text": "The dragon favors close combat and deals 10%% more melee damage in both forms. In human form, claws strike faster and tail sweeps recover 20%% sooner. In dragon form, bites and tail sweeps recover sooner. It cannot be worn with Rending Claw or the Hunter King Pendant."
+    },
+    {
+      "type": "patchouli:text",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "name": "The Keeper's Commands",
+  "icon": "minecraft:compass",
+  "category": "dragonmaid:behavior",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "dragonmaid:first_page_title",
+      "title": "Giving Commands",
+      "text": "Right-click your human-form dragon unless severely injured. This cycles Wander, Rest and Guard. The mode appears on screen; no staff is needed."
+    },
+    {
+      "type": "dragonmaid:illustration_scene",
+      "image": "dragonmaid:textures/gui/book/illustrations/scene_06_campfire.png",
+      "text": "A pause by the fire."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Three Commands",
+      "text": "Wander: roam nearby, protect you and your pets, and help with your attacks.$(br2)Rest: stay put, but defend self, owner and pets before resting again.$(br2)Guard: follow the owner and watch for enemies."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Interaction Controls",
+      "text": "Right-click to change behavior or Shift-right-click to open your companion's panel. Both work with ordinary items in hand.$(br2)Food, horns, crystals, staffs, and other items with right-click actions keep their own uses. Dragon form retains the original staff and riding controls."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Following the Owner",
+      "text": "While guarding, your companion stays near you and teleports closer if left far behind.$(br2)From knowledge level one, both forms seek visible hostile creatures while wandering or guarding. A resting or sleeping dragon leaves them alone, but still rises to defend its companions when threatened."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Setting a Home",
+      "text": "As owner, Shift-right-click your dragon with a dragon staff to set or clear home.$(br2)In Wander, it stays nearby and tries to return for sleep at its usual hour. Guard and Rest take priority; if blocked, it may rest where it is when conditions allow."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Sleep and Waking",
+      "text": "Fire and ice dragons usually sleep at night; lightning dragons often doze during the day. A guarding companion stays awake for you.$(br2)A named, tamed dragon at stage three with 300 knowledge can also wake when it or its owner in the same dimension is hurt."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "After Recovery",
+      "text": "If your companion sits after reaching full health, it is waiting for your next command.$(br2)In human form, right-click; in dragon form, use a dragon staff. Set out together when ready."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Avoiding Hazards",
+      "text": "The three dragon types choose different paths. Fire dragons tolerate lava but avoid dragon ice spikes; ice dragons cross those spikes but avoid lava. Lightning dragons are wary of both.$(br2)Keep an eye on the ground when traveling through dangerous places."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Still Watching Over You",
+      "text": "An awake, seated fire or ice dragon in human form may watch you or nearby creatures, then look away.$(br2)A companion that meets the waking conditions also wakes to protect you when absorption hearts take the whole hit, before normal health is lost."
+    }
+  ]
+}

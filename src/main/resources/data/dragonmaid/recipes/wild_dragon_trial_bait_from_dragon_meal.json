@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "dragonmaid:wild_dragon_trial_bait",
+  "pattern": [
+    "DGD",
+    "DDD",
+    "DCD"
+  ],
+  "key": {
+    "D": {
+      "item": "iceandfire:dragon_meal"
+    },
+    "G": {
+      "item": "minecraft:golden_apple"
+    },
+    "C": {
+      "item": "minecraft:golden_carrot"
+    }
+  },
+  "result": {
+    "item": "dragonmaid:wild_dragon_trial_bait",
+    "count": 1
+  }
+}

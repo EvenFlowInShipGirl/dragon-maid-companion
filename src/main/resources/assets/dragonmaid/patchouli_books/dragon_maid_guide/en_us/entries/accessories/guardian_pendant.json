@@ -1,0 +1,22 @@
+{
+  "name": "Warding Pendant",
+  "icon": "dragonmaid:guardian_pendant",
+  "category": "dragonmaid:accessories",
+  "sortnum": 10,
+  "advancement": "dragonmaid:book/guardian_pendant",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Armor and Protection",
+      "item": "dragonmaid:guardian_pendant",
+      "link_recipe": false,
+      "text": "In either form, this pendant grants the $(l:dragonmaid:accessories/warding_emblem)Warding Emblem$(/l)'s armor and toughness and protects against the owner's attacks.$(br2)Armor and toughness stack with other accessories. Owner protection applies once."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Crafting the Pendant",
+      "recipe": "dragonmaid:guardian_pendant",
+      "text": "Place a $(l:dragonmaid:accessories/warding_emblem)Warding Emblem$(/l) and a $(l:dragonmaid:accessories/guardian_tag)Guardian Tag$(/l) anywhere in the crafting grid."
+    }
+  ]
+}

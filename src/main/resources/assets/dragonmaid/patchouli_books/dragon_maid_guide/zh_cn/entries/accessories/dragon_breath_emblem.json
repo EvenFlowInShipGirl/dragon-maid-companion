@@ -1,0 +1,26 @@
+{
+  "name": "龙息强化纹章",
+  "icon": "dragonmaid:dragon_breath_emblem",
+  "category": "dragonmaid:accessories",
+  "sortnum": 5,
+  "advancement": "dragonmaid:book/dragon_breath_emblem",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "三色龙血",
+      "item": "dragonmaid:dragon_breath_emblem",
+      "link_recipe": false,
+      "text": "这枚纹章以三种龙血制成，能改善伙伴两种形态的战斗吐息。"
+    },
+    {
+      "type": "dragonmaid:dragon_breath_emblem_recipe",
+      "title": "纹章的合成",
+      "text": "顶部中央放命名牌，正中放末影龙息。左、右、下方各放一瓶火龙血、冰龙血和电龙血，三瓶的位置可以互换。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "吐息恢复与持续时间",
+      "text": "火龙与冰龙能更快恢复吐息。龙形蓄力喷出龙息弹后，也能更快收招。电龙的持续吐息会更久。"
+    }
+  ]
+}

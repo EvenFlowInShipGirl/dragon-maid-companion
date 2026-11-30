@@ -1,0 +1,39 @@
+{
+  "name": "先祖骨印",
+  "icon": "dragonmaid:ancestral_bone_seal",
+  "category": "dragonmaid:accessories",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "dragonmaid:ancestral_bone_seal",
+      "title": "先祖骨印",
+      "link_recipe": false,
+      "text": "龙死后，颅骨里还留着几分生前的力量。将龙颅与先祖骨印一同放上铁砧，这股力量便能留给你的伙伴。无论伙伴以龙形还是人形随行，都能佩戴骨印。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "合成",
+      "recipe": "dragonmaid:ancestral_bone_seal",
+      "text": ""
+    },
+    {
+      "type": "patchouli:text",
+      "title": "三种龙颅",
+      "text": "每种龙颅都能增强同一龙种的吐息，也能减轻伙伴受到的该种龙的伤害。除此以外，三种龙颅各有所长。$(br2)火龙颅骨让伙伴的近战更有力，对付冰龙也更占优势。$(br2)冰龙颅骨让伙伴鳞片更坚硬，对火龙更占优势。$(br2)电龙颅骨让伙伴在吐息后恢复得更快，对火龙、冰龙都能多造成一些伤害。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "龙的成长阶段越高，颅骨带来的强化越多。所需经验与阶数相同，一阶耗一级，五阶耗五级。按住 Shift 可查看印上已有的强化。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "合印之前",
+      "text": "手边还有想用的龙颅，记得先用。制成生灵残响后，原有的龙颅强化都会保留，但这时只能用异兽颅骨唤醒印记。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "等它成为终刻之石，就能再用龙颅强化，也能继续收集异兽印记。"
+    }
+  ]
+}

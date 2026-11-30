@@ -1,0 +1,15 @@
+{
+  "parent": "dragonmaid:item/companion_jian_handheld",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [0, -90, 55],
+      "translation": [0, 10.0625, -1.7743],
+      "scale": [1.7, 1.7, 0.85]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [0, 90, -55],
+      "translation": [0, 10.0625, -1.7743],
+      "scale": [1.7, 1.7, 0.85]
+    }
+  }
+}

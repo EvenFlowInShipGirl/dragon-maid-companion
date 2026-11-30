@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  B",
+    " B ",
+    "HL "
+  ],
+  "key": {
+    "B": {
+      "tag": "minecraft:planks"
+    },
+    "H": {
+      "item": "minecraft:bamboo"
+    },
+    "L": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "item": "dragonmaid:wooden_katana"
+  }
+}

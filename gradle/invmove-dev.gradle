@@ -1,0 +1,157 @@
+import org.gradle.api.artifacts.transform.TransformAction
+import org.gradle.api.artifacts.transform.TransformParameters
+import org.gradle.api.artifacts.transform.TransformOutputs
+import org.gradle.api.artifacts.transform.InputArtifact
+import org.gradle.api.attributes.Attribute
+import org.gradle.api.file.FileSystemLocation
+import org.gradle.api.provider.Provider
+import org.gradle.api.tasks.PathSensitive
+import org.gradle.api.tasks.PathSensitivity
+import org.objectweb.asm.ClassReader
+import org.objectweb.asm.ClassWriter
+import org.objectweb.asm.tree.AnnotationNode
+import org.objectweb.asm.tree.ClassNode
+
+import java.nio.charset.StandardCharsets
+import java.util.zip.ZipEntry
+import java.util.zip.ZipFile
+import java.util.zip.ZipOutputStream
+
+buildscript {
+    repositories { mavenCentral() }
+    dependencies { classpath 'org.ow2.asm:asm-tree:9.8' }
+}
+
+// InvMove 0.9.3 Forge ships SRG injection selectors without a refmap. Userdev
+// uses official names, so fg.deobf alone cannot apply these mixins. Map only
+// the eight annotation values below in a runtime-derived copy of this pinned
+// artifact. Names/signatures were checked against createSrgToMcp/output.srg.
+// Leave the original download, executable instructions and release mod intact.
+abstract class InvMoveDevMappings implements TransformAction<TransformParameters.None> {
+    static final Map<String, String> SELECTORS = [
+        'm_8107_()V': 'aiStep()V',
+        'Lnet/minecraft/client/KeyMapping;m_90857_()Z': 'Lnet/minecraft/client/KeyMapping;isDown()Z',
+        'Lnet/minecraft/client/gui/GuiGraphics;m_280024_(IIIIII)V': 'Lnet/minecraft/client/gui/GuiGraphics;fillGradient(IIIIII)V',
+        'm_280273_*(Lnet/minecraft/client/gui/GuiGraphics;)V': 'renderBackground*(Lnet/minecraft/client/gui/GuiGraphics;)V',
+        'm_7933_(III)Z': 'keyPressed(III)Z',
+        'Lnet/minecraft/client/player/Input;m_214106_(ZF)V': 'Lnet/minecraft/client/player/Input;tick(ZF)V',
+        'f_100281_': 'searchBox'
+    ].asImmutable()
+    static final Map<String, Integer> CLASS_HITS = [
+        'me/pieking1215/invmove/forge/mixin/client/SprintKeyDownMixin.class': 2,
+        'me/pieking1215/invmove/mixin/client/BackgroundMixin.class': 2,
+        'me/pieking1215/invmove/mixin/client/ButtonJumpKeyFixMixin.class': 1,
+        'me/pieking1215/invmove/mixin/client/MovementMixin.class': 2,
+        'me/pieking1215/invmove/mixin/client/RecipeBookComponentAccessor.class': 1
+    ].asImmutable()
+
+    @InputArtifact
+    @PathSensitive(PathSensitivity.NAME_ONLY)
+    abstract Provider<FileSystemLocation> getInputArtifact()
+
+    static Object mapValue(Object value, Map<String, Integer> hits) {
+        if (value instanceof AnnotationNode) {
+            // AnnotationNode.values alternates field name and field value.
+            def values = value.values
+            if (values != null) {
+                for (int i = 1; i < values.size(); i += 2) {
+                    values[i] = mapValue(values[i], hits)
+                }
+            }
+        } else if (value instanceof List) {
+            for (int i = 0; i < value.size(); i++) {
+                value[i] = mapValue(value[i], hits)
+            }
+        } else if (value instanceof String) {
+            if (SELECTORS.containsKey(value)) {
+                hits[value] = hits.get(value, 0) + 1
+                return SELECTORS[value]
+            }
+            if (value =~ /[mf]_\d+_/) {
+                throw new GradleException("Unexpected InvMove SRG annotation value: ${value}")
+            }
+        }
+        return value
+    }
+
+    static byte[] mapAnnotations(String name, byte[] original, Map<String, Integer> totalHits) {
+        def reader = new ClassReader(original)
+        def node = new ClassNode()
+        reader.accept(node, 0)
+        def hits = [:]
+        node.methods.each { method ->
+            ((method.visibleAnnotations ?: []) + (method.invisibleAnnotations ?: [])).each { annotation ->
+                if (annotation.desc.startsWith('Lorg/spongepowered/asm/mixin/') ||
+                        annotation.desc.startsWith('Lcom/llamalad7/mixinextras/')) {
+                    mapValue(annotation, hits)
+                }
+            }
+        }
+        int count = hits.values().sum(0) as int
+        if (count != (CLASS_HITS.containsKey(name) ? CLASS_HITS[name] : 0)) {
+            throw new GradleException("Unexpected InvMove mapping count for ${name}: ${count}")
+        }
+        hits.each { key, countForKey -> totalHits[key] = totalHits.get(key, 0) + countForKey }
+        if (count == 0) return original
+        def writer = new ClassWriter(reader, 0)
+        node.accept(writer)
+        return writer.toByteArray()
+    }
+
+    @Override
+    void transform(TransformOutputs outputs) {
+        def input = inputArtifact.get().asFile
+        if (input.name != 'REfW2AEX-RLzFQg0l_mapped_official_1.20.1.jar') {
+            outputs.file(input)
+            return
+        }
+        def output = outputs.file(input.name.replace('.jar', '-dev-mappings.jar'))
+        def hits = [:]
+        def changedClasses = []
+        new ZipFile(input).withCloseable { zip ->
+            def metadata = zip.getEntry('META-INF/mods.toml')
+            def toml = metadata == null ? '' : zip.getInputStream(metadata).withCloseable {
+                new String(it.readAllBytes(), StandardCharsets.UTF_8)
+            }
+            if (!(toml =~ /(?m)^modId\s*=\s*"invmove"\s*$/) ||
+                    !(toml =~ /(?m)^version\s*=\s*"0\.9\.3"\s*$/)) {
+                throw new GradleException('Unexpected InvMove development artifact metadata')
+            }
+            new ZipOutputStream(new FileOutputStream(output)).withCloseable { result ->
+                zip.entries().each { entry ->
+                    def copy = new ZipEntry(entry.name)
+                    copy.time = entry.time
+                    copy.comment = entry.comment
+                    copy.extra = entry.extra
+                    result.putNextEntry(copy)
+                    if (!entry.directory) {
+                        byte[] original = zip.getInputStream(entry).withCloseable { it.readAllBytes() }
+                        byte[] mapped = original
+                        if (entry.name.startsWith('me/pieking1215/invmove/') &&
+                                entry.name.contains('/mixin/') && entry.name.endsWith('.class')) {
+                            mapped = mapAnnotations(entry.name, original, hits)
+                        }
+                        if (!Arrays.equals(original, mapped)) changedClasses.add(entry.name)
+                        result.write(mapped)
+                    }
+                    result.closeEntry()
+                }
+            }
+        }
+        def expectedHits = SELECTORS.collectEntries { key, value -> [(key): key == 'm_8107_()V' ? 2 : 1] }
+        if (hits != expectedHits || changedClasses.toSet() != CLASS_HITS.keySet()) {
+            throw new GradleException("InvMove development mappings no longer match pinned release: ${hits}")
+        }
+    }
+}
+
+def devMappings = Attribute.of('dragonmaid.invmove-dev-mappings', Boolean)
+dependencies {
+    attributesSchema.attribute(devMappings)
+    artifactTypes.getByName('jar').attributes.attribute(devMappings, false)
+    registerTransform(InvMoveDevMappings) {
+        from.attribute(devMappings, false)
+        to.attribute(devMappings, true)
+    }
+}
+configurations.runtimeClasspath.attributes.attribute(devMappings, true)

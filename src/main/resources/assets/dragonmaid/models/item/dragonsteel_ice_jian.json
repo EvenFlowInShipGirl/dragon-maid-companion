@@ -1,0 +1,6 @@
+{
+  "parent": "dragonmaid:item/dragonsteel_jian_handheld",
+  "textures": {
+    "layer0": "dragonmaid:item/dragonsteel_ice_jian"
+  }
+}
