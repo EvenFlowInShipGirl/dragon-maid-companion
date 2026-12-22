@@ -66,26 +66,26 @@ public final class AccessoryMenu extends AbstractContainerMenu {
         storage = server ? DragonForms.state(dragon).dragonmaid$getStorage() : new DragonStorageInventory();
         // The five indexes remain the native banner/head/neck/body/tail indexes.
         int[] gearX = {154, 82, 100, 118, 136};
-        for (int i = 0; i < 5; i++) addSlot(DragonEquipmentSlots.gear(gear, i, gearX[i], 18, () -> stillValid(viewer)));
+        for (int i = 0; i < 5; i++) addSlot(DragonEquipmentSlots.gear(gear, i, gearX[i], 31, () -> stillValid(viewer)));
         for (int i = 0; i < ACCESSORY_SLOTS; i++)
-            addSlot(DragonEquipmentSlots.accessory(accessories, i, 82 + i * 18, 42, dragon,
+            addSlot(DragonEquipmentSlots.accessory(accessories, i, 82 + i * 18, 59, dragon,
                     this::unlockedSlots, () -> stillValid(viewer)));
         // All storage positions stay visible; capacity controls which ones can be used.
         for (int i = 0; i < DragonStorage.CAPACITY; i++) {
             final int storageIndex = i;
-            addSlot(new Slot(storage, i, 82 + i % 9 * 18, 74 + i / 9 * 18) {
+            addSlot(new Slot(storage, i, 82 + i % 9 * 18, 87 + i / 9 * 18) {
                 @Override public boolean isActive() { return storageIndex < storageSlots(); }
                 @Override public boolean mayPlace(ItemStack stack) { return storageIndex < storageSlots() && stillValid(viewer); }
                 @Override public boolean mayPickup(Player player) { return isActive() && stillValid(player); }
             });
         }
         for (int row = 0; row < 3; row++) for (int col = 0; col < 9; col++)
-            addSlot(playerSlot(inventory, col + row * 9 + 9, 82 + col * 18, 150 + row * 18));
-        for (int col = 0; col < 9; col++) addSlot(playerSlot(inventory, col, 82 + col * 18, 208));
+            addSlot(playerSlot(inventory, col + row * 9 + 9, 82 + col * 18, 155 + row * 18));
+        for (int col = 0; col < 9; col++) addSlot(playerSlot(inventory, col, 82 + col * 18, 211));
         SimpleContainer hands = server ? DragonHands.inventory(dragon) : new SimpleContainer(2);
         for (int i = 0; i < 2; i++) {
             int hand = i;
-            addSlot(new Slot(hands, i, 208 + i * 18, 18) {
+            addSlot(new Slot(hands, i, 8 + i * 18, 121) {
                 @Override public boolean isActive() { return DragonHands.unlocked(knowledgeLevel()); }
                 @Override public boolean mayPlace(ItemStack stack) { return isActive() && stillValid(viewer) && DragonHands.accepts(hand, stack); }
                 @Override public boolean mayPickup(Player player) { return isActive() && stillValid(player); }
@@ -138,6 +138,7 @@ public final class AccessoryMenu extends AbstractContainerMenu {
     }
     @Override public boolean clickMenuButton(Player player, int button) {
         if (!(player instanceof ServerPlayer serverPlayer) || !current(player)) return false;
+        if (button == RelationshipMenu.OPEN) return AccessoryMenuAction.openRelationship(serverPlayer, dragon);
         if (button == 1) { dragon.openInventory(player); return true; }
         if (button == 2) return AccessoryMenuAction.openKnowledge(serverPlayer, dragon);
         if (button == SWITCH_INVENTORY) {

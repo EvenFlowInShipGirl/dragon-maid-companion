@@ -175,6 +175,7 @@ public final class KnowledgeMenu extends AbstractContainerMenu {
     }
     @Override public boolean clickMenuButton(Player player, int button) {
         if (!(player instanceof ServerPlayer serverPlayer) || !current(player)) return false;
+        if (button == RelationshipMenu.OPEN) return AccessoryMenuAction.openRelationship(serverPlayer, dragon);
         if (button == 1) { dragon.openInventory(player); return true; }
         if (button == 2) return AccessoryMenuAction.open(serverPlayer, dragon);
         if (button == 3) return AccessoryMenuAction.transform(serverPlayer, dragon);

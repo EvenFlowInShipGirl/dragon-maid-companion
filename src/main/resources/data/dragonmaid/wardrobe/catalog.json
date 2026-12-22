@@ -1,0 +1,1572 @@
+{
+  "targets": {
+    "fire_male_3_red": { "base": "dragonmaid:textures/entity/fire_dragon_male_red_3_128.png" },
+    "fire_male_4_red": { "base": "dragonmaid:textures/entity/fire_dragon_male_red_4_128.png" },
+    "ice_male_3_white": { "base": "dragonmaid:textures/entity/ice_dragon_male_white_3_128.png" },
+    "ice_male_4_white": { "base": "dragonmaid:textures/entity/ice_dragon_male_white_4_128.png" },
+    "lightning_male_3_amethyst": { "base": "dragonmaid:textures/entity/lightning_dragon_male_amethyst_3_128.png" },
+    "lightning_male_4_amethyst": { "base": "dragonmaid:textures/entity/lightning_dragon_male_amethyst_4_128.png" },
+    "fire_male_5_red": { "base": "dragonmaid:textures/entity/fire_dragon_male_red_5_128.png" },
+    "ice_male_5_white": { "base": "dragonmaid:textures/entity/ice_dragon_male_white_5_128.png" },
+    "lightning_male_5_amethyst": { "base": "dragonmaid:textures/entity/lightning_dragon_male_amethyst_5_128.png" },
+    "ice_female_3_blue": {
+      "base": "dragonmaid:textures/appearance/fan_v1/ice_female_3_blue/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_3_blue/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_3_blue/default_legs.png"
+    },
+    "ice_female_3_white": {
+      "base": "dragonmaid:textures/appearance/fan_v1/ice_female_3_white/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_3_white/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_3_white/default_legs.png"
+    },
+    "ice_female_3_sapphire": {
+      "base": "dragonmaid:textures/appearance/fan_v1/ice_female_3_sapphire/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_3_sapphire/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_3_sapphire/default_legs.png"
+    },
+    "ice_female_3_siliver": {
+      "base": "dragonmaid:textures/appearance/fan_v1/ice_female_3_siliver/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_3_siliver/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_3_siliver/default_legs.png"
+    },
+    "ice_female_4_blue": {
+      "base": "dragonmaid:textures/appearance/fan_v1/ice_female_4_blue/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_4_blue/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_4_blue/default_legs.png"
+    },
+    "ice_female_4_white": {
+      "base": "dragonmaid:textures/appearance/fan_v1/ice_female_4_white/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_4_white/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_4_white/default_legs.png"
+    },
+    "ice_female_4_sapphire": {
+      "base": "dragonmaid:textures/appearance/fan_v1/ice_female_4_sapphire/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_4_sapphire/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_4_sapphire/default_legs.png"
+    },
+    "ice_female_4_siliver": {
+      "base": "dragonmaid:textures/appearance/fan_v1/ice_female_4_siliver/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_4_siliver/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_4_siliver/default_legs.png"
+    },
+    "ice_female_5_blue": {
+      "base": "dragonmaid:textures/appearance/fan_v1/ice_female_5_blue/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_blue/default_outfit.png",
+      "hornModel": "dragonmaid:geo/appearance/fan_v1/ice_female_5/isolated_horns.geo.json",
+      "horn": "dragonmaid:textures/appearance/fan_v1/ice_female_5_blue/author_horn.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_blue/default_legs.png"
+    },
+    "ice_female_5_white": {
+      "base": "dragonmaid:textures/appearance/fan_v1/ice_female_5_white/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_white/default_outfit.png",
+      "hornModel": "dragonmaid:geo/appearance/fan_v1/ice_female_5/isolated_horns.geo.json",
+      "horn": "dragonmaid:textures/appearance/fan_v1/ice_female_5_white/author_horn.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_white/default_legs.png"
+    },
+    "ice_female_5_sapphire": {
+      "base": "dragonmaid:textures/appearance/fan_v1/ice_female_5_sapphire/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_sapphire/default_outfit.png",
+      "hornModel": "dragonmaid:geo/appearance/fan_v1/ice_female_5/isolated_horns.geo.json",
+      "horn": "dragonmaid:textures/appearance/fan_v1/ice_female_5_sapphire/author_horn.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_sapphire/default_legs.png"
+    },
+    "ice_female_5_siliver": {
+      "base": "dragonmaid:textures/appearance/fan_v1/ice_female_5_siliver/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_siliver/default_outfit.png",
+      "hornModel": "dragonmaid:geo/appearance/fan_v1/ice_female_5/isolated_horns.geo.json",
+      "horn": "dragonmaid:textures/appearance/fan_v1/ice_female_5_siliver/author_horn.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_siliver/default_legs.png"
+    },
+    "fire_female_3_red": {
+      "base": "dragonmaid:textures/appearance/fan_v1/fire_female_3_red/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_3_red/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_3_red/default_legs.png"
+    },
+    "fire_female_3_green": {
+      "base": "dragonmaid:textures/appearance/fan_v1/fire_female_3_green/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_3_green/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_3_green/default_legs.png"
+    },
+    "fire_female_3_bronze": {
+      "base": "dragonmaid:textures/appearance/fan_v1/fire_female_3_bronze/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_3_bronze/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_3_bronze/default_legs.png"
+    },
+    "fire_female_3_gray": {
+      "base": "dragonmaid:textures/appearance/fan_v1/fire_female_3_gray/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_3_gray/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_3_gray/default_legs.png"
+    },
+    "fire_female_4_red": {
+      "base": "dragonmaid:textures/appearance/fan_v1/fire_female_4_red/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_4_red/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_4_red/default_legs.png"
+    },
+    "fire_female_4_green": {
+      "base": "dragonmaid:textures/appearance/fan_v1/fire_female_4_green/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_4_green/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_4_green/default_legs.png"
+    },
+    "fire_female_4_bronze": {
+      "base": "dragonmaid:textures/appearance/fan_v1/fire_female_4_bronze/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_4_bronze/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_4_bronze/default_legs.png"
+    },
+    "fire_female_4_gray": {
+      "base": "dragonmaid:textures/appearance/fan_v1/fire_female_4_gray/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_4_gray/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_4_gray/default_legs.png"
+    },
+    "fire_female_5_red": {
+      "base": "dragonmaid:textures/appearance/fan_v1/fire_female_5_red/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_red/default_outfit.png",
+      "hornModel": "dragonmaid:geo/appearance/fan_1219/fire_female_5/isolated_horns.geo.json",
+      "horn": "dragonmaid:textures/appearance/fan_1219/fire_female_5_red/author_horn.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_red/default_legs.png"
+    },
+    "fire_female_5_green": {
+      "base": "dragonmaid:textures/appearance/fan_v1/fire_female_5_green/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_green/default_outfit.png",
+      "hornModel": "dragonmaid:geo/appearance/fan_1219/fire_female_5/isolated_horns.geo.json",
+      "horn": "dragonmaid:textures/appearance/fan_1219/fire_female_5_green/author_horn.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_green/default_legs.png"
+    },
+    "fire_female_5_bronze": {
+      "base": "dragonmaid:textures/appearance/fan_v1/fire_female_5_bronze/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_bronze/default_outfit.png",
+      "hornModel": "dragonmaid:geo/appearance/fan_1219/fire_female_5/isolated_horns.geo.json",
+      "horn": "dragonmaid:textures/appearance/fan_1219/fire_female_5_bronze/author_horn.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_bronze/default_legs.png"
+    },
+    "fire_female_5_gray": {
+      "base": "dragonmaid:textures/appearance/fan_v1/fire_female_5_gray/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_gray/default_outfit.png",
+      "hornModel": "dragonmaid:geo/appearance/fan_1219/fire_female_5/isolated_horns.geo.json",
+      "horn": "dragonmaid:textures/appearance/fan_1219/fire_female_5_gray/author_horn.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_gray/default_legs.png"
+    },
+    "lightning_female_3_electric": {
+      "base": "dragonmaid:textures/appearance/fan_v1/lightning_female_3_electric/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_3_electric/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_3_electric/default_legs.png"
+    },
+    "lightning_female_3_amethyst": {
+      "base": "dragonmaid:textures/appearance/fan_v1/lightning_female_3_amethyst/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_3_amethyst/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_3_amethyst/default_legs.png"
+    },
+    "lightning_female_3_copper": {
+      "base": "dragonmaid:textures/appearance/fan_v1/lightning_female_3_copper/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_3_copper/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_3_copper/default_legs.png"
+    },
+    "lightning_female_3_black": {
+      "base": "dragonmaid:textures/appearance/fan_v1/lightning_female_3_black/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_3_black/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_3_black/default_legs.png"
+    },
+    "lightning_female_4_electric": {
+      "base": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_electric/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_4_electric/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_4_electric/default_legs.png"
+    },
+    "lightning_female_4_amethyst": {
+      "base": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_amethyst/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_4_amethyst/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_4_amethyst/default_legs.png"
+    },
+    "lightning_female_4_copper": {
+      "base": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_copper/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_4_copper/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_4_copper/default_legs.png"
+    },
+    "lightning_female_4_black": {
+      "base": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_black/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_4_black/default_outfit.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_4_black/default_legs.png"
+    },
+    "lightning_female_5_electric": {
+      "base": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_electric/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_electric/default_outfit.png",
+      "hornModel": "dragonmaid:geo/appearance/fan_1219/lightning_female_5/isolated_horns.geo.json",
+      "horn": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_electric/author_horn.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_electric/default_legs.png"
+    },
+    "lightning_female_5_amethyst": {
+      "base": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_amethyst/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_amethyst/default_outfit.png",
+      "hornModel": "dragonmaid:geo/appearance/fan_1219/lightning_female_5/isolated_horns.geo.json",
+      "horn": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_amethyst/author_horn.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_amethyst/default_legs.png"
+    },
+    "lightning_female_5_copper": {
+      "base": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_copper/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_copper/default_outfit.png",
+      "hornModel": "dragonmaid:geo/appearance/fan_1219/lightning_female_5/isolated_horns.geo.json",
+      "horn": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_copper/author_horn.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_copper/default_legs.png"
+    },
+    "lightning_female_5_black": {
+      "base": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_black/base.png",
+      "outfit": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_black/default_outfit.png",
+      "hornModel": "dragonmaid:geo/appearance/fan_1219/lightning_female_5/isolated_horns.geo.json",
+      "horn": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_black/author_horn.png",
+      "legs": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_black/default_legs.png"
+    }
+  },
+  "styles": {
+    "dragonmaid:hair_miya": {
+      "slot": "hair",
+      "author": "彌亞",
+      "variants": {
+        "ice_female_3_blue": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_3_blue/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/ice_female_3_hair.png"
+        },
+        "ice_female_3_white": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_3_white/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/ice_female_3_hair.png"
+        },
+        "ice_female_3_sapphire": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_3_sapphire/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/ice_female_3_hair.png"
+        },
+        "ice_female_3_siliver": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_3_siliver/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/ice_female_3_hair.png"
+        },
+        "ice_female_4_blue": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_4_blue/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/ice_female_4_hair.png"
+        },
+        "ice_female_4_white": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_4_white/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/ice_female_4_hair.png"
+        },
+        "ice_female_4_sapphire": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_4_sapphire/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/ice_female_4_hair.png"
+        },
+        "ice_female_4_siliver": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_4_siliver/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/ice_female_4_hair.png"
+        },
+        "ice_female_5_blue": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_blue/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/ice_female_5_hair.png"
+        },
+        "ice_female_5_white": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_white/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/ice_female_5_hair.png"
+        },
+        "ice_female_5_sapphire": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_sapphire/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/ice_female_5_hair.png"
+        },
+        "ice_female_5_siliver": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_siliver/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/ice_female_5_hair.png"
+        },
+        "fire_female_3_red": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_3_red/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/fire_female_3_hair.png"
+        },
+        "fire_female_3_green": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_3_green/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/fire_female_3_hair.png"
+        },
+        "fire_female_3_bronze": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_3_bronze/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/fire_female_3_hair.png"
+        },
+        "fire_female_3_gray": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_3_gray/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/fire_female_3_hair.png"
+        },
+        "fire_female_4_red": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_4_red/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/fire_female_4_hair.png"
+        },
+        "fire_female_4_green": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_4_green/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/fire_female_4_hair.png"
+        },
+        "fire_female_4_bronze": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_4_bronze/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/fire_female_4_hair.png"
+        },
+        "fire_female_4_gray": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_4_gray/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/fire_female_4_hair.png"
+        },
+        "fire_female_5_red": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_5_red/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/fire_female_5_hair.png"
+        },
+        "fire_female_5_green": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_5_green/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/fire_female_5_hair.png"
+        },
+        "fire_female_5_bronze": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_5_bronze/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/fire_female_5_hair.png"
+        },
+        "fire_female_5_gray": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_5_gray/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/fire_female_5_hair.png"
+        },
+        "lightning_female_3_electric": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_3_electric/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/lightning_female_3_hair.png"
+        },
+        "lightning_female_3_amethyst": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_3_amethyst/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/lightning_female_3_hair.png"
+        },
+        "lightning_female_3_copper": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_3_copper/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/lightning_female_3_hair.png"
+        },
+        "lightning_female_3_black": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_3_black/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/lightning_female_3_hair.png"
+        },
+        "lightning_female_4_electric": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_electric/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/lightning_female_4_hair.png"
+        },
+        "lightning_female_4_amethyst": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_amethyst/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/lightning_female_4_hair.png"
+        },
+        "lightning_female_4_copper": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_copper/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/lightning_female_4_hair.png"
+        },
+        "lightning_female_4_black": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_black/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/lightning_female_4_hair.png"
+        },
+        "lightning_female_5_electric": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_electric/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/lightning_female_5_hair.png"
+        },
+        "lightning_female_5_amethyst": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_amethyst/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/lightning_female_5_hair.png"
+        },
+        "lightning_female_5_copper": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_copper/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/lightning_female_5_hair.png"
+        },
+        "lightning_female_5_black": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_black/miya_hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/lightning_female_5_hair.png"
+        }
+      },
+      "ear": "dragonmaid:ear_miya"
+    },
+    "dragonmaid:face_miya": {
+      "slot": "face",
+      "author": "彌亞",
+      "variants": {
+        "ice_female_3_blue": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_3_blue/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_3/miya_face.geo.json",
+          "caps": 1
+        },
+        "ice_female_3_white": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_3_white/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_3/miya_face.geo.json",
+          "caps": 1
+        },
+        "ice_female_3_sapphire": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_3_sapphire/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_3/miya_face.geo.json",
+          "caps": 1
+        },
+        "ice_female_3_siliver": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_3_siliver/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_3/miya_face.geo.json",
+          "caps": 1
+        },
+        "ice_female_4_blue": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_4_blue/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_4/miya_face.geo.json",
+          "caps": 1
+        },
+        "ice_female_4_white": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_4_white/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_4/miya_face.geo.json",
+          "caps": 1
+        },
+        "ice_female_4_sapphire": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_4_sapphire/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_4/miya_face.geo.json",
+          "caps": 1
+        },
+        "ice_female_4_siliver": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_4_siliver/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_4/miya_face.geo.json",
+          "caps": 1
+        },
+        "ice_female_5_blue": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_blue/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_5/miya_face.geo.json",
+          "caps": 1
+        },
+        "ice_female_5_white": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_white/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_5/miya_face.geo.json",
+          "caps": 1
+        },
+        "ice_female_5_sapphire": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_sapphire/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_5/miya_face.geo.json",
+          "caps": 1
+        },
+        "ice_female_5_siliver": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_siliver/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_5/miya_face.geo.json",
+          "caps": 1
+        },
+        "fire_female_3_red": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_3_red/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/fire_female_3/miya_face.geo.json",
+          "caps": 1
+        },
+        "fire_female_3_green": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_3_green/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/fire_female_3/miya_face.geo.json",
+          "caps": 1
+        },
+        "fire_female_3_bronze": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_3_bronze/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/fire_female_3/miya_face.geo.json",
+          "caps": 1
+        },
+        "fire_female_3_gray": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_3_gray/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/fire_female_3/miya_face.geo.json",
+          "caps": 1
+        },
+        "fire_female_4_red": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_4_red/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/fire_female_4/miya_face.geo.json",
+          "caps": 1
+        },
+        "fire_female_4_green": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_4_green/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/fire_female_4/miya_face.geo.json",
+          "caps": 1
+        },
+        "fire_female_4_bronze": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_4_bronze/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/fire_female_4/miya_face.geo.json",
+          "caps": 1
+        },
+        "fire_female_4_gray": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_4_gray/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/fire_female_4/miya_face.geo.json",
+          "caps": 1
+        },
+        "fire_female_5_red": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_5_red/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/fire_female_5/miya_face.geo.json",
+          "caps": 1
+        },
+        "fire_female_5_green": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_5_green/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/fire_female_5/miya_face.geo.json",
+          "caps": 1
+        },
+        "fire_female_5_bronze": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_5_bronze/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/fire_female_5/miya_face.geo.json",
+          "caps": 1
+        },
+        "fire_female_5_gray": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_5_gray/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/fire_female_5/miya_face.geo.json",
+          "caps": 1
+        },
+        "lightning_female_3_electric": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_3_electric/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/lightning_female_3/miya_face.geo.json",
+          "caps": 1
+        },
+        "lightning_female_3_amethyst": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_3_amethyst/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/lightning_female_3/miya_face.geo.json",
+          "caps": 1
+        },
+        "lightning_female_3_copper": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_3_copper/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/lightning_female_3/miya_face.geo.json",
+          "caps": 1
+        },
+        "lightning_female_3_black": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_3_black/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/lightning_female_3/miya_face.geo.json",
+          "caps": 1
+        },
+        "lightning_female_4_electric": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_electric/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/lightning_female_4/miya_face.geo.json",
+          "caps": 1
+        },
+        "lightning_female_4_amethyst": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_amethyst/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/lightning_female_4/miya_face.geo.json",
+          "caps": 1
+        },
+        "lightning_female_4_copper": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_copper/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/lightning_female_4/miya_face.geo.json",
+          "caps": 1
+        },
+        "lightning_female_4_black": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_black/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/lightning_female_4/miya_face.geo.json",
+          "caps": 1
+        },
+        "lightning_female_5_electric": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_electric/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/lightning_female_5/miya_face.geo.json",
+          "caps": 1
+        },
+        "lightning_female_5_amethyst": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_amethyst/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/lightning_female_5/miya_face.geo.json",
+          "caps": 1
+        },
+        "lightning_female_5_copper": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_copper/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/lightning_female_5/miya_face.geo.json",
+          "caps": 1
+        },
+        "lightning_female_5_black": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_black/miya_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/lightning_female_5/miya_face.geo.json",
+          "caps": 1
+        }
+      }
+    },
+    "dragonmaid:outfit_miya": {
+      "slot": "outfit",
+      "author": "彌亞",
+      "variants": {
+        "ice_female_3_blue": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_3_blue/miya_outfit.png"
+        },
+        "ice_female_3_white": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_3_white/miya_outfit.png"
+        },
+        "ice_female_3_sapphire": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_3_sapphire/miya_outfit.png"
+        },
+        "ice_female_3_siliver": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_3_siliver/miya_outfit.png"
+        },
+        "ice_female_4_blue": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_4_blue/miya_outfit.png"
+        },
+        "ice_female_4_white": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_4_white/miya_outfit.png"
+        },
+        "ice_female_4_sapphire": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_4_sapphire/miya_outfit.png"
+        },
+        "ice_female_4_siliver": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_4_siliver/miya_outfit.png"
+        },
+        "ice_female_5_blue": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_blue/miya_outfit.png"
+        },
+        "ice_female_5_white": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_white/miya_outfit.png"
+        },
+        "ice_female_5_sapphire": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_sapphire/miya_outfit.png"
+        },
+        "ice_female_5_siliver": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_siliver/miya_outfit.png"
+        },
+        "fire_female_3_red": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_3_red/miya_outfit.png"
+        },
+        "fire_female_3_green": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_3_green/miya_outfit.png"
+        },
+        "fire_female_3_bronze": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_3_bronze/miya_outfit.png"
+        },
+        "fire_female_3_gray": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_3_gray/miya_outfit.png"
+        },
+        "fire_female_4_red": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_4_red/miya_outfit.png"
+        },
+        "fire_female_4_green": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_4_green/miya_outfit.png"
+        },
+        "fire_female_4_bronze": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_4_bronze/miya_outfit.png"
+        },
+        "fire_female_4_gray": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_4_gray/miya_outfit.png"
+        },
+        "fire_female_5_red": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_red/miya_outfit.png"
+        },
+        "fire_female_5_green": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_green/miya_outfit.png"
+        },
+        "fire_female_5_bronze": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_bronze/miya_outfit.png"
+        },
+        "fire_female_5_gray": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_gray/miya_outfit.png"
+        },
+        "lightning_female_3_electric": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_3_electric/miya_outfit.png"
+        },
+        "lightning_female_3_amethyst": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_3_amethyst/miya_outfit.png"
+        },
+        "lightning_female_3_copper": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_3_copper/miya_outfit.png"
+        },
+        "lightning_female_3_black": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_3_black/miya_outfit.png"
+        },
+        "lightning_female_4_electric": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_4_electric/miya_outfit.png"
+        },
+        "lightning_female_4_amethyst": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_4_amethyst/miya_outfit.png"
+        },
+        "lightning_female_4_copper": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_4_copper/miya_outfit.png"
+        },
+        "lightning_female_4_black": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_4_black/miya_outfit.png"
+        },
+        "lightning_female_5_electric": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_electric/miya_outfit.png"
+        },
+        "lightning_female_5_amethyst": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_amethyst/miya_outfit.png"
+        },
+        "lightning_female_5_copper": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_copper/miya_outfit.png"
+        },
+        "lightning_female_5_black": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_black/miya_outfit.png"
+        }
+      }
+    },
+    "dragonmaid:tail_miya": {
+      "slot": "tail",
+      "author": "彌亞",
+      "variants": {
+        "ice_female_3_blue": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_3_blue/miya_tail.png"
+        },
+        "ice_female_3_white": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_3_white/miya_tail.png"
+        },
+        "ice_female_3_sapphire": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_3_sapphire/miya_tail.png"
+        },
+        "ice_female_3_siliver": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_3_siliver/miya_tail.png"
+        },
+        "ice_female_4_blue": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_4_blue/miya_tail.png"
+        },
+        "ice_female_4_white": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_4_white/miya_tail.png"
+        },
+        "ice_female_4_sapphire": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_4_sapphire/miya_tail.png"
+        },
+        "ice_female_4_siliver": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_4_siliver/miya_tail.png"
+        },
+        "ice_female_5_blue": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_blue/miya_tail.png"
+        },
+        "ice_female_5_white": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_white/miya_tail.png"
+        },
+        "ice_female_5_sapphire": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_sapphire/miya_tail.png"
+        },
+        "ice_female_5_siliver": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_siliver/miya_tail.png"
+        },
+        "fire_female_4_red": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_4_red/miya_tail.png"
+        },
+        "fire_female_4_green": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_4_green/miya_tail.png"
+        },
+        "fire_female_4_bronze": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_4_bronze/miya_tail.png"
+        },
+        "fire_female_4_gray": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_4_gray/miya_tail.png"
+        },
+        "fire_female_5_red": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_5_red/miya_tail.png"
+        },
+        "fire_female_5_green": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_5_green/miya_tail.png"
+        },
+        "fire_female_5_bronze": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_5_bronze/miya_tail.png"
+        },
+        "fire_female_5_gray": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_5_gray/miya_tail.png"
+        },
+        "lightning_female_4_electric": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_electric/miya_tail.png"
+        },
+        "lightning_female_4_amethyst": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_amethyst/miya_tail.png"
+        },
+        "lightning_female_4_copper": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_copper/miya_tail.png"
+        },
+        "lightning_female_4_black": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_black/miya_tail.png"
+        },
+        "lightning_female_5_electric": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_electric/miya_tail.png"
+        },
+        "lightning_female_5_amethyst": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_amethyst/miya_tail.png"
+        },
+        "lightning_female_5_copper": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_copper/miya_tail.png"
+        },
+        "lightning_female_5_black": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_black/miya_tail.png"
+        }
+      }
+    },
+    "dragonmaid:ear_miya": {
+      "slot": "ear",
+      "author": "彌亞",
+      "variants": {
+        "ice_female_3_sapphire": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_3_sapphire/miya_ear.png"
+        },
+        "ice_female_4_blue": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_4_blue/miya_ear.png"
+        },
+        "ice_female_4_white": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_4_white/miya_ear.png"
+        },
+        "ice_female_4_sapphire": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_4_sapphire/miya_ear.png"
+        },
+        "ice_female_4_siliver": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_4_siliver/miya_ear.png"
+        },
+        "ice_female_5_blue": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_blue/miya_ear.png"
+        },
+        "ice_female_5_white": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_white/miya_ear.png"
+        },
+        "ice_female_5_sapphire": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_sapphire/miya_ear.png"
+        },
+        "ice_female_5_siliver": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_siliver/miya_ear.png"
+        },
+        "fire_female_4_red": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_4_red/miya_ear.png"
+        },
+        "fire_female_4_green": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_4_green/miya_ear.png"
+        },
+        "fire_female_4_bronze": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_4_bronze/miya_ear.png"
+        },
+        "fire_female_4_gray": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_4_gray/miya_ear.png"
+        },
+        "fire_female_5_red": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_5_red/miya_ear.png"
+        },
+        "fire_female_5_green": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_5_green/miya_ear.png"
+        },
+        "fire_female_5_bronze": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_5_bronze/miya_ear.png"
+        },
+        "fire_female_5_gray": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_5_gray/miya_ear.png"
+        },
+        "lightning_female_4_electric": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_electric/miya_ear.png"
+        },
+        "lightning_female_4_amethyst": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_amethyst/miya_ear.png"
+        },
+        "lightning_female_4_copper": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_copper/miya_ear.png"
+        },
+        "lightning_female_4_black": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_black/miya_ear.png"
+        },
+        "lightning_female_5_electric": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_electric/miya_ear.png"
+        },
+        "lightning_female_5_amethyst": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_amethyst/miya_ear.png"
+        },
+        "lightning_female_5_copper": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_copper/miya_ear.png"
+        },
+        "lightning_female_5_black": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_black/miya_ear.png"
+        }
+      }
+    },
+    "dragonmaid:wing_miya": {
+      "slot": "wing",
+      "author": "彌亞",
+      "variants": {
+        "ice_female_4_blue": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_4_blue/miya_wing.png"
+        },
+        "ice_female_4_white": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_4_white/miya_wing.png"
+        },
+        "ice_female_4_sapphire": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_4_sapphire/miya_wing.png"
+        },
+        "ice_female_4_siliver": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_4_siliver/miya_wing.png"
+        },
+        "ice_female_5_blue": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_blue/miya_wing.png"
+        },
+        "ice_female_5_white": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_white/miya_wing.png"
+        },
+        "ice_female_5_sapphire": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_sapphire/miya_wing.png"
+        },
+        "ice_female_5_siliver": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_siliver/miya_wing.png"
+        },
+        "fire_female_4_red": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_4_red/miya_wing.png"
+        },
+        "fire_female_4_green": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_4_green/miya_wing.png"
+        },
+        "fire_female_4_bronze": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_4_bronze/miya_wing.png"
+        },
+        "fire_female_4_gray": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_4_gray/miya_wing.png"
+        },
+        "fire_female_5_red": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_5_red/miya_wing.png"
+        },
+        "fire_female_5_green": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_5_green/miya_wing.png"
+        },
+        "fire_female_5_bronze": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_5_bronze/miya_wing.png"
+        },
+        "fire_female_5_gray": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/fire_female_5_gray/miya_wing.png"
+        },
+        "lightning_female_4_electric": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_electric/miya_wing.png"
+        },
+        "lightning_female_4_amethyst": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_amethyst/miya_wing.png"
+        },
+        "lightning_female_4_copper": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_copper/miya_wing.png"
+        },
+        "lightning_female_4_black": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_black/miya_wing.png"
+        },
+        "lightning_female_5_electric": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_electric/miya_wing.png"
+        },
+        "lightning_female_5_amethyst": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_amethyst/miya_wing.png"
+        },
+        "lightning_female_5_copper": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_copper/miya_wing.png"
+        },
+        "lightning_female_5_black": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_black/miya_wing.png"
+        }
+      }
+    },
+    "dragonmaid:hair_trial": {
+      "slot": "hair",
+      "label": "hair_trial",
+      "author": "发光的三极管",
+      "variants": {
+        "ice_female_5_blue": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/ice_female_5_blue/hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/ice_female_5_hair.png"
+        },
+        "ice_female_5_white": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/ice_female_5_white/hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/ice_female_5_hair.png"
+        },
+        "ice_female_5_sapphire": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/ice_female_5_sapphire/hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/ice_female_5_hair.png"
+        },
+        "ice_female_5_siliver": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/ice_female_5_siliver/hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/ice_female_5_hair.png"
+        },
+        "fire_female_5_bronze": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_bronze/hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/fire_female_5_hair.png"
+        },
+        "fire_female_5_gray": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_gray/hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/fire_female_5_hair.png"
+        },
+        "fire_female_5_green": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_green/hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/fire_female_5_hair.png"
+        },
+        "fire_female_5_red": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_red/hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/fire_female_5_hair.png"
+        },
+        "lightning_female_5_amethyst": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_amethyst/hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/lightning_female_5_hair.png"
+        },
+        "lightning_female_5_black": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_black/hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/lightning_female_5_hair.png"
+        },
+        "lightning_female_5_copper": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_copper/hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/lightning_female_5_hair.png"
+        },
+        "lightning_female_5_electric": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_electric/hair.png",
+          "mask": "dragonmaid:textures/appearance/fan_v1/masks/lightning_female_5_hair.png"
+        }
+      },
+      "ear": "dragonmaid:ear_trial",
+      "horn": "dragonmaid:horn_trial"
+    },
+    "dragonmaid:face_trial": {
+      "slot": "face",
+      "label": "face_trial",
+      "author": "发光的三极管",
+      "variants": {
+        "ice_female_5_blue": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_blue/trial_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_5/trial_face.geo.json",
+          "caps": 2
+        },
+        "ice_female_5_white": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_white/trial_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_5/trial_face.geo.json",
+          "caps": 2
+        },
+        "ice_female_5_sapphire": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_sapphire/trial_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_5/trial_face.geo.json",
+          "caps": 2
+        },
+        "ice_female_5_siliver": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_siliver/trial_face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_5/trial_face.geo.json",
+          "caps": 2
+        },
+        "fire_female_5_bronze": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_bronze/face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_5/trial_face.geo.json",
+          "caps": 2
+        },
+        "fire_female_5_gray": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_gray/face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_5/trial_face.geo.json",
+          "caps": 2
+        },
+        "fire_female_5_green": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_green/face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_5/trial_face.geo.json",
+          "caps": 2
+        },
+        "fire_female_5_red": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_red/face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_5/trial_face.geo.json",
+          "caps": 2
+        },
+        "lightning_female_5_amethyst": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_amethyst/face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_5/trial_face.geo.json",
+          "caps": 2
+        },
+        "lightning_female_5_black": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_black/face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_5/trial_face.geo.json",
+          "caps": 2
+        },
+        "lightning_female_5_copper": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_copper/face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_5/trial_face.geo.json",
+          "caps": 2
+        },
+        "lightning_female_5_electric": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_electric/face.png",
+          "model": "dragonmaid:geo/appearance/fan_v1/ice_female_5/trial_face.geo.json",
+          "caps": 2
+        }
+      }
+    },
+    "dragonmaid:outfit_trial": {
+      "slot": "outfit",
+      "label": "outfit_trial",
+      "author": "发光的三极管",
+      "variants": {
+        "ice_female_5_blue": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_blue/trial_outfit.png"
+        },
+        "ice_female_5_white": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_white/trial_outfit.png"
+        },
+        "ice_female_5_sapphire": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_sapphire/trial_outfit.png"
+        },
+        "ice_female_5_siliver": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_siliver/trial_outfit.png"
+        },
+        "fire_female_5_red": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_red/trial_outfit.png"
+        },
+        "fire_female_5_green": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_green/trial_outfit.png"
+        },
+        "fire_female_5_bronze": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_bronze/trial_outfit.png"
+        },
+        "fire_female_5_gray": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_gray/trial_outfit.png"
+        },
+        "lightning_female_5_electric": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_electric/trial_outfit.png"
+        },
+        "lightning_female_5_amethyst": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_amethyst/trial_outfit.png"
+        },
+        "lightning_female_5_copper": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_copper/trial_outfit.png"
+        },
+        "lightning_female_5_black": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_black/trial_outfit.png"
+        }
+      }
+    },
+    "dragonmaid:wing_trial": {
+      "slot": "wing",
+      "label": "wing_trial",
+      "author": "发光的三极管",
+      "variants": {
+        "ice_female_5_blue": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/ice_female_5_blue/wing.png"
+        },
+        "ice_female_5_white": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/ice_female_5_white/wing.png"
+        },
+        "ice_female_5_sapphire": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/ice_female_5_sapphire/wing.png"
+        },
+        "ice_female_5_siliver": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/ice_female_5_siliver/wing.png"
+        },
+        "fire_female_5_bronze": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_bronze/wing.png"
+        },
+        "fire_female_5_gray": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_gray/wing.png"
+        },
+        "fire_female_5_green": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_green/wing.png"
+        },
+        "fire_female_5_red": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_red/wing.png"
+        },
+        "lightning_female_5_amethyst": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_amethyst/wing.png"
+        },
+        "lightning_female_5_black": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_black/wing.png"
+        },
+        "lightning_female_5_copper": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_copper/wing.png"
+        },
+        "lightning_female_5_electric": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_electric/wing.png"
+        }
+      }
+    },
+    "dragonmaid:tail_trial": {
+      "slot": "tail",
+      "label": "tail_trial",
+      "author": "发光的三极管",
+      "variants": {
+        "ice_female_5_blue": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_blue/trial_tail.png",
+          "isolate": true
+        },
+        "ice_female_5_white": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_white/trial_tail.png",
+          "isolate": true
+        },
+        "ice_female_5_sapphire": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_sapphire/trial_tail.png",
+          "isolate": true
+        },
+        "ice_female_5_siliver": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_siliver/trial_tail.png",
+          "isolate": true
+        },
+        "fire_female_5_bronze": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_bronze/tail.png",
+          "isolate": true
+        },
+        "fire_female_5_gray": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_gray/tail.png",
+          "isolate": true
+        },
+        "fire_female_5_green": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_green/tail.png",
+          "isolate": true
+        },
+        "fire_female_5_red": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_red/tail.png",
+          "isolate": true
+        },
+        "lightning_female_5_amethyst": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_amethyst/tail.png",
+          "isolate": true
+        },
+        "lightning_female_5_black": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_black/tail.png",
+          "isolate": true
+        },
+        "lightning_female_5_copper": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_copper/tail.png",
+          "isolate": true
+        },
+        "lightning_female_5_electric": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_electric/tail.png",
+          "isolate": true
+        }
+      }
+    },
+    "dragonmaid:ear_trial": {
+      "slot": "ear",
+      "author": "发光的三极管",
+      "variants": {
+        "ice_female_5_blue": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_blue/trial_ear.png"
+        },
+        "ice_female_5_white": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_white/trial_ear.png"
+        },
+        "ice_female_5_sapphire": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_sapphire/trial_ear.png"
+        },
+        "ice_female_5_siliver": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_siliver/trial_ear.png"
+        },
+        "fire_female_5_bronze": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_bronze/ear.png"
+        },
+        "fire_female_5_gray": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_gray/ear.png"
+        },
+        "fire_female_5_green": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_green/ear.png"
+        },
+        "fire_female_5_red": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_red/ear.png"
+        },
+        "lightning_female_5_amethyst": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_amethyst/ear.png"
+        },
+        "lightning_female_5_black": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_black/ear.png"
+        },
+        "lightning_female_5_copper": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_copper/ear.png"
+        },
+        "lightning_female_5_electric": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_electric/ear.png"
+        }
+      }
+    },
+    "dragonmaid:horn_trial": {
+      "slot": "horn",
+      "author": "发光的三极管",
+      "variants": {
+        "ice_female_5_blue": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_blue/trial_horn.png",
+          "isolate": true
+        },
+        "ice_female_5_white": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_white/trial_horn.png",
+          "isolate": true
+        },
+        "ice_female_5_sapphire": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_sapphire/trial_horn.png",
+          "isolate": true
+        },
+        "ice_female_5_siliver": {
+          "texture": "dragonmaid:textures/appearance/fan_v1/ice_female_5_siliver/trial_horn.png",
+          "isolate": true
+        },
+        "fire_female_5_bronze": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_bronze/horn.png",
+          "isolate": true
+        },
+        "fire_female_5_gray": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_gray/horn.png",
+          "isolate": true
+        },
+        "fire_female_5_green": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_green/horn.png",
+          "isolate": true
+        },
+        "fire_female_5_red": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/fire_female_5_red/horn.png",
+          "isolate": true
+        },
+        "lightning_female_5_amethyst": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_amethyst/horn.png",
+          "isolate": true
+        },
+        "lightning_female_5_black": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_black/horn.png",
+          "isolate": true
+        },
+        "lightning_female_5_copper": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_copper/horn.png",
+          "isolate": true
+        },
+        "lightning_female_5_electric": {
+          "texture": "dragonmaid:textures/appearance/fan_1219/lightning_female_5_electric/horn.png",
+          "isolate": true
+        }
+      }
+    },
+    "dragonmaid:hair_tongxing": {
+      "slot": "hair",
+      "variants": {
+        "fire_female_5_red": {
+          "texture": "dragonmaid:textures/appearance/tongxing/fire_dragon_female_red_5_128.png",
+          "sheetLabel": "tongxing"
+        },
+        "fire_male_5_red": {
+          "texture": "dragonmaid:textures/appearance/tongxing/fire_dragon_male_red_5_128.png",
+          "sheetLabel": "tongxing"
+        },
+        "ice_female_5_white": {
+          "texture": "dragonmaid:textures/appearance/tongxing/ice_dragon_female_white_5_128.png",
+          "sheetLabel": "tongxing"
+        },
+        "ice_male_5_white": {
+          "texture": "dragonmaid:textures/appearance/tongxing/ice_dragon_male_white_5_128.png",
+          "sheetLabel": "tongxing"
+        },
+        "lightning_female_5_amethyst": {
+          "texture": "dragonmaid:textures/appearance/tongxing/lightning_dragon_female_amethyst_5_128.png",
+          "sheetLabel": "tongxing"
+        },
+        "lightning_male_5_amethyst": {
+          "texture": "dragonmaid:textures/appearance/tongxing/lightning_dragon_male_amethyst_5_128.png",
+          "sheetLabel": "tongxing"
+        }
+      }
+    },
+    "dragonmaid:face_tongxing": {
+      "slot": "face",
+      "variants": {
+        "fire_female_5_red": {
+          "texture": "dragonmaid:textures/appearance/tongxing/fire_dragon_female_red_5_128.png",
+          "sheetLabel": "tongxing"
+        },
+        "fire_male_5_red": {
+          "texture": "dragonmaid:textures/appearance/tongxing/fire_dragon_male_red_5_128.png",
+          "sheetLabel": "uncovered"
+        },
+        "ice_female_5_white": {
+          "texture": "dragonmaid:textures/appearance/tongxing/ice_dragon_female_white_5_128.png",
+          "sheetLabel": "tongxing"
+        },
+        "ice_male_5_white": {
+          "texture": "dragonmaid:textures/appearance/tongxing/ice_dragon_male_white_5_128.png",
+          "sheetLabel": "tongxing"
+        },
+        "lightning_female_5_amethyst": {
+          "texture": "dragonmaid:textures/appearance/tongxing/lightning_dragon_female_amethyst_5_128.png",
+          "sheetLabel": "tongxing"
+        },
+        "lightning_male_5_amethyst": {
+          "texture": "dragonmaid:textures/appearance/tongxing/lightning_dragon_male_amethyst_5_128.png",
+          "sheetLabel": "tongxing"
+        }
+      }
+    },
+    "dragonmaid:outfit_tongxing": {
+      "slot": "outfit",
+      "variants": {
+        "fire_male_5_red": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_male_5_red/tongxing_outfit.png",
+          "sheetLabel": "tongxing",
+          "mask": "dragonmaid:textures/appearance/wardrobe_split/masks/outfit.png"
+        },
+        "ice_male_5_white": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_male_5_white/tongxing_outfit.png",
+          "sheetLabel": "tongxing",
+          "mask": "dragonmaid:textures/appearance/wardrobe_split/masks/outfit.png"
+        },
+        "lightning_male_5_amethyst": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_male_5_amethyst/tongxing_outfit.png",
+          "sheetLabel": "tongxing",
+          "mask": "dragonmaid:textures/appearance/wardrobe_split/masks/outfit.png"
+        },
+        "ice_female_5_white": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_white/tongxing_outfit.png",
+          "sheetLabel": "tongxing",
+          "mask": "dragonmaid:textures/appearance/wardrobe_split/masks/outfit.png"
+        },
+        "fire_female_5_red": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_red/tongxing_outfit.png",
+          "sheetLabel": "tongxing",
+          "mask": "dragonmaid:textures/appearance/wardrobe_split/masks/outfit.png"
+        },
+        "lightning_female_5_amethyst": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_amethyst/tongxing_outfit.png",
+          "sheetLabel": "tongxing",
+          "mask": "dragonmaid:textures/appearance/wardrobe_split/masks/outfit.png"
+        }
+      }
+    },
+    "dragonmaid:face_tongxing_scarf": {
+      "slot": "face",
+      "variants": {
+        "fire_male_5_red": {
+          "texture": "dragonmaid:textures/appearance/tongxing/fire_dragon_male_red_5_scarf_128.png",
+          "sheetLabel": "sand_scarf"
+        }
+      }
+    },
+    "dragonmaid:legs_miya": {
+      "slot": "legs",
+      "sameAsDefault": ["ice_female_3_blue"],
+      "author": "彌亞",
+      "variants": {
+        "ice_female_3_white": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_3_white/miya_legs.png"
+        },
+        "ice_female_3_sapphire": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_3_sapphire/miya_legs.png"
+        },
+        "ice_female_3_siliver": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_3_siliver/miya_legs.png"
+        },
+        "ice_female_4_blue": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_4_blue/miya_legs.png"
+        },
+        "ice_female_4_white": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_4_white/miya_legs.png"
+        },
+        "ice_female_4_sapphire": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_4_sapphire/miya_legs.png"
+        },
+        "ice_female_4_siliver": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_4_siliver/miya_legs.png"
+        },
+        "ice_female_5_blue": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_blue/miya_legs.png"
+        },
+        "ice_female_5_white": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_white/miya_legs.png"
+        },
+        "ice_female_5_sapphire": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_sapphire/miya_legs.png"
+        },
+        "ice_female_5_siliver": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_siliver/miya_legs.png"
+        },
+        "fire_female_3_red": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_3_red/miya_legs.png"
+        },
+        "fire_female_3_green": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_3_green/miya_legs.png"
+        },
+        "fire_female_3_bronze": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_3_bronze/miya_legs.png"
+        },
+        "fire_female_3_gray": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_3_gray/miya_legs.png"
+        },
+        "fire_female_4_red": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_4_red/miya_legs.png"
+        },
+        "fire_female_4_green": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_4_green/miya_legs.png"
+        },
+        "fire_female_4_bronze": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_4_bronze/miya_legs.png"
+        },
+        "fire_female_4_gray": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_4_gray/miya_legs.png"
+        },
+        "fire_female_5_red": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_red/miya_legs.png"
+        },
+        "fire_female_5_green": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_green/miya_legs.png"
+        },
+        "fire_female_5_bronze": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_bronze/miya_legs.png"
+        },
+        "fire_female_5_gray": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_gray/miya_legs.png"
+        },
+        "lightning_female_3_electric": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_3_electric/miya_legs.png"
+        },
+        "lightning_female_3_amethyst": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_3_amethyst/miya_legs.png"
+        },
+        "lightning_female_3_copper": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_3_copper/miya_legs.png"
+        },
+        "lightning_female_3_black": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_3_black/miya_legs.png"
+        },
+        "lightning_female_4_electric": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_4_electric/miya_legs.png"
+        },
+        "lightning_female_4_amethyst": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_4_amethyst/miya_legs.png"
+        },
+        "lightning_female_4_copper": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_4_copper/miya_legs.png"
+        },
+        "lightning_female_4_black": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_4_black/miya_legs.png"
+        },
+        "lightning_female_5_electric": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_electric/miya_legs.png"
+        },
+        "lightning_female_5_amethyst": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_amethyst/miya_legs.png"
+        },
+        "lightning_female_5_copper": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_copper/miya_legs.png"
+        },
+        "lightning_female_5_black": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_black/miya_legs.png"
+        }
+      }
+    },
+    "dragonmaid:legs_trial": {
+      "slot": "legs",
+      "label": "legs_trial",
+      "author": "发光的三极管",
+      "variants": {
+        "ice_female_5_blue": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_blue/trial_legs.png"
+        },
+        "ice_female_5_white": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_white/trial_legs.png"
+        },
+        "ice_female_5_sapphire": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_sapphire/trial_legs.png"
+        },
+        "ice_female_5_siliver": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_siliver/trial_legs.png"
+        },
+        "fire_female_5_red": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_red/trial_legs.png"
+        },
+        "fire_female_5_green": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_green/trial_legs.png"
+        },
+        "fire_female_5_bronze": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_bronze/trial_legs.png"
+        },
+        "fire_female_5_gray": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_gray/trial_legs.png"
+        },
+        "lightning_female_5_electric": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_electric/trial_legs.png"
+        },
+        "lightning_female_5_amethyst": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_amethyst/trial_legs.png"
+        },
+        "lightning_female_5_copper": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_copper/trial_legs.png"
+        },
+        "lightning_female_5_black": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_black/trial_legs.png"
+        }
+      }
+    },
+    "dragonmaid:legs_tongxing": {
+      "slot": "legs",
+      "variants": {
+        "fire_male_5_red": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_male_5_red/tongxing_legs.png",
+          "sheetLabel": "tongxing",
+          "mask": "dragonmaid:textures/appearance/wardrobe_split/masks/legs.png"
+        },
+        "ice_male_5_white": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_male_5_white/tongxing_legs.png",
+          "sheetLabel": "tongxing",
+          "mask": "dragonmaid:textures/appearance/wardrobe_split/masks/legs.png"
+        },
+        "lightning_male_5_amethyst": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_male_5_amethyst/tongxing_legs.png",
+          "sheetLabel": "tongxing",
+          "mask": "dragonmaid:textures/appearance/wardrobe_split/masks/legs.png"
+        },
+        "ice_female_5_white": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/ice/ice_female_5_white/tongxing_legs.png",
+          "sheetLabel": "tongxing",
+          "mask": "dragonmaid:textures/appearance/wardrobe_split/masks/legs.png"
+        },
+        "fire_female_5_red": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/fire/fire_female_5_red/tongxing_legs.png",
+          "sheetLabel": "tongxing",
+          "mask": "dragonmaid:textures/appearance/wardrobe_split/masks/legs.png"
+        },
+        "lightning_female_5_amethyst": {
+          "texture": "dragonmaid:textures/appearance/wardrobe_split/lightning/lightning_female_5_amethyst/tongxing_legs.png",
+          "sheetLabel": "tongxing",
+          "mask": "dragonmaid:textures/appearance/wardrobe_split/masks/legs.png"
+        }
+      }
+    }
+  }
+}

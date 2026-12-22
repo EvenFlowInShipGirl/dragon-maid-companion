@@ -56,10 +56,12 @@ public final class BuckthornDragonMealItem extends Item {
         Level level = context.getLevel();
         BlockPos support = context.getClickedPos();
         BlockPos pos = support.above();
+        AABB bounds = ModEntities.BUCKTHORN_BAIT.get().getDimensions()
+                .makeBoundingBox(pos.getX() + .5, pos.getY(), pos.getZ() + .5);
         if (!player.mayUseItemAt(pos, Direction.UP, context.getItemInHand())
                 || !level.mayInteract(player, pos) || !level.getFluidState(pos).isEmpty()
                 || !level.getBlockState(support).isFaceSturdy(level, support, Direction.UP)
-                || !level.getEntitiesOfClass(BuckthornBait.class, new AABB(pos)).isEmpty()) return InteractionResult.FAIL;
+                || !level.getEntitiesOfClass(BuckthornBait.class, bounds).isEmpty()) return InteractionResult.FAIL;
         if (level instanceof ServerLevel server) {
             BuckthornBait bait = ModEntities.BUCKTHORN_BAIT.get().create(server);
             if (bait == null) return InteractionResult.FAIL;
@@ -114,6 +116,7 @@ public final class BuckthornDragonMealItem extends Item {
         tooltip.add(Component.translatable(TOOLTIP + "effects").withStyle(ChatFormatting.GRAY));
         tooltip.add(Component.translatable(TOOLTIP + "wild").withStyle(ChatFormatting.GRAY));
         tooltip.add(Component.translatable(TOOLTIP + "place", BuckthornBait.RANGE).withStyle(ChatFormatting.GRAY));
+        tooltip.add(Component.translatable(TOOLTIP + "retrieve").withStyle(ChatFormatting.GRAY));
     }
 
     private static final class ClientTooltip {

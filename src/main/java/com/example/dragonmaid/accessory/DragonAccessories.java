@@ -32,7 +32,7 @@ public final class DragonAccessories {
     private static final UUID ARMOR_ID = UUID.fromString("ad50241b-983f-4b85-9134-e89459abe1e0");
     private static final UUID ARMOR_TOUGHNESS_ID = UUID.fromString("ecdd60cc-e743-4b1e-8eac-33cddf1d58f3");
     public static final int REGENERATION_INTERVAL = 50;
-    public static final int MAX_SLOTS = 5;
+    public static final int MAX_SLOTS = AccessoryRules.MAX_SLOTS;
 
     private DragonAccessories() {}
 
@@ -100,8 +100,7 @@ public final class DragonAccessories {
 
     /** Real growth, rather than the miniature charm's appearance, grants the two base slots. */
     public static int unlockedSlots(int growthStage, int knowledgeLevel) {
-        int growthSlots = growthStage >= 3 ? 2 : 1;
-        return growthSlots + Math.max(0, Math.min(3, knowledgeLevel));
+        return AccessoryRules.unlockedSlots(growthStage, knowledgeLevel);
     }
 
     static int bonusStorageSlots(EntityDragonBase dragon) {

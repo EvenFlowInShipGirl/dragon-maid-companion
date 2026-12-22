@@ -10,6 +10,9 @@
 - 用伙伴的行囊运送物资，让它帮忙拾取附近的掉落物。
 - 骑乘人形伙伴在地面移动，成长到一定阶段后还可以载人飞行。
 - 让伙伴护卫、协战，见识三种龙各自的战斗招式。
+- 为每位伙伴分别设置主动攻击、仅反击和禁止攻击的生物名单。
+- 用龙相镜自由搭配五官、服饰和翅膀。换装作品中收录了 **彌亞** 和 **发光的三极管** 的投稿。
+- 陪伴和喂食能增进好感。好感满时，伙伴会在危急关头分出自己的生命救你。
 - 在创建世界时选一位起始伙伴，也可以在冒险中找到并养育自己的龙。
 - 游戏内的《龙女仆手册》介绍喂养、化形、装备和骑乘。
 
@@ -26,6 +29,8 @@
 ```
 
 macOS 或 Linux 可以运行 `sh ./gradlew build -PreleaseWithRecall=true`。生成的 JAR 位于 `build/release-with-recall/libs/`。用 `sh ./gradlew runClient` 或 `.\gradlew.bat runClient` 可启动开发客户端。
+
+Forge 构建时会自动编入 [common](common/) 的共用规则。在仓库根目录运行 `.\gradlew.bat -p common check` 或 `sh ./gradlew -p common check` 即可单独验证这些规则，无需启动游戏。
 
 ## 反馈问题
 

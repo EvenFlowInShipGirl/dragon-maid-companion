@@ -3,7 +3,6 @@ package com.example.dragonmaid.data;
 import com.example.dragonmaid.config.CompanionBalanceConfig;
 import com.github.alexthe666.iceandfire.entity.EntityDragonBase;
 import java.util.UUID;
-import net.minecraft.util.Mth;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 
@@ -32,7 +31,6 @@ public final class HumanoidHealth {
             attribute.addPermanentModifier(new AttributeModifier(MODIFIER_ID, "Dragon Maid human-form health",
                     amount, AttributeModifier.Operation.MULTIPLY_TOTAL));
         }
-        float fraction = maximum > 0 ? Mth.clamp(health / maximum, 0, 1) : 0;
-        dragon.setHealth(fraction * dragon.getMaxHealth());
+        dragon.setHealth(GrowthRules.rescaleHealth(health, maximum, dragon.getMaxHealth()));
     }
 }

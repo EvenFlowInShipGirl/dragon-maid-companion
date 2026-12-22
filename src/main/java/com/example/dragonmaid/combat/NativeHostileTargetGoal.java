@@ -6,7 +6,6 @@ import com.github.alexthe666.iceandfire.entity.EntityDragonBase;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.ai.goal.Goal;
-import net.minecraft.world.entity.monster.Enemy;
 
 import java.util.Comparator;
 import java.util.EnumSet;
@@ -30,7 +29,7 @@ public final class NativeHostileTargetGoal extends Goal {
     }
 
     private boolean eligible(LivingEntity candidate) {
-        return candidate instanceof Enemy && HumanoidTargetGoal.isEnemy(dragon, candidate)
+        return HumanoidTargetGoal.patrolCandidate(dragon, candidate) && HumanoidTargetGoal.isEnemy(dragon, candidate)
                 && GuardEscort.reachableTarget(dragon, candidate)
                 && (GuardEscort.owner(dragon) != null || dragon.distanceToSqr(candidate) <= 24 * 24);
     }

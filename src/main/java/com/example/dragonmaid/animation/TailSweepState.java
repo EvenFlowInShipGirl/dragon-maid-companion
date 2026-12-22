@@ -10,6 +10,8 @@ public record TailSweepState(long round, int revision, long startedAt, float yaw
     public static final int WATERFOWL = 7, THRUST = 9, QUICK_WATERFOWL = 11, WATERFOWL_SLOW_TAKEOFF = 13;
     public static final int MIN_WATERFOWL_FLIGHT = 14, MAX_WATERFOWL_FLIGHT = 24;
     private static final int IMPULSE_WATERFOWL_BASE = 15;
+    // 15..35 encode waterfowl flight durations. Keep the next pair for the rescue clip.
+    public static final int RESCUE = 37, RESCUE_HIT = 23, RESCUE_DURATION = 42;
     public static final int WATERFOWL_APPROACH = 18, WATERFOWL_DIVE = 34;
     public static final int QUICK_WATERFOWL_APPROACH = 12, QUICK_WATERFOWL_DIVE = 20;
     private static final int WATERFOWL_TAKEOFF_FRAME = 6;
@@ -39,13 +41,15 @@ public record TailSweepState(long round, int revision, long startedAt, float yaw
     public boolean waterfowl() { return motion() == WATERFOWL || compactWaterfowl(); }
     private boolean compactWaterfowl() { return motion() == QUICK_WATERFOWL || motion() == WATERFOWL_SLOW_TAKEOFF || impulseWaterfowl(); }
     public boolean thrust() { return motion() == THRUST; }
+    public boolean rescue() { return motion() == RESCUE; }
     public boolean fast() { return revision == 3 || revision == 4; }
-    public double speed() { return armed() || thrust() ? 1 : fast() ? FAST_PLAYBACK_SPEED : PLAYBACK_SPEED; }
+    public double speed() { return armed() || thrust() || rescue() ? 1 : fast() ? FAST_PLAYBACK_SPEED : PLAYBACK_SPEED; }
     public double duration() {
         if (compactWaterfowl()) return diveTick() + 8 + WATERFOWL_RECOVERY;
         return switch (motion()) {
             case WATERFOWL -> WATERFOWL_DIVE + 48;
             case THRUST -> THRUST_EXIT + 8;
+            case RESCUE -> RESCUE_DURATION;
             case 5 -> 54;
             default -> CLIP_DURATION / speed();
         };
@@ -93,6 +97,7 @@ public record TailSweepState(long round, int revision, long startedAt, float yaw
     }
 
     public String animation(double segmentStart) {
+        if (rescue()) return "animation.dragon_shared.rescue_giant_tail_study";
         if (waterfowl()) return "animation.dragon_shared.waterfowl_blade_tail." + switch ((int)segmentStart) {
             case WATERFOWL_DIVE -> "dive";
             case WATERFOWL_APPROACH -> "approach";

@@ -17,9 +17,9 @@ import java.util.UUID;
 import java.util.function.Supplier;
 
 public final class DragonNetwork {
-    // Accessory expansion changes container slot indexes; older clients must not
-    // interpret storage or hand slots using the previous three-accessory layout.
-    private static final String VERSION = com.example.dragonmaid.BuildFeatures.RECALL ? "23" : "23-base";
+    // The combat list editor requires both sides to understand the edit and snapshot packets.
+    private static final String VERSION = com.example.dragonmaid.BuildFeatures.RECALL
+            ? "26-combat-lists" : "26-base-combat-lists";
     public static final SimpleChannel CHANNEL = NetworkRegistry.newSimpleChannel(
             new ResourceLocation(DragonMaid.MODID, "main"), () -> VERSION, VERSION::equals, VERSION::equals);
     private DragonNetwork() {}
@@ -28,6 +28,8 @@ public final class DragonNetwork {
     public static String protocolVersion() { return VERSION; }
 
     public static void register() {
+        WardrobeMessages.register();
+        CombatListMessages.register();
         PlayerRiposteMessage.register();
         PlayerKatanaDrawMessage.register();
         OldWorldEnderActivation.register();

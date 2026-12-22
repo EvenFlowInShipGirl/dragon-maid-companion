@@ -2,7 +2,7 @@
   "name": "旅人的手册",
   "icon": "dragonmaid:dragon_maid_guide",
   "category": "dragonmaid:getting_started",
-  "sortnum": 1,
+  "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:spotlight",

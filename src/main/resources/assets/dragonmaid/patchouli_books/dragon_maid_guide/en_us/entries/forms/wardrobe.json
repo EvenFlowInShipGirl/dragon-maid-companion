@@ -1,0 +1,39 @@
+{
+  "name": "Dragon's Mirror",
+  "icon": "dragonmaid:dragon_mirror",
+  "category": "dragonmaid:forms",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "dragonmaid:first_page_title",
+      "title": "In the Mirror",
+      "text": "Right-click your dragon with a Dragon's Mirror to try out a new human look. Your companion can stay in dragon form while you browse.$(br2)If your dragon is severely injured, let it recover first."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Making a Mirror",
+      "recipe": "dragonmaid:dragon_mirror",
+      "text": "Use a dragon scale of any color for the handle. Each mirror has three uses."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Take a Closer Look",
+      "text": "Choose a top under Outfit and pants, skirts or shoes under Legs. Mix and match hair, face, wings, chest and tail. Styles vary by dragon.$(br2)Left-drag to rotate, scroll to zoom and hold Shift to compare with the previous look."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "A New Look",
+      "text": "Pick a style with Select. Press Apply when ready. Changing several parts together costs one use. Trying, cancelling or keeping the same look costs nothing.$(br2)Choose Reset and apply to restore the default styles."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "From the Egg",
+      "text": "Each hatchling gets a random look when it hatches. Existing companions keep their looks.$(br2)Creating a world? Pick styles under Appearance for a starting dragon. An egg gets its look when it hatches."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Eyes and Scales",
+      "text": "Changing the starting color updates scales and eyes together while keeping your styles.$(br2)The mirror changes styles only. Species, sex, scale color and equipped $(l:dragonmaid:forms/appearance)armor$(/l) stay the same."
+    }
+  ]
+}

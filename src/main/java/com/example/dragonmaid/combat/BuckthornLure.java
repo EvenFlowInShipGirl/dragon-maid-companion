@@ -19,7 +19,11 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.ai.goal.Goal;
 import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.event.entity.EntityLeaveLevelEvent;
+import net.minecraftforge.event.entity.living.LivingChangeTargetEvent;
+import net.minecraftforge.event.entity.living.MobEffectEvent;
 import net.minecraftforge.event.server.ServerStoppedEvent;
+import net.minecraftforge.eventbus.api.Event;
+import net.minecraftforge.eventbus.api.EventPriority;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 
@@ -29,7 +33,7 @@ public final class BuckthornLure extends Goal {
     private static final int BITE_TICK = 15;
     private static final int NO_PROGRESS_TICKS = 12 * 20;
     private static final Map<EntityDragonBase, Chase> CHASES = new WeakHashMap<>();
-    private static final Map<EntityDragonBase, UUID> UNREACHABLE = new WeakHashMap<>();
+    private static final Map<EntityDragonBase, Unreachable> UNREACHABLE = new WeakHashMap<>();
     private final EntityDragonBase dragon;
 
     public BuckthornLure(EntityDragonBase dragon) {
@@ -38,8 +42,9 @@ public final class BuckthornLure extends Goal {
     }
 
     public static void offer(EntityDragonBase dragon, BuckthornBait bait) {
-        if (!eligible(dragon) || !bait.isAlive() || !inRange(dragon, bait)
-                || bait.getUUID().equals(UNREACHABLE.get(dragon))) return;
+        if (!eligible(dragon) || !bait.isAlive() || !inRange(dragon, bait)) return;
+        Unreachable failed = UNREACHABLE.get(dragon);
+        if (failed != null && failed.bait().equals(bait.getUUID()) && failed.position().equals(bait.blockPosition())) return;
         Chase existing = CHASES.get(dragon);
         if (valid(dragon, existing)) return;
         if (existing != null) end(dragon);
@@ -84,12 +89,14 @@ public final class BuckthornLure extends Goal {
         }
         if (dragon.tickCount % 20 != 0) return;
         long now = dragon.level().getGameTime();
-        double remaining = dragon.position().distanceTo(chase.standingPoint);
-        if (remaining <= chase.bestDistance - .65) {
+        BlockPos baitPos = chase.bait.blockPosition();
+        double remaining = dragon.position().distanceTo(chase.standingPoint());
+        if (!baitPos.equals(chase.lastBaitBlock) || remaining <= chase.bestDistance - .65) {
+            chase.lastBaitBlock = baitPos;
             chase.bestDistance = remaining;
             chase.lastProgress = now;
         } else if (now - chase.lastProgress >= NO_PROGRESS_TICKS) {
-            UNREACHABLE.put(dragon, chase.bait.getUUID());
+            UNREACHABLE.put(dragon, new Unreachable(chase.bait.getUUID(), baitPos));
             end(dragon);
         }
     }
@@ -99,7 +106,23 @@ public final class BuckthornLure extends Goal {
             Chase chase = CHASES.get(dragon);
             if (chase != null && chase.bait == bait) end(dragon);
         }
-        UNREACHABLE.values().removeIf(bait.getUUID()::equals);
+        UNREACHABLE.values().removeIf(failed -> failed.bait().equals(bait.getUUID()));
+    }
+
+    @SubscribeEvent(priority = EventPriority.LOWEST)
+    public static void protectBaitTarget(LivingChangeTargetEvent event) {
+        if (event.getEntity().level().isClientSide || !(event.getNewTarget() instanceof BuckthornBait bait)) return;
+        if (!(event.getEntity() instanceof EntityDragonBase dragon) || target(dragon, bait) != bait) {
+            event.setCanceled(true);
+        }
+    }
+
+    @SubscribeEvent(priority = EventPriority.LOWEST)
+    public static void protectBaitEffects(MobEffectEvent event) {
+        // L2 Library's forced application bypasses canBeAffected but honors this result.
+        if (event.getEntity() instanceof BuckthornBait && event.hasResult()) {
+            event.setResult(Event.Result.DENY);
+        }
     }
 
     @SubscribeEvent
@@ -182,7 +205,7 @@ public final class BuckthornLure extends Goal {
             if (atJaw) return;
         }
         if (chase.biting) cancelBite(chase);
-        Vec3 stand = chase.standingPoint;
+        Vec3 stand = chase.standingPoint();
         if (dragon.onGround() && distance <= reach + 4 && Math.abs(dragon.getY() - stand.y) <= .5
                 && dragon.getNavigation().isDone()
                 && dragon.level().noCollision(dragon, dragon.getBoundingBox().expandTowards(stand.subtract(dragon.position())))) {
@@ -210,7 +233,7 @@ public final class BuckthornLure extends Goal {
     public static void approachFlight(EntityDragonBase dragon) {
         Chase chase = CHASES.get(dragon);
         if (!valid(dragon, chase) || !(dragon.isFlying() || dragon.isHovering())) return;
-        Vec3 stand = chase.standingPoint;
+        Vec3 stand = chase.standingPoint();
         BlockPos ground = BlockPos.containing(stand).below();
         var level = dragon.level();
         if (!level.hasChunkAt(ground) || !level.getBlockState(ground).isFaceSturdy(level, ground, Direction.UP)
@@ -243,10 +266,13 @@ public final class BuckthornLure extends Goal {
     private static double jawTolerance(EntityDragonBase dragon) { return Math.max(1.1, .65 + dragon.getBbWidth() * .25); }
     private static double horizontalDistance(Vec3 a, Vec3 b) { return Math.hypot(a.x - b.x, a.z - b.z); }
 
+    private record Unreachable(UUID bait, BlockPos position) {}
+
     private static final class Chase {
         final BuckthornBait bait;
         final UUID previousTarget;
-        final Vec3 standingPoint;
+        final Vec3 approachOffset;
+        BlockPos lastBaitBlock;
         double bestDistance;
         long lastProgress;
         long nextPath;
@@ -258,9 +284,14 @@ public final class BuckthornLure extends Goal {
             Vec3 origin = dragon.position();
             Vec3 side = new Vec3(origin.x - bait.getX(), 0, origin.z - bait.getZ()).normalize();
             if (side.lengthSqr() < .01) side = new Vec3(0, 0, 1);
-            standingPoint = bait.position().add(side.scale(jawOffset(dragon)));
-            bestDistance = origin.distanceTo(standingPoint);
+            approachOffset = side.scale(jawOffset(dragon));
+            lastBaitBlock = bait.blockPosition();
+            bestDistance = origin.distanceTo(standingPoint());
             lastProgress = dragon.level().getGameTime();
+        }
+
+        Vec3 standingPoint() {
+            return bait.position().add(approachOffset);
         }
     }
 }

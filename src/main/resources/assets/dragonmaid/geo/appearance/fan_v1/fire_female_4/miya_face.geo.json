@@ -1,0 +1,189 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.dragonmaid.fan_v1.fire_female_4_miya_face",
+        "texture_width": 128,
+        "texture_height": 128,
+        "visible_bounds_width": 4,
+        "visible_bounds_height": 3.5,
+        "visible_bounds_offset": [
+          0,
+          1.25,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "Root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Waist",
+          "parent": "Root",
+          "pivot": [
+            0,
+            12,
+            0
+          ]
+        },
+        {
+          "name": "Head",
+          "parent": "Waist",
+          "pivot": [
+            0,
+            24,
+            0
+          ]
+        },
+        {
+          "name": "sleep_eyelids",
+          "parent": "Head",
+          "pivot": [
+            0,
+            28,
+            -3.9
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3.04,
+                24.96,
+                -3.92
+              ],
+              "size": [
+                2.08,
+                3.08,
+                0.02
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    64,
+                    96
+                  ],
+                  "uv_size": [
+                    4,
+                    4
+                  ]
+                }
+              }
+            },
+            {
+              "origin": [
+                0.96,
+                24.96,
+                -3.92
+              ],
+              "size": [
+                2.08,
+                3.08,
+                0.02
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    68,
+                    96
+                  ],
+                  "uv_size": [
+                    4,
+                    4
+                  ]
+                }
+              }
+            },
+            {
+              "origin": [
+                -4.025,
+                25.975,
+                -3.919
+              ],
+              "size": [
+                1.008,
+                1.05,
+                0.014
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    72,
+                    96
+                  ],
+                  "uv_size": [
+                    1,
+                    1
+                  ]
+                }
+              }
+            },
+            {
+              "origin": [
+                3.017,
+                25.975,
+                -3.919
+              ],
+              "size": [
+                1.008,
+                1.05,
+                0.014
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    73,
+                    96
+                  ],
+                  "uv_size": [
+                    1,
+                    1
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "appearance_face_front",
+          "parent": "Head",
+          "pivot": [
+            0,
+            24,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                24,
+                -4
+              ],
+              "size": [
+                8,
+                8,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    8.0,
+                    8.0
+                  ],
+                  "uv_size": [
+                    8.0,
+                    8.0
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

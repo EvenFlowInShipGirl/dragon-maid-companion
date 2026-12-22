@@ -17,6 +17,7 @@ import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.Pose;
+import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.GameType;
 import net.minecraft.world.phys.Vec3;
@@ -123,6 +124,42 @@ public final class HumanoidGrowthGameTests {
                         "Native bounds stopped growing " + label(dragon));
                 near(h, dragon.getBbHeight(), nativeDimensions.height, "Native height was replaced " + label(dragon));
                 near(h, dragon.getBbWidth(), nativeDimensions.width, "Native width was replaced " + label(dragon));
+            }
+        }
+        h.succeed();
+    }
+
+    @GameTest(template = "empty")
+    public static void innateArmorKeepsGrowingAfterDay125(GameTestHelper h) {
+        try (var fixture = new Fixture(h)) {
+            for (var type : species()) for (boolean human : new boolean[]{false, true}) {
+                var dragon = fixture.dragon(type, false, human);
+                String form = label(dragon) + (human ? " humanoid" : " dragon");
+                dragon.setAgeInDays(125);
+                dragon.growDragon(0);
+                near(h, (float) dragon.getAttributeBaseValue(Attributes.ARMOR), 20, "Day 125 armor " + form);
+                float matureHealth = dragon.getMaxHealth();
+                dragon.setAgeInTicks(126 * DAY - 1);
+                dragon.tick();
+                h.assertTrue(dragon.getAgeInDays() == 126, "Daily age did not advance " + form);
+                near(h, (float) dragon.getAttributeBaseValue(Attributes.ARMOR), 20.152F, "Day 126 armor " + form);
+                near(h, dragon.getMaxHealth(), matureHealth, "Health grew past its age cap " + form);
+
+                dragon.setAgeInDays(200);
+                // Simulate a save made with the old innate armor cap in effect.
+                dragon.getAttribute(Attributes.ARMOR).setBaseValue(20);
+                var loaded = type.create(h.getLevel());
+                fixture.dragons.add(loaded);
+                loaded.load(dragon.saveWithoutId(new CompoundTag()));
+                h.assertTrue(DragonForms.isHumanoid(loaded) == human, "Reload lost the dragon's form " + form);
+                near(h, (float) loaded.getAttributeBaseValue(Attributes.ARMOR), 31.4F, "Reloaded day 200 armor " + form);
+
+                // IAF applies an additional armor point even when no dragon armor is equipped.
+                dragon.setAgeInDays(245);
+                dragon.growDragon(0);
+                near(h, dragon.getArmorValue(), 39, "Unequipped day 245 armor " + form);
+                dragon.dragonInventory.setItem(1, new ItemStack(IafItemRegistry.DRAGONARMOR_IRON_0.get()));
+                near(h, dragon.getArmorValue(), 40, "Total armor with equipment " + form);
             }
         }
         h.succeed();

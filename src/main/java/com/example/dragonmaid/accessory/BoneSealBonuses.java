@@ -76,18 +76,7 @@ public record BoneSealBonuses(Map<Stat, Integer> values) {
     public static int appearanceStage(ItemStack stack) {
         CompoundTag data = storedBonuses(stack);
         if (data == null) return 1;
-        double progress = 0;
-        int enabled = 0;
-        for (Stat stat : STATS) {
-            int cap = stat.cap();
-            if (cap == 0) continue;
-            progress += Mth.clamp(data.getInt(stat.key), 0, cap) / (double) cap;
-            enabled++;
-        }
-        if (enabled == 0) return 1;
-        // Avoid rounding down at an exact third due to floating-point summation.
-        int thirds = (int) (3 * progress / enabled + 1.0E-9);
-        return 1 + Math.min(2, thirds);
+        return AccessoryRules.sealStage(STATS, Stat::cap, stat -> data.getInt(stat.key));
     }
 
     private static CompoundTag storedBonuses(ItemStack stack) {

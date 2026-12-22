@@ -1,0 +1,39 @@
+{
+  "name": "龙相镜与人形换装",
+  "icon": "dragonmaid:dragon_mirror",
+  "category": "dragonmaid:forms",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "dragonmaid:first_page_title",
+      "title": "镜中的伙伴",
+      "text": "手持龙相镜，右键自己的龙，就能试穿人形新装。即使伙伴还保持着龙形，也能在镜中看看人形的模样。$(br2)如果伙伴正在养伤，等它康复后再来照镜子。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "制作龙相镜",
+      "recipe": "dragonmaid:dragon_mirror",
+      "text": "镜柄用一片龙鳞，鳞片的颜色随你挑。每面镜子能用三次。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "试一试，转一转",
+      "text": "在「服饰」里选上衣，在「腿型」里换裤裙和鞋袜。发型、五官、翅膀、胸型和尾型也能自由搭配。可选款式因龙而异。$(br2)按住鼠标左键拖动预览，滚轮拉近或拉远。按住 Shift，对照换装前的模样。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "选定新装",
+      "text": "挑好款式点「选用」，搭配满意后再点「应用」。一次换几处都只花一次耐久。只试穿、放弃更改或搭配没变，都不消耗次数。$(br2)想换回最初的样式，点「恢复默认」再应用。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "从小就不一样",
+      "text": "新孵化的龙在破壳时随机获得一套人形搭配。已经陪着你的龙会保留原来的模样。$(br2)创建世界时，若直接选择龙形或人形伙伴，可以在「外表」里提前搭配。选择龙蛋则等它破壳。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "瞳色与鳞色",
+      "text": "在起始伙伴的「外表」里更换颜色，鳞色和瞳色会一起变，选好的款式会保留。$(br2)龙相镜能换款式，不能改变龙种、性别或鳞色。换装也不会换掉伙伴穿戴的$(l:dragonmaid:forms/appearance)龙铠$(/l)。"
+    }
+  ]
+}

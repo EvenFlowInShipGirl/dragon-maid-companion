@@ -1,9 +1,11 @@
 package com.example.dragonmaid.client;
 
+import com.example.dragonmaid.item.ModItems;
 import com.example.dragonmaid.menu.RecallMenu;
 import com.example.dragonmaid.network.DragonNetwork;
 import com.example.dragonmaid.network.RecallRequestMessage;
 import com.example.dragonmaid.network.RecallRosterMessage;
+import com.example.dragonmaid.recall.RecallCosts;
 import com.example.dragonmaid.recall.RecallQuote;
 import java.util.ArrayList;
 import java.util.List;
@@ -36,20 +38,31 @@ public final class RecallScreen extends AbstractContainerScreen<RecallMenu> {
         super.init(); rows.clear();
         for (int i = 0; i < RecallMenu.PAGE_SIZE; i++) {
             final int index = i;
-            rows.add(addRenderableWidget(Button.builder(Component.empty(), b -> {
+            rows.add(addRenderableWidget(new Button(leftPos + 8, topPos + 36 + i * 23, 120, 21,
+                    Component.empty(), b -> {
                 if (menu.roster != null && index < menu.roster.rows().size()) {
                     selected = menu.roster.rows().get(index).id(); confirmedCost = -1; updateRows();
                 }
-            }).bounds(leftPos + 8, topPos + 28 + i * 25, 120, 22).build()));
+            }, narration -> narration.get()) {
+                @Override protected void renderWidget(GuiGraphics g, int mouseX, int mouseY, float partial) {
+                    int x = getX(), y = getY();
+                    var row = menu.roster.rows().get(index);
+                    boolean chosen = row.id().equals(selected);
+                    g.fill(x, y, x + width, y + height, 0xFFADB2A8);
+                    g.fill(x + 1, y + 1, x + width - 1, y + height - 1,
+                            isHoveredOrFocused() ? 0xFFBBCABD : chosen ? 0xFFADBEAF : 0xFFD3D7D0);
+                    if (chosen) g.fill(x + 1, y + 1, x + 3, y + height - 1, 0xFF597966);
+                    g.drawString(font, getMessage(), x + 7, y + 7, 0x303D35, false);
+                }
+            }));
         }
-        previous = addRenderableWidget(Button.builder(Component.literal("<"), b -> page(0))
-                .bounds(leftPos + 8, topPos + 182, 22, 20).build());
-        next = addRenderableWidget(Button.builder(Component.literal(">"), b -> page(1))
-                .bounds(leftPos + 106, topPos + 182, 22, 20).build());
-        addRenderableWidget(Button.builder(tr("refresh"), b -> page(2))
-                .bounds(leftPos + 8, topPos + 207, 120, 20).build());
-        recall = addRenderableWidget(Button.builder(tr("recall"), b -> confirm())
-                .bounds(leftPos + 140, topPos + 182, 172, 20).build());
+        previous = addRenderableWidget(DragonPanel.button(leftPos + 8, topPos + 182, 22, 20,
+                Component.literal("<"), b -> page(0)));
+        next = addRenderableWidget(DragonPanel.button(leftPos + 106, topPos + 182, 22, 20,
+                Component.literal(">"), b -> page(1)));
+        addRenderableWidget(DragonPanel.button(leftPos + 8, topPos + 207, 120, 20, tr("refresh"), b -> page(2)));
+        recall = addRenderableWidget(DragonPanel.button(leftPos + 140, topPos + 182, 172, 20,
+                tr("recall"), b -> confirm()));
         updateRows();
     }
     private void page(int action) {
@@ -78,7 +91,7 @@ public final class RecallScreen extends AbstractContainerScreen<RecallMenu> {
             b.visible = roster != null && i < roster.rows().size();
             if (b.visible) {
                 var row = roster.rows().get(i);
-                b.setMessage(Component.literal((row.id().equals(selected) ? "› " : "") + font.plainSubstrByWidth(displayName(row), 100)));
+                b.setMessage(Component.literal(font.plainSubstrByWidth(displayName(row), 106)));
                 b.setTooltip(Tooltip.create(Component.literal(displayName(row))));
             }
         }
@@ -91,17 +104,26 @@ public final class RecallScreen extends AbstractContainerScreen<RecallMenu> {
                 ? tr("confirm", font.plainSubstrByWidth(displayName(row), 100)) : tr("recall"));
     }
     @Override protected void renderBg(GuiGraphics graphics, float partialTick, int mouseX, int mouseY) {
-        graphics.fill(leftPos - 2, topPos - 2, leftPos + imageWidth + 2, topPos + imageHeight + 2, 0xFF272B31);
-        graphics.fill(leftPos, topPos, leftPos + imageWidth, topPos + imageHeight, 0xFFD5D1C5);
-        graphics.fill(leftPos + 133, topPos + 26, leftPos + 135, topPos + 202, 0xFF8B8982);
+        DragonPanel.background(graphics, leftPos, topPos, imageWidth, imageHeight);
+        DragonPanel.section(graphics, leftPos + 5, topPos + 4, imageWidth - 10, 19);
+        DragonPanel.section(graphics, leftPos + 7, topPos + 25, 122, 154);
+        DragonPanel.section(graphics, leftPos + 138, topPos + 25, 176, 154);
+        DragonPanel.section(graphics, leftPos + 139, topPos + 205, 174, 23);
     }
     @Override protected void renderLabels(GuiGraphics g, int mouseX, int mouseY) {
-        g.drawString(font, title, 9, 9, 0x30363D, false);
+        g.renderFakeItem(ModItems.DRAGON_RECALL_ALTAR.get().getDefaultInstance(), 8, 5);
+        g.drawString(font, title, 28, 10, 0x303D35, false);
+        if (minecraft.player != null) {
+            Component balance = tr("balance", RecallCosts.availablePoints(minecraft.player));
+            DragonPanel.centered(g, font, balance, 246, 10, 128, 0x4B6656);
+        }
         var roster = menu.roster;
+        g.drawString(font, tr("companions"), 12, 27, 0x405449, false);
         if (roster == null || roster.rows().isEmpty()) {
             g.drawWordWrap(font, tr("empty"), 12, 38, 120, 0x555555);
         }
-        if (roster != null) g.drawCenteredString(font, tr("page", roster.page() + 1, roster.pages()), 68, 188, 0xEEEEEE);
+        if (roster != null) DragonPanel.centered(g, font, tr("page", roster.page() + 1, roster.pages()),
+                68, 188, 66, 0x404A45);
         var row = selectedRow();
         if (row != null) {
             g.drawString(font, font.plainSubstrByWidth(displayName(row), 170), 142, 29, 0x222222, false);

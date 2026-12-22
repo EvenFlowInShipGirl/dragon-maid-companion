@@ -5,7 +5,6 @@ import com.example.dragonmaid.accessory.DragonAccessories;
 import com.example.dragonmaid.accessory.DragonHands;
 import com.example.dragonmaid.animation.BreathState;
 import com.example.dragonmaid.data.DragonForms;
-import com.example.dragonmaid.data.HumanoidWater;
 import com.example.dragonmaid.compat.HumanoidForge;
 import com.example.dragonmaid.entity.DragonTridentFlight;
 import com.example.dragonmaid.movement.HumanoidFlight;
@@ -19,7 +18,6 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.entity.ai.goal.Goal;
-import net.minecraft.world.entity.ai.util.DefaultRandomPos;
 import net.minecraft.world.level.ClipContext;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.phys.Vec3;
@@ -33,6 +31,7 @@ public final class HumanoidGoal extends Goal {
     private final EntityDragonBase dragon;
     private final GuardEscort escort;
     private final HumanoidHome home;
+    private final HumanoidWander wander;
     private final HumanoidTailSweep tailSweep;
     private final HumanoidArmedSweep armedSweep;
     private final HumanoidWingThrust wingThrust;
@@ -68,6 +67,7 @@ public final class HumanoidGoal extends Goal {
         this.dragon = dragon;
         this.escort = new GuardEscort(dragon);
         this.home = new HumanoidHome(dragon);
+        this.wander = new HumanoidWander(dragon);
         this.tailSweep = new HumanoidTailSweep(dragon);
         this.armedSweep = new HumanoidArmedSweep(dragon);
         this.wingThrust = new HumanoidWingThrust(dragon);
@@ -144,6 +144,7 @@ public final class HumanoidGoal extends Goal {
         wingThrust.cancel();
         wingThrust.observeCombat();
         home.reset();
+        wander.reset();
         dragon.getNavigation().stop();
         HumanoidCombat.stopBreath(dragon);
         DragonForms.state(dragon).dragonmaid$setAction(0);
@@ -525,7 +526,10 @@ public final class HumanoidGoal extends Goal {
             dragon.setTarget(null);
             target = null;
         }
-        if (target != null || dragon.getCommand() != 0) home.reset();
+        if (target != null || dragon.getCommand() != 0) {
+            home.reset();
+            wander.reset();
+        }
         if (owner != null && dragon.getDragonStage() >= 4 && HumanoidFlight.of(dragon).walkToTakeoff(owner)) {
             idleLook.reset();
             if (windupTicks > 0 || breathTicks > 0 || lightningAimTicks > 0) cancelBurst();
@@ -707,18 +711,15 @@ public final class HumanoidGoal extends Goal {
             cancelBurst();
             lightningAimTicks = 0;
             if (dragon.getCommand() == 0 && home.move()) {
+                wander.reset();
                 idleLook.reset();
                 HumanoidCombat.stopBreath(dragon);
                 recoverLightning();
                 DragonForms.state(dragon).dragonmaid$setAction(0);
                 return;
             }
-            if (dragon.getCommand() == 0 && dragon.getNavigation().isDone() && dragon.tickCount % 80 == 0) {
-                Vec3 position = HumanoidWater.wander(dragon);
-                if (position == null) position = DefaultRandomPos.getPos(dragon, 8, 4);
-                position = home.limitWander(position);
-                if (position != null) dragon.getNavigation().moveTo(position.x, position.y, position.z, 0.8);
-            } else if (owner == null && dragon.getCommand() == 2) dragon.getNavigation().stop();
+            if (dragon.getCommand() == 0) wander.tick(home);
+            else if (owner == null && dragon.getCommand() == 2) dragon.getNavigation().stop();
         }
         if (owner != null) escort.move(owner, target, profile, pursueMelee, reach);
         if (!usedBreath) { HumanoidCombat.stopBreath(dragon); recoverLightning(); }

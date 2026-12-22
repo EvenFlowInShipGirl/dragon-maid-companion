@@ -60,6 +60,8 @@ public abstract class DragonChargeMixin {
         var charge = (EntityDragonCharge) (Object) this;
         if (SafeDragonCharges.isSafe(charge)) cir.setReturnValue(charge.getOwner() instanceof EntityDragonBase dragon
                 && entity instanceof LivingEntity living && HumanoidTargetGoal.isEnemy(dragon, living));
+        else if (charge.getOwner() instanceof EntityDragonBase dragon && entity instanceof LivingEntity living
+                && com.example.dragonmaid.combat.CombatLists.protectedFrom(dragon, living)) cir.setReturnValue(false);
     }
 
     @Inject(method = "tick", at = @At("HEAD"), cancellable = true)

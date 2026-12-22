@@ -24,5 +24,6 @@ abstract class IceDragonEggMixin {
             case RANDOM -> vanillaRandom;
         };
         dragon.setGender(male);
+        com.example.dragonmaid.appearance.Appearance.hatch(dragon);
     }
 }

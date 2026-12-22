@@ -49,6 +49,7 @@ public class DragonMaid
                                 output.accept(ModItems.DRAGON_MAID_GUIDE.get());
                                 output.accept(ModItems.TRINITY_DRAGON_GEM.get());
                                 output.accept(ModItems.REINFORCED_DRAGON_HORN.get());
+                                output.accept(ModItems.DRAGON_MIRROR.get());
                                 if (BuildFeatures.RECALL) {
                                     output.accept(ModItems.DRAGON_RECALL_ALTAR.get());
                                 }

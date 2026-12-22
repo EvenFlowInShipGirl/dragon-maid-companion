@@ -12,7 +12,7 @@
     {
       "type": "patchouli:text",
       "title": "Windstep",
-      "text": "Windstep lets you reposition faster while charging. You normally move at 40% of your usual speed during a charge. Windstep I, II, and III raise that to 60%, 90%, and 120%."
+      "text": "Windstep lets you reposition faster while charging. You normally move at 40%% of your usual speed during a charge. Windstep I, II, and III raise that to 60%%, 90%%, and 120%%."
     },
     {
       "type": "patchouli:text",

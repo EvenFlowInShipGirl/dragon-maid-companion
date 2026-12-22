@@ -15,5 +15,7 @@ public final class ModMenus {
             () -> IForgeMenuType.create(AccessoryMenu::new));
     public static final RegistryObject<MenuType<?>> RECALL = com.example.dragonmaid.BuildFeatures.RECALL
             ? com.example.dragonmaid.recall.RecallContent.menu() : null;
+    public static final RegistryObject<MenuType<RelationshipMenu>> RELATIONSHIP = MENUS.register("relationship",
+            () -> IForgeMenuType.create(RelationshipMenu::new));
     private ModMenus() {}
 }

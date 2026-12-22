@@ -4,6 +4,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 
 /** Deterministic distance quote, independent of the GUI and entity load state. */
@@ -34,6 +35,10 @@ public final class RecallCosts {
 
     /** totalExperience also counts spent XP in some vanilla operations; calculate the usable balance. */
     public static long availablePoints(ServerPlayer player) {
+        return availablePoints((Player) player);
+    }
+
+    public static long availablePoints(Player player) {
         long level = Math.max(0, player.experienceLevel);
         long base = level <= 16 ? level * level + 6 * level
                 : level <= 31 ? (5 * level * level - 81 * level + 720) / 2

@@ -43,6 +43,7 @@ public final class WildDragonTargetGoal extends Goal {
         double range = WildDragonCombat.targetRange();
         selected = dragon.level().getEntitiesOfClass(EntityDragonBase.class,
                 origin.getBoundingBox().inflate(range), target -> WildDragonCombat.isHostileWildDragon(dragon, target)
+                        && HumanoidTargetGoal.isEnemy(dragon, target)
                         && WildDragonCombat.distanceToSqr(dragon, origin, target) <= range * range
                         && WildDragonCombat.withinTargetRange(dragon, target)
                         && GuardEscort.reachableTarget(dragon, target) && dragon.hasLineOfSight(target))
@@ -54,6 +55,7 @@ public final class WildDragonTargetGoal extends Goal {
     @Override public boolean canContinueToUse() {
         return selected != null && dragon.getTarget() == selected && available()
                 && WildDragonCombat.isHostileWildDragon(dragon, selected)
+                && HumanoidTargetGoal.isEnemy(dragon, selected)
                 && WildDragonCombat.withinTargetRange(dragon, selected)
                 && GuardEscort.reachableTarget(dragon, selected) && unseenTicks <= 40;
     }

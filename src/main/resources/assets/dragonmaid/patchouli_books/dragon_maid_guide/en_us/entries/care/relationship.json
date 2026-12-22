@@ -1,0 +1,62 @@
+{
+  "name": "Relationship",
+  "icon": "minecraft:apple",
+  "category": "dragonmaid:care",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "dragonmaid:first_page_title",
+      "title": "Side by Side",
+      "text": "Shift-right-click your dragon and open Relationship. Affinity starts at 100 and ranges from 0 to 200.$(br2)Every 20 minutes within 32 blocks of each other earns 2 affinity. Time apart pauses the count. Both forms share the same progress."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "A Good Meal",
+      "text": "Feed your dragon meat or a Dragon Meal, or let it eat from its pack. Each bite earns 1 affinity per 10 hunger restored and 1 per 10 health restored.$(br2)A Dragon Meal that makes it grow adds 3 more."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "One Bite at a Time",
+      "text": "Restoring 10 hunger and 10 health earns 2 points. Restoring 5 of each earns none. Leftovers never carry over.$(br2)Feeding works the same in Creative and Survival. Treating a severe injury grants no affinity."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Accidental Hits",
+      "text": "A direct hit from you costs a tenth of the health lost in affinity if it takes 10%% of max health or more, causes severe injury or repeats within 10 seconds.$(br2)Blocked hits and losses under half a point do not count."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Growing Distant",
+      "text": "Causing severe injury outside combat costs 10 points instead.$(br2)At low affinity, a humanoid guard may linger. At lower levels, a dragon may sleep through attacks on you. A hit to the dragon still wakes it."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Making Amends",
+      "text": "Even at zero, your companion still follows orders and you can use your horn. $(l:dragonmaid:care/growth)Share a meal$(/l) to start rebuilding trust.$(br2)If your dragon is $(l:dragonmaid:care/injury)severely injured$(/l), help it recover first."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "By Your Side",
+      "text": "At 120 affinity, your companion recovers 1 health every 10 seconds while you’re within 32 blocks. A Natural Dragon Heart Necklace heals it in addition to this.$(br2)A critically injured companion still needs the usual care."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "A Welcome Home",
+      "text": "Dragons have a rather different sense of time from ours. Even so, they notice when you have been away.$(br2)At 150 affinity, a wandering companion that has gone a full day without seeing you will come to greet you when you return."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "In Times of Peril",
+      "text": "Dragons possess a vitality far beyond our own. To a dragon that has spent its days by your side, your life is just as precious.$(br2)At 200 affinity, if a blow would bring your health down to 10%% or less, a nearby companion will share half of its remaining health with you, granting golden hearts to absorb the damage.$(br) "
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Falls, drowning and lava can all call your dragon to your aid. It can share health in flight, while carrying you, or in water or lava.$(br2)On land, a dragon free to fight roars and sweeps foes aside. A great spectral tail appears even in human form."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Once You’re Safe",
+      "text": "Rescue leaves a dragon with Weakness for ten minutes. When it wears off, your dragon can share its health again. The nearest companion able to help comes to your aid.$(br)Once you’re safe, check on your companion.$(br)Every golden heart you gained came from its own life."
+    }
+  ]
+}

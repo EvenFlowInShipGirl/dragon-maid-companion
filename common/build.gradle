@@ -1,0 +1,14 @@
+plugins { id 'java' }
+
+// Compiled into each mod from source. This build deliberately has no game dependencies.
+tasks.withType(JavaCompile).configureEach {
+    options.release = 8
+    options.encoding = 'UTF-8'
+}
+
+tasks.register('rulesTest', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.example.dragonmaid.rules.RulesTest'
+}
+check.dependsOn rulesTest

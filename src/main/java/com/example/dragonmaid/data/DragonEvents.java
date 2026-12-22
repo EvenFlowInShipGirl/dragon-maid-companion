@@ -44,11 +44,13 @@ public final class DragonEvents {
             if (!dragon.getPersistentData().contains(LAST_MOLT))
                 dragon.getPersistentData().putInt(LAST_MOLT, dragon.getAgeInDays());
             CompanionGrowth.refresh(dragon);
+            com.example.dragonmaid.combat.BondRescueGoal.syncWeakness(dragon);
         }
     }
 
     @SubscribeEvent public static void tick(LivingEvent.LivingTickEvent event) {
         if (!(event.getEntity() instanceof EntityDragonBase dragon) || dragon.level().isClientSide) return;
+        com.example.dragonmaid.combat.BondRescueGoal.syncWeakness(dragon);
         com.example.dragonmaid.inventory.DragonBagPickupGoal.livingTick(dragon);
         com.example.dragonmaid.inventory.DragonBagFeeding.tick(dragon);
         if (dragon.tickCount % 20 == 0) {
@@ -64,6 +66,7 @@ public final class DragonEvents {
             DragonForms.state(dragon).dragonmaid$setLifeTracked(true);
         if (!dragon.isTame() || !(dragon.getOwner() instanceof Player owner)
                 || owner.level() != dragon.level()) return;
+        CompanionAffinity.tickTogether(dragon, owner);
         com.example.dragonmaid.combat.CompanionDefense.tick(dragon);
         if (!DragonForms.unlocked(dragon)) return;
         OwnerDamage damage = OWNER_DAMAGE.get(owner);
@@ -79,6 +82,15 @@ public final class DragonEvents {
     public static void ownerDamaged(LivingDamageEvent event) {
         if (event.getEntity() instanceof Player player && !player.level().isClientSide && event.getAmount() > 0)
             recordOwnerDamage(player, event.getSource());
+    }
+
+    /** Affinity can recover before the dragon processes this tick's owner damage. */
+    static void consumePendingOwnerDamage(EntityDragonBase dragon) {
+        if (!(dragon.getOwner() instanceof Player owner)) return;
+        var state = DragonForms.state(dragon);
+        state.dragonmaid$ignoreOwnerHurtMemory(owner);
+        OwnerDamage pending = OWNER_DAMAGE.get(owner);
+        if (pending != null) state.dragonmaid$wakeForOwnerDamage(pending.time(), null);
     }
 
     public static void recordOwnerDamage(Player player, net.minecraft.world.damagesource.DamageSource source) {

@@ -2,6 +2,9 @@ package com.example.dragonmaid.mixin;
 
 import com.example.dragonmaid.accessory.DragonAccessories;
 import com.example.dragonmaid.combat.DragonCombatAccessories;
+import com.example.dragonmaid.combat.CombatLists;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import com.example.dragonmaid.combat.NativeBreathAccessories;
 import com.example.dragonmaid.compat.ForgeCooperation;
 import com.github.alexthe666.iceandfire.entity.EntityDragonBase;
@@ -18,6 +21,11 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 /** Capture the real dragon responsible for an actual native breath/input collision. */
 @Mixin(value = IafDragonDestructionManager.class, remap = false)
 public abstract class DragonForgeBreathMixin {
+    // IAF applies fire/freeze/knockback even when hurt() returned false.
+    @Inject(method = "applyDragonEffect", at = @At("HEAD"), cancellable = true, remap = false)
+    private static void dragonmaid$skipEffect(LivingEntity target, EntityDragonBase dragon, int duration, CallbackInfo ci) {
+        if (CombatLists.protectedFrom(dragon, target)) ci.cancel();
+    }
     @Redirect(method = "lambda$destroyAreaBreath$0", remap = false,
             at = @At(value = "INVOKE", target = "Lcom/github/alexthe666/iceandfire/entity/tile/TileEntityDragonforgeInput;onHitWithFlame()V", remap = false))
     private static void dragonmaid$youngForgeHit(TileEntityDragonforgeInput input, Level level,
@@ -37,6 +45,7 @@ public abstract class DragonForgeBreathMixin {
             at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/LivingEntity;hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z", remap = true))
     private static boolean dragonmaid$nativeBreathPoison(LivingEntity victim, DamageSource source, float amount,
             EntityDragonBase dragon, DamageSource capturedSource, float capturedDamage, int duration, LivingEntity capturedTarget) {
+        if (CombatLists.protectedFrom(dragon, victim)) return false;
         boolean hit = victim.hurt(source, amount * DragonAccessories.breathDamageMultiplier(dragon));
         if (hit && DragonCombatAccessories.fireFang(dragon)) DragonCombatAccessories.poison(victim, dragon);
         return hit;
@@ -46,6 +55,7 @@ public abstract class DragonForgeBreathMixin {
             at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/LivingEntity;hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z", remap = true))
     private static boolean dragonmaid$nativeChargeBlast(LivingEntity victim, DamageSource source, float amount,
             EntityDragonBase dragon, DamageSource capturedSource, float capturedDamage, int duration, LivingEntity capturedTarget) {
-        return victim.hurt(source, amount * NativeBreathAccessories.blastMultiplier(dragon));
+        return !CombatLists.protectedFrom(dragon, victim)
+                && victim.hurt(source, amount * NativeBreathAccessories.blastMultiplier(dragon));
     }
 }

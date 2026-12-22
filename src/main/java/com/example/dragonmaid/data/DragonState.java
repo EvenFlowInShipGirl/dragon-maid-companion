@@ -7,6 +7,8 @@ import net.minecraft.world.level.block.state.BlockState;
 
 /** Implemented on the original Ice and Fire dragon; no replacement entity is spawned. */
 public interface DragonState {
+    com.example.dragonmaid.appearance.Appearance dragonmaid$getAppearance();
+    void dragonmaid$setAppearance(com.example.dragonmaid.appearance.Appearance look);
     com.example.dragonmaid.accessory.DragonAccessoryInventory dragonmaid$getAccessories();
     com.example.dragonmaid.accessory.DragonStorageInventory dragonmaid$getStorage();
     int dragonmaid$getKnowledgeLevel();
@@ -43,6 +45,7 @@ public interface DragonState {
     int dragonmaid$getRecoveryTicks();
     void dragonmaid$setRecoveryTicks(int ticks);
     void dragonmaid$wakeForOwnerDamage(long timestamp, LivingEntity attacker);
+    boolean dragonmaid$ignoreOwnerHurtMemory(LivingEntity owner);
     void dragonmaid$wakeForCompanionDamage(LivingEntity attacker);
     void dragonmaid$refreshForm();
     boolean dragonmaid$canBreakBlock(BlockPos pos, BlockState state);

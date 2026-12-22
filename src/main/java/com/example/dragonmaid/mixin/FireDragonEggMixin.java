@@ -15,6 +15,15 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 
 @Mixin(EntityDragonEgg.class)
 abstract class FireDragonEggMixin {
+    // Fire and lightning share this method. Only the hatchling, never the lightning bolt.
+    @ModifyArg(method = "updateEggCondition", remap = false, index = 0, at = @At(value = "INVOKE", remap = true,
+            target = "Lnet/minecraft/world/level/Level;addFreshEntity(Lnet/minecraft/world/entity/Entity;)Z"))
+    private net.minecraft.world.entity.Entity dragonmaid$hatchAppearance(net.minecraft.world.entity.Entity entity) {
+        if (entity instanceof com.github.alexthe666.iceandfire.entity.EntityDragonBase dragon)
+            com.example.dragonmaid.appearance.Appearance.hatch(dragon);
+        return entity;
+    }
+
     // Exists only between clearing the hatch block and the immediately following setGender call.
     // Not NBT, synced data, an incubation-history cache, or a per-tick gender calculation.
     @Unique private FireEggHatching.ExpectedSex dragonmaid$hatchingSex;

@@ -82,12 +82,20 @@ public final class ClientEvents {
         int left = (screen.width - 176) / 2;
         int top = (screen.height - 214) / 2;
         int tabsX = DragonScreenTabs.x(left, 176);
-        event.addListener(DragonScreenTabs.currentPage(tabsX, top + 8, "button.dragonmaid.equipment"));
-        event.addListener(new DragonButton(screen, tabsX, top + 32, DragonPage.KNOWLEDGE));
-        event.addListener(new DragonButton(screen, tabsX, top + 56, DragonPage.ACCESSORIES));
-        event.addListener(new DragonButton(screen, tabsX, top + 96, DragonPage.TRANSFORM));
+        event.addListener(DragonScreenTabs.currentPage(tabsX, top + DragonScreenTabs.DETAILS, "button.dragonmaid.equipment"));
+        event.addListener(new DragonButton(screen, tabsX, top + DragonScreenTabs.KNOWLEDGE, DragonPage.KNOWLEDGE));
+        event.addListener(new DragonButton(screen, tabsX, top + DragonScreenTabs.EQUIPMENT, DragonPage.ACCESSORIES));
+        event.addListener(new DragonButton(screen, tabsX, top + DragonScreenTabs.RELATIONSHIP, DragonPage.RELATIONSHIP));
+        event.addListener(new DragonButton(screen, tabsX, top + DragonScreenTabs.TRANSFORM, DragonPage.TRANSFORM));
+        event.addListener(DragonScreenTabs.battle(tabsX, top + DragonScreenTabs.BATTLE, () -> referencedClientDragon(screen)));
     }
 
+    @SubscribeEvent
+    public static void hideCombatSettingsParent(ScreenEvent.Render.Pre event) {
+        if (Minecraft.getInstance().screen instanceof CombatSettingsScreen battle && battle.parent == event.getScreen()) {
+            event.setCanceled(true);
+        }
+    }
 
     /** Called at the tail of the original GuiDragon background, before native slot items. */
     public static void renderDetailsSlots(GuiGraphics graphics, GuiDragon screen, int left, int top) {
@@ -124,7 +132,7 @@ public final class ClientEvents {
                 event.getPoseStack(), event.getMultiBufferSource(), event.getPackedLight());
     }
 
-    private enum DragonPage { KNOWLEDGE, ACCESSORIES, TRANSFORM }
+    private enum DragonPage { KNOWLEDGE, ACCESSORIES, RELATIONSHIP, TRANSFORM }
 
     private static final class DragonButton extends DragonScreenTabs.PageButton {
         private final GuiDragon screen;
@@ -133,9 +141,9 @@ public final class ClientEvents {
             super(x, y, Component.empty(), button -> {
                 EntityDragonBase dragon = referencedClientDragon(screen);
                 if (dragon != null) {
-                    if (target == DragonPage.ACCESSORIES) {
+                    if (target == DragonPage.ACCESSORIES || target == DragonPage.RELATIONSHIP) {
                         DragonNetwork.CHANNEL.sendToServer(new AccessoryMenuAction(screen.getMenu().containerId,
-                                dragon.getId(), dragon.getUUID()));
+                                dragon.getId(), dragon.getUUID(), target == DragonPage.RELATIONSHIP));
                     } else {
                         DragonNetwork.CHANNEL.sendToServer(new DragonNetwork.Action(screen.getMenu().containerId,
                                 dragon.getId(), dragon.getUUID(), target == DragonPage.KNOWLEDGE));
@@ -144,12 +152,22 @@ public final class ClientEvents {
             });
             this.screen = screen;
             this.target = target;
+            icon(switch (target) {
+                case KNOWLEDGE -> com.example.dragonmaid.item.ModItems.DRAGON_MAID_GUIDE.get();
+                case ACCESSORIES -> com.github.alexthe666.iceandfire.item.IafItemRegistry.DRAGONARMOR_IRON_2.get();
+                case RELATIONSHIP -> com.github.alexthe666.iceandfire.item.IafItemRegistry.DRAGON_MEAL.get();
+                case TRANSFORM -> com.github.alexthe666.iceandfire.item.IafItemRegistry.DRAGON_HORN.get();
+            });
             update();
         }
         private void update() {
             EntityDragonBase dragon = referencedClientDragon(screen);
-            String fixedLabel = target == DragonPage.ACCESSORIES ? "button.dragonmaid.accessories"
-                    : target == DragonPage.KNOWLEDGE ? "button.dragonmaid.knowledge" : null;
+            String fixedLabel = switch (target) {
+                case ACCESSORIES -> "button.dragonmaid.accessories";
+                case KNOWLEDGE -> "button.dragonmaid.knowledge";
+                case RELATIONSHIP -> "menu.dragonmaid.relationship";
+                case TRANSFORM -> null;
+            };
             if (dragon == null || Minecraft.getInstance().player == null) {
                 active = false;
                 setMessage(Component.translatable(fixedLabel == null ? "button.dragonmaid.to_human" : fixedLabel));

@@ -22,8 +22,8 @@ import java.util.function.Predicate;
 /** Knowledge is cumulative; advancement books may be paid in separate learning sessions. */
 public final class KnowledgeUpgrades {
     /** Preserve historical save ranks even though this release opens only the first three. */
-    public static final int MAX_LEVEL = 5;
-    public static final int CURRENT_MAX_LEVEL = 3;
+    public static final int MAX_LEVEL = Knowledge.MAX_LEVEL;
+    public static final int CURRENT_MAX_LEVEL = Knowledge.CURRENT_MAX_LEVEL;
     private static final Map<Integer, Requirement> REQUIREMENTS = new ConcurrentHashMap<>();
     private static final Map<Item, Function<ItemStack, ListTag>> BOOK_CARRIERS = new ConcurrentHashMap<>();
 
@@ -55,8 +55,8 @@ public final class KnowledgeUpgrades {
     private KnowledgeUpgrades() {}
 
     public static void registerDefaults() {
-        register(2, new Requirement(1_000, 0, 1, 0, KnowledgeUpgrades::isNonCursedBook));
-        register(3, new Requirement(2_500, 0, 2, 1, KnowledgeUpgrades::isNonCursedBook));
+        register(2, new Requirement(Knowledge.SECOND_THRESHOLD, 0, 1, 0, KnowledgeUpgrades::isNonCursedBook));
+        register(3, new Requirement(Knowledge.LEARNING_MAX, 0, 2, 1, KnowledgeUpgrades::isNonCursedBook));
     }
 
     public static void register(int targetLevel, Requirement requirement) {

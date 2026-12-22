@@ -49,19 +49,21 @@ public final class HumanoidWater {
 
     /** Called by both the base dragon and the ice dragon's overriding travel method. */
     public static boolean travel(EntityDragonBase dragon, Vec3 movement) {
-        if (!active(dragon)) return false;
+        HumanoidMoveControl control = dragon.getMoveControl() instanceof HumanoidMoveControl human ? human : null;
+        boolean inWater = active(dragon);
+        if (!inWater && (control == null || control.remainingShoreExit() == null)) return false;
         if (dragon.isControlledByLocalInstance()) {
-            HumanoidMoveControl control = dragon.getMoveControl() instanceof HumanoidMoveControl human ? human : null;
             boolean steering = control != null && control.steering();
             double error = WaterMotion.surfaceError(dragon.getFluidHeight(FluidTags.WATER), dragon.getEyeHeight());
             boolean shore = false;
             boolean surface = true;
             if (steering) {
-                Vec3 exit = nearbyExit(dragon, control);
+                Vec3 exit = inWater ? nearbyExit(dragon, control) : control.remainingShoreExit();
                 BlockPos feet = BlockPos.containing(control.getWantedX(), control.getWantedY(), control.getWantedZ());
                 BlockPos eyes = BlockPos.containing(control.getWantedX(), control.getWantedY() + dragon.getEyeHeight(), control.getWantedZ());
                 if (exit != null) {
-                    // Clear the bank's lip before returning to ordinary gravity and stepping.
+                    // Preserve lift for the short gap between leaving the fluid and reaching its bank.
+                    if (inWater) control.rememberShoreExit(exit);
                     shore = true;
                     surface = false;
                     error = exit.y + 0.1 - dragon.getY();

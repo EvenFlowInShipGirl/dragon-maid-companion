@@ -28,6 +28,9 @@ final class ContinuousWingMesh {
         this.id=id;this.model=model;this.modelHash=hash;this.rig=rig;this.wings=wings;this.hidden=hidden;this.counts=counts;
     }
     static ContinuousWingMesh parse(JsonObject json) {
+        return parse(json,false);
+    }
+    static ContinuousWingMesh parse(JsonObject json,boolean sharedSurface) {
         require("dragonmaid.continuous_wing.v1".equals(json.get("schema").getAsString()),"schema");
         float[] tex=floats(json.getAsJsonArray("texture_size"),2);require(tex[0]==128&&tex[1]==128,"texture dimensions");
         var rig=new ArrayList<Rig>();var unique=new HashSet<String>();
@@ -50,7 +53,8 @@ final class ContinuousWingMesh {
             for(var t:w.getAsJsonArray("triangles")) {
                 var j=t.getAsJsonObject();int[] v=ints(j.getAsJsonArray("v"),3,points.size());
                 require(v[0]!=v[1]&&v[0]!=v[2]&&v[1]!=v[2],"degenerate topology");
-                faces.add(new Face(v,uv(j.getAsJsonArray("uv_front")),uv(j.getAsJsonArray("uv_back"))));
+                var back=uv(j.getAsJsonArray("uv_back"));
+                faces.add(new Face(v,sharedSurface?back:uv(j.getAsJsonArray("uv_front")),back));
             }
             require(!faces.isEmpty()&&faces.size()<=8192,"face count");wings.add(new Wing(anchors.toArray(Anchor[]::new),points.toArray(Point[]::new),faces.toArray(Face[]::new)));
         }

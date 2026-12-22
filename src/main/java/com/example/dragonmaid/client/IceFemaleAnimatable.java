@@ -87,7 +87,27 @@ final class IceFemaleAnimatable implements GeoReplacedEntity {
     @Override public void registerControllers(AnimatableManager.ControllerRegistrar controllers) {
         // A separate state machine is created for each dragon's AnimatableManager.
         SleepSequence sequence = new SleepSequence();
-        controllers.add(new AnimationController<>(this, "sleep", 0, sequence::animate));
+        controllers.add(new SleepController(this,sequence));
+    }
+
+    /** Expose the body's actual clip clock to the detachable wings, without running a second controller. */
+    static final class SleepController extends AnimationController<IceFemaleAnimatable> {
+        private double clipTick;
+        SleepController(IceFemaleAnimatable owner,SleepSequence sequence) {
+            super(owner,"sleep",0,sequence::animate);
+        }
+        @Override protected double adjustTick(double tick) {
+            return clipTick=super.adjustTick(tick);
+        }
+        WardrobeWings.Rest wings(boolean kneeling) {
+            if(getCurrentAnimation()==null) return null;
+            var rest=WardrobeWings.Rest.of(getCurrentAnimation().animation(),clipTick);
+            // Kneeling dragons play the sit portion separately.
+            if(kneeling && rest.phase().startsWith("sleep_"))
+                return new WardrobeWings.Rest(rest.phase().equals("sleep_enter")?"sit_sleep_enter":"sleep_sit_exit",
+                        rest.tick(),rest.length());
+            return rest;
+        }
     }
 
     private final class SleepSequence {

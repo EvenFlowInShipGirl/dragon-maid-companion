@@ -142,7 +142,8 @@ public final class TrinityGemGameTests {
         var tab = DragonMaid.DRAGON_MAID_TAB.get();
         tab.buildContents(new CreativeModeTab.ItemDisplayParameters(h.getLevel().enabledFeatures(), true,
                 h.getLevel().registryAccess()));
-        var expected = new ArrayList<>(List.of("dragon_maid_guide", "trinity_dragon_gem", "reinforced_dragon_horn"));
+        var expected = new ArrayList<>(List.of("dragon_maid_guide", "trinity_dragon_gem", "reinforced_dragon_horn",
+                "dragon_mirror"));
         if (BuildFeatures.RECALL) {
             expected.add("dragon_recall_altar");
         }

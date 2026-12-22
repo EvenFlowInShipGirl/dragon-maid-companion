@@ -7,7 +7,7 @@
     {
       "type": "dragonmaid:first_page_title",
       "title": "The Dragon Panel",
-      "text": "Your companion's panel has Details, Dragon Equipment, and Knowledge Level tabs. The current tab is dimmed; select another to switch.$(br2)One accessory slot is available from stage one, with another at stage three. Knowledge levels one, two, and three add one each, up to five."
+      "text": "Use the tabs on the right. Open $(l:dragonmaid:learning/books)Knowledge Level$(/l) to study or $(l:dragonmaid:care/relationship)Relationship$(/l) to check affinity.$(br2)Stage one gives one accessory slot. Stage three and each knowledge level add one, up to five."
     },
     {
       "type": "patchouli:text",

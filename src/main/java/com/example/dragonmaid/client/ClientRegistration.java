@@ -32,6 +32,7 @@ public final class ClientRegistration {
         event.registerReloadListener(FemaleChestplateResources.INSTANCE);
         for (Style style : Style.values()) event.registerReloadListener(ServiceArmorResources.of(style));
         event.registerReloadListener(ContinuousWingResources.INSTANCE);
+        event.registerReloadListener(WardrobeTextures.INSTANCE);
         event.registerReloadListener(PlayerBladeMotion.INSTANCE);
     }
     static final java.util.Map<FemaleDragonAssets, IceFemaleRenderer[]> dragonRenderers = new java.util.EnumMap<>(FemaleDragonAssets.class);
@@ -85,6 +86,7 @@ public final class ClientRegistration {
     @SubscribeEvent public static void setup(FMLClientSetupEvent event) {
         event.enqueueWork(() -> {
             MenuScreens.register(ModMenus.KNOWLEDGE.get(), KnowledgeScreen::new);
+            MenuScreens.register(ModMenus.RELATIONSHIP.get(), RelationshipScreen::new);
             MenuScreens.register(ModMenus.ACCESSORIES.get(), AccessoryScreen::new);
             if (com.example.dragonmaid.BuildFeatures.RECALL) com.example.dragonmaid.recall.RecallClientContent.setup();
             net.minecraft.client.renderer.item.ItemProperties.register(

@@ -7,7 +7,7 @@
     {
       "type": "patchouli:spotlight",
       "title": "喂食与成长",
-      "text": "不管是龙形还是人形，伙伴的生命、饥饿和年龄都是同一份。带好它爱吃的食物，旅途中记得喂养。$(br2)重伤时，成长会暂时停下。先陪它$(l:dragonmaid:care/injury)把伤养好$(/l)，以后还有时间慢慢长大。",
+      "text": "两种形态共享生命、饱食度和年龄。喂肉或普通龙食，还能增进$(l:dragonmaid:care/relationship)伙伴关系$(/l)。$(br2)重伤时成长暂停，先陪它$(l:dragonmaid:care/injury)把伤养好$(/l)。",
       "item": "iceandfire:dragon_meal",
       "link_recipe": false
     },
@@ -25,7 +25,7 @@
       "type": "patchouli:spotlight",
       "item": "dragonmaid:wild_dragon_trial_bait",
       "link_recipe": false,
-      "text": "手持鼠李香龙食，右键一至四阶野龙即可喂食。$(br2)也可以按住 Shift 右键地面放下龙食，附近的野龙闻到味道就会过来吃。"
+      "text": "手持鼠李香龙食，右键一至四阶野龙可直接喂食。$(br2)潜行右键地面放下龙食，引来附近的野龙。主手空着时右键收回。龙食可以掉下去，也会被爆炸掀飞，落地后仍能引龙。"
     }
   ]
 }

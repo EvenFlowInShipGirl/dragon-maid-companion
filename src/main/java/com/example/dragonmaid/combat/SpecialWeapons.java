@@ -78,9 +78,7 @@ public final class SpecialWeapons {
     }
 
     static double fireAxeDamageMultiplier(float maxHealth) {
-        if (maxHealth < 40F) return 1.0;
-        double progress = (Math.min(maxHealth, 400F) - 40.0) / 360.0;
-        return 1.10 + 0.30 * progress;
+        return WeaponRules.fireAxeDamageMultiplier(maxHealth);
     }
 
     public static boolean throwableIceTrident(EntityDragonBase dragon, ItemStack stack) {

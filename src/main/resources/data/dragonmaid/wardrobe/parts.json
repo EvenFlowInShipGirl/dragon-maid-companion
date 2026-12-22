@@ -1,0 +1,2956 @@
+{
+  "styles": {
+    "dragonmaid:chest_sloped_panel": {
+      "slot": "chest",
+      "variants": {
+        "ice_female_3_blue": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_blue_3.png"
+        },
+        "ice_female_3_white": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_white_3.png"
+        },
+        "ice_female_3_sapphire": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_sapphire_3.png"
+        },
+        "ice_female_3_siliver": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_siliver_3.png"
+        },
+        "ice_female_4_blue": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_blue_4.png"
+        },
+        "ice_female_4_white": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_white_4.png"
+        },
+        "ice_female_4_sapphire": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_sapphire_4.png"
+        },
+        "ice_female_4_siliver": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_siliver_4.png"
+        },
+        "ice_female_5_blue": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_5_dual.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_blue_5.png"
+        },
+        "ice_female_5_white": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_5_dual.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_white_5.png"
+        },
+        "ice_female_5_sapphire": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_5_dual.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_sapphire_5.png"
+        },
+        "ice_female_5_siliver": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_5_dual.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_siliver_5.png"
+        },
+        "fire_female_3_red": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_red_3.png"
+        },
+        "fire_female_3_green": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_green_3.png"
+        },
+        "fire_female_3_bronze": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_bronze_3.png"
+        },
+        "fire_female_3_gray": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_gray_3.png"
+        },
+        "fire_female_4_red": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_red_4.png"
+        },
+        "fire_female_4_green": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_green_4.png"
+        },
+        "fire_female_4_bronze": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_bronze_4.png"
+        },
+        "fire_female_4_gray": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_gray_4.png"
+        },
+        "fire_female_5_red": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_5.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_red_5.png"
+        },
+        "fire_female_5_green": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_5.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_green_5.png"
+        },
+        "fire_female_5_bronze": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_5.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_bronze_5.png"
+        },
+        "fire_female_5_gray": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_5.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_gray_5.png"
+        },
+        "lightning_female_3_electric": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_electric_3.png"
+        },
+        "lightning_female_3_amethyst": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_amethyst_3.png"
+        },
+        "lightning_female_3_copper": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_copper_3.png"
+        },
+        "lightning_female_3_black": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_black_3.png"
+        },
+        "lightning_female_4_electric": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_electric_4.png"
+        },
+        "lightning_female_4_amethyst": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_amethyst_4.png"
+        },
+        "lightning_female_4_copper": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_copper_4.png"
+        },
+        "lightning_female_4_black": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_black_4.png"
+        },
+        "lightning_female_5_electric": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_5.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_electric_5.png"
+        },
+        "lightning_female_5_amethyst": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_5.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_amethyst_5.png"
+        },
+        "lightning_female_5_copper": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_5.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_copper_5.png"
+        },
+        "lightning_female_5_black": {
+          "model": "dragonmaid:geo/appearance/chest/sloped_panel_5.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_black_5.png"
+        }
+      }
+    },
+    "dragonmaid:chest_split_form": {
+      "slot": "chest",
+      "variants": {
+        "ice_female_3_blue": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_blue_3.png"
+        },
+        "ice_female_3_white": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_white_3.png"
+        },
+        "ice_female_3_sapphire": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_sapphire_3.png"
+        },
+        "ice_female_3_siliver": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_siliver_3.png"
+        },
+        "ice_female_4_blue": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_blue_4.png"
+        },
+        "ice_female_4_white": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_white_4.png"
+        },
+        "ice_female_4_sapphire": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_sapphire_4.png"
+        },
+        "ice_female_4_siliver": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_siliver_4.png"
+        },
+        "ice_female_5_blue": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_5_dual.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_blue_5.png"
+        },
+        "ice_female_5_white": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_5_dual.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_white_5.png"
+        },
+        "ice_female_5_sapphire": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_5_dual.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_sapphire_5.png"
+        },
+        "ice_female_5_siliver": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_5_dual.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/ice_siliver_5.png"
+        },
+        "fire_female_3_red": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_red_3.png"
+        },
+        "fire_female_3_green": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_green_3.png"
+        },
+        "fire_female_3_bronze": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_bronze_3.png"
+        },
+        "fire_female_3_gray": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_gray_3.png"
+        },
+        "fire_female_4_red": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_red_4.png"
+        },
+        "fire_female_4_green": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_green_4.png"
+        },
+        "fire_female_4_bronze": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_bronze_4.png"
+        },
+        "fire_female_4_gray": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_gray_4.png"
+        },
+        "fire_female_5_red": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_5.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_red_5.png"
+        },
+        "fire_female_5_green": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_5.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_green_5.png"
+        },
+        "fire_female_5_bronze": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_5.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_bronze_5.png"
+        },
+        "fire_female_5_gray": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_5.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/fire_gray_5.png"
+        },
+        "lightning_female_3_electric": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_electric_3.png"
+        },
+        "lightning_female_3_amethyst": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_amethyst_3.png"
+        },
+        "lightning_female_3_copper": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_copper_3.png"
+        },
+        "lightning_female_3_black": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_3.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_black_3.png"
+        },
+        "lightning_female_4_electric": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_electric_4.png"
+        },
+        "lightning_female_4_amethyst": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_amethyst_4.png"
+        },
+        "lightning_female_4_copper": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_copper_4.png"
+        },
+        "lightning_female_4_black": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_4.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_black_4.png"
+        },
+        "lightning_female_5_electric": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_5.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_electric_5.png"
+        },
+        "lightning_female_5_amethyst": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_5.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_amethyst_5.png"
+        },
+        "lightning_female_5_copper": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_5.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_copper_5.png"
+        },
+        "lightning_female_5_black": {
+          "model": "dragonmaid:geo/appearance/chest/split_form_5.geo.json",
+          "texture": "dragonmaid:textures/appearance/chest/lightning_black_5.png"
+        }
+      }
+    },
+    "dragonmaid:native_short_wings": {
+      "slot": "wing",
+      "variants": {
+        "ice_female_3_blue": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_blue_3.png"
+        },
+        "ice_female_3_white": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_white_3.png"
+        },
+        "ice_female_3_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_sapphire_3.png"
+        },
+        "ice_female_3_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_siliver_3.png"
+        },
+        "ice_female_4_blue": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_blue_3_on_4.png"
+        },
+        "ice_female_4_white": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_white_3_on_4.png"
+        },
+        "ice_female_4_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_sapphire_3_on_4.png"
+        },
+        "ice_female_4_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_siliver_3_on_4.png"
+        },
+        "ice_female_5_blue": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_blue_3_on_5.png"
+        },
+        "ice_female_5_white": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_white_3_on_5.png"
+        },
+        "ice_female_5_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_sapphire_3_on_5.png"
+        },
+        "ice_female_5_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_siliver_3_on_5.png"
+        },
+        "ice_male_3_blue": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_blue_3.png"
+        },
+        "ice_male_3_white": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_white_3.png"
+        },
+        "ice_male_3_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_sapphire_3.png"
+        },
+        "ice_male_3_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_siliver_3.png"
+        },
+        "ice_male_4_blue": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_blue_3_on_4.png"
+        },
+        "ice_male_4_white": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_white_3_on_4.png"
+        },
+        "ice_male_4_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_sapphire_3_on_4.png"
+        },
+        "ice_male_4_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_siliver_3_on_4.png"
+        },
+        "ice_male_5_blue": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_blue_3_on_5.png"
+        },
+        "ice_male_5_white": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_white_3_on_5.png"
+        },
+        "ice_male_5_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_sapphire_3_on_5.png"
+        },
+        "ice_male_5_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/ice_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_siliver_3_on_5.png"
+        },
+        "fire_female_3_red": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_red_3.png"
+        },
+        "fire_female_3_green": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_green_3.png"
+        },
+        "fire_female_3_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_bronze_3.png"
+        },
+        "fire_female_3_gray": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_gray_3.png"
+        },
+        "fire_female_4_red": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_red_3_on_4.png"
+        },
+        "fire_female_4_green": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_green_3_on_4.png"
+        },
+        "fire_female_4_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_bronze_3_on_4.png"
+        },
+        "fire_female_4_gray": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_gray_3_on_4.png"
+        },
+        "fire_female_5_red": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_red_3_on_5.png"
+        },
+        "fire_female_5_green": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_green_3_on_5.png"
+        },
+        "fire_female_5_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_bronze_3_on_5.png"
+        },
+        "fire_female_5_gray": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_gray_3_on_5.png"
+        },
+        "fire_male_3_red": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short_male.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_red_3.png"
+        },
+        "fire_male_3_green": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short_male.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_green_3.png"
+        },
+        "fire_male_3_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short_male.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_bronze_3.png"
+        },
+        "fire_male_3_gray": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short_male.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_gray_3.png"
+        },
+        "fire_male_4_red": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short_male.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_red_3_on_4.png"
+        },
+        "fire_male_4_green": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short_male.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_green_3_on_4.png"
+        },
+        "fire_male_4_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short_male.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_bronze_3_on_4.png"
+        },
+        "fire_male_4_gray": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short_male.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_gray_3_on_4.png"
+        },
+        "fire_male_5_red": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short_male.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_red_3_on_5.png"
+        },
+        "fire_male_5_green": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short_male.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_green_3_on_5.png"
+        },
+        "fire_male_5_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short_male.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_bronze_3_on_5.png"
+        },
+        "fire_male_5_gray": {
+          "model": "dragonmaid:geo/appearance/wings/fire_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_short_male.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_gray_3_on_5.png"
+        },
+        "lightning_female_3_electric": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_electric_3.png"
+        },
+        "lightning_female_3_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_amethyst_3.png"
+        },
+        "lightning_female_3_copper": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_copper_3.png"
+        },
+        "lightning_female_3_black": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_black_3.png"
+        },
+        "lightning_female_4_electric": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_electric_3_on_4.png"
+        },
+        "lightning_female_4_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_amethyst_3_on_4.png"
+        },
+        "lightning_female_4_copper": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_copper_3_on_4.png"
+        },
+        "lightning_female_4_black": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_black_3_on_4.png"
+        },
+        "lightning_female_5_electric": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_electric_3_on_5.png"
+        },
+        "lightning_female_5_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_amethyst_3_on_5.png"
+        },
+        "lightning_female_5_copper": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_copper_3_on_5.png"
+        },
+        "lightning_female_5_black": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_black_3_on_5.png"
+        },
+        "lightning_male_3_electric": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_electric_3.png"
+        },
+        "lightning_male_3_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_amethyst_3.png"
+        },
+        "lightning_male_3_copper": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_copper_3.png"
+        },
+        "lightning_male_3_black": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_black_3.png"
+        },
+        "lightning_male_4_electric": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_electric_3_on_4.png"
+        },
+        "lightning_male_4_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_amethyst_3_on_4.png"
+        },
+        "lightning_male_4_copper": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_copper_3_on_4.png"
+        },
+        "lightning_male_4_black": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_black_3_on_4.png"
+        },
+        "lightning_male_5_electric": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_electric_3_on_5.png"
+        },
+        "lightning_male_5_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_amethyst_3_on_5.png"
+        },
+        "lightning_male_5_copper": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_copper_3_on_5.png"
+        },
+        "lightning_male_5_black": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_short.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_short.json",
+          "rest": "dragonmaid:animations/appearance/wings/short_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.short.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_black_3_on_5.png"
+        }
+      }
+    },
+    "dragonmaid:native_long_wings": {
+      "slot": "wing",
+      "variants": {
+        "ice_female_4_blue": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_blue_4.png"
+        },
+        "ice_female_4_white": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_white_4.png"
+        },
+        "ice_female_4_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_sapphire_4.png"
+        },
+        "ice_female_4_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_siliver_4.png"
+        },
+        "ice_female_3_blue": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_blue_4_on_3.png"
+        },
+        "ice_female_3_white": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_white_4_on_3.png"
+        },
+        "ice_female_3_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_sapphire_4_on_3.png"
+        },
+        "ice_female_3_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_siliver_4_on_3.png"
+        },
+        "ice_male_4_blue": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_blue_4.png"
+        },
+        "ice_male_4_white": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_white_4.png"
+        },
+        "ice_male_4_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_sapphire_4.png"
+        },
+        "ice_male_4_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_siliver_4.png"
+        },
+        "ice_male_3_blue": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_blue_4_on_3.png"
+        },
+        "ice_male_3_white": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_white_4_on_3.png"
+        },
+        "ice_male_3_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_sapphire_4_on_3.png"
+        },
+        "ice_male_3_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_siliver_4_on_3.png"
+        },
+        "ice_female_5_blue": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_blue_5.png"
+        },
+        "ice_female_5_white": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_white_5.png"
+        },
+        "ice_female_5_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_sapphire_5.png"
+        },
+        "ice_female_5_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_siliver_5.png"
+        },
+        "ice_male_5_blue": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_blue_5.png"
+        },
+        "ice_male_5_white": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_white_5.png"
+        },
+        "ice_male_5_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_sapphire_5.png"
+        },
+        "ice_male_5_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_male_siliver_5.png"
+        },
+        "fire_female_4_red": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_red_4.png"
+        },
+        "fire_female_4_green": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_green_4.png"
+        },
+        "fire_female_4_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_bronze_4.png"
+        },
+        "fire_female_4_gray": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_gray_4.png"
+        },
+        "fire_female_3_red": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_red_4_on_3.png"
+        },
+        "fire_female_3_green": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_green_4_on_3.png"
+        },
+        "fire_female_3_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_bronze_4_on_3.png"
+        },
+        "fire_female_3_gray": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_gray_4_on_3.png"
+        },
+        "fire_male_4_red": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_red_4.png"
+        },
+        "fire_male_4_green": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_green_4.png"
+        },
+        "fire_male_4_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_bronze_4.png"
+        },
+        "fire_male_4_gray": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_gray_4.png"
+        },
+        "fire_male_3_red": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_red_4_on_3.png"
+        },
+        "fire_male_3_green": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_green_4_on_3.png"
+        },
+        "fire_male_3_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_bronze_4_on_3.png"
+        },
+        "fire_male_3_gray": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_gray_4_on_3.png"
+        },
+        "fire_female_5_red": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_red_5.png"
+        },
+        "fire_female_5_green": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_green_5.png"
+        },
+        "fire_female_5_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_bronze_5.png"
+        },
+        "fire_female_5_gray": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_gray_5.png"
+        },
+        "fire_male_5_red": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_red_5.png"
+        },
+        "fire_male_5_green": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_green_5.png"
+        },
+        "fire_male_5_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_bronze_5.png"
+        },
+        "fire_male_5_gray": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_male_gray_5.png"
+        },
+        "lightning_female_4_electric": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_electric_4.png"
+        },
+        "lightning_female_4_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_amethyst_4.png"
+        },
+        "lightning_female_4_copper": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_copper_4.png"
+        },
+        "lightning_female_4_black": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_black_4.png"
+        },
+        "lightning_female_3_electric": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_electric_4_on_3.png"
+        },
+        "lightning_female_3_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_amethyst_4_on_3.png"
+        },
+        "lightning_female_3_copper": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_copper_4_on_3.png"
+        },
+        "lightning_female_3_black": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_black_4_on_3.png"
+        },
+        "lightning_male_4_electric": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_electric_4.png"
+        },
+        "lightning_male_4_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_amethyst_4.png"
+        },
+        "lightning_male_4_copper": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_copper_4.png"
+        },
+        "lightning_male_4_black": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_black_4.png"
+        },
+        "lightning_male_3_electric": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_electric_4_on_3.png"
+        },
+        "lightning_male_3_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_amethyst_4_on_3.png"
+        },
+        "lightning_male_3_copper": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_copper_4_on_3.png"
+        },
+        "lightning_male_3_black": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_black_4_on_3.png"
+        },
+        "lightning_female_5_electric": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_electric_5.png"
+        },
+        "lightning_female_5_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_amethyst_5.png"
+        },
+        "lightning_female_5_copper": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_copper_5.png"
+        },
+        "lightning_female_5_black": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_black_5.png"
+        },
+        "lightning_male_5_electric": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_electric_5.png"
+        },
+        "lightning_male_5_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_amethyst_5.png"
+        },
+        "lightning_male_5_copper": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_copper_5.png"
+        },
+        "lightning_male_5_black": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_male_black_5.png"
+        }
+      }
+    },
+    "dragonmaid:swept_wings": {
+      "slot": "wing",
+      "variants": {
+        "ice_female_3_blue": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_female_blue_3.png"
+        },
+        "ice_female_3_white": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_female_white_3.png"
+        },
+        "ice_female_3_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_female_sapphire_3.png"
+        },
+        "ice_female_3_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_female_siliver_3.png"
+        },
+        "ice_male_3_blue": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_male_blue_3.png"
+        },
+        "ice_male_3_white": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_male_white_3.png"
+        },
+        "ice_male_3_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_male_sapphire_3.png"
+        },
+        "ice_male_3_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_male_siliver_3.png"
+        },
+        "fire_female_3_red": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_female_red_3.png"
+        },
+        "fire_female_3_green": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_female_green_3.png"
+        },
+        "fire_female_3_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_female_bronze_3.png"
+        },
+        "fire_female_3_gray": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_female_gray_3.png"
+        },
+        "fire_male_3_red": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_male_red_3.png"
+        },
+        "fire_male_3_green": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_male_green_3.png"
+        },
+        "fire_male_3_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_male_bronze_3.png"
+        },
+        "fire_male_3_gray": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_male_gray_3.png"
+        },
+        "lightning_female_3_electric": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_female_electric_3.png"
+        },
+        "lightning_female_3_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_female_amethyst_3.png"
+        },
+        "lightning_female_3_copper": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_female_copper_3.png"
+        },
+        "lightning_female_3_black": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_female_black_3.png"
+        },
+        "lightning_male_3_electric": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_male_electric_3.png"
+        },
+        "lightning_male_3_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_male_amethyst_3.png"
+        },
+        "lightning_male_3_copper": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_male_copper_3.png"
+        },
+        "lightning_male_3_black": {
+          "model": "dragonmaid:geo/appearance/wings/swept_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_male_black_3.png"
+        },
+        "ice_female_4_blue": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_female_blue_4.png"
+        },
+        "ice_female_4_white": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_female_white_4.png"
+        },
+        "ice_female_4_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_female_sapphire_4.png"
+        },
+        "ice_female_4_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_female_siliver_4.png"
+        },
+        "ice_male_4_blue": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_male_blue_4.png"
+        },
+        "ice_male_4_white": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_male_white_4.png"
+        },
+        "ice_male_4_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_male_sapphire_4.png"
+        },
+        "ice_male_4_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_male_siliver_4.png"
+        },
+        "fire_female_4_red": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_female_red_4.png"
+        },
+        "fire_female_4_green": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_female_green_4.png"
+        },
+        "fire_female_4_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_female_bronze_4.png"
+        },
+        "fire_female_4_gray": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_female_gray_4.png"
+        },
+        "fire_male_4_red": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_male_red_4.png"
+        },
+        "fire_male_4_green": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_male_green_4.png"
+        },
+        "fire_male_4_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_male_bronze_4.png"
+        },
+        "fire_male_4_gray": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_male_gray_4.png"
+        },
+        "lightning_female_4_electric": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_female_electric_4.png"
+        },
+        "lightning_female_4_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_female_amethyst_4.png"
+        },
+        "lightning_female_4_copper": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_female_copper_4.png"
+        },
+        "lightning_female_4_black": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_female_black_4.png"
+        },
+        "lightning_male_4_electric": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_male_electric_4.png"
+        },
+        "lightning_male_4_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_male_amethyst_4.png"
+        },
+        "lightning_male_4_copper": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_male_copper_4.png"
+        },
+        "lightning_male_4_black": {
+          "model": "dragonmaid:geo/appearance/wings/swept_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_male_black_4.png"
+        },
+        "ice_female_5_blue": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_female_blue_5.png"
+        },
+        "ice_female_5_white": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_female_white_5.png"
+        },
+        "ice_female_5_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_female_sapphire_5.png"
+        },
+        "ice_female_5_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_female_siliver_5.png"
+        },
+        "ice_male_5_blue": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_male_blue_5.png"
+        },
+        "ice_male_5_white": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_male_white_5.png"
+        },
+        "ice_male_5_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_male_sapphire_5.png"
+        },
+        "ice_male_5_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/ice_male_siliver_5.png"
+        },
+        "fire_female_5_red": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_female_red_5.png"
+        },
+        "fire_female_5_green": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_female_green_5.png"
+        },
+        "fire_female_5_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_female_bronze_5.png"
+        },
+        "fire_female_5_gray": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_female_gray_5.png"
+        },
+        "fire_male_5_red": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_male_red_5.png"
+        },
+        "fire_male_5_green": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_male_green_5.png"
+        },
+        "fire_male_5_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_male_bronze_5.png"
+        },
+        "fire_male_5_gray": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/swept/fire_male_gray_5.png"
+        },
+        "lightning_female_5_electric": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_female_electric_5.png"
+        },
+        "lightning_female_5_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_female_amethyst_5.png"
+        },
+        "lightning_female_5_copper": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_female_copper_5.png"
+        },
+        "lightning_female_5_black": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_female_black_5.png"
+        },
+        "lightning_male_5_electric": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_male_electric_5.png"
+        },
+        "lightning_male_5_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_male_amethyst_5.png"
+        },
+        "lightning_male_5_copper": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_male_copper_5.png"
+        },
+        "lightning_male_5_black": {
+          "model": "dragonmaid:geo/appearance/wings/swept_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/swept_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/swept_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.swept.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/swept/lightning_male_black_5.png"
+        }
+      }
+    },
+    "dragonmaid:native_dragon_wings": {
+      "slot": "wing",
+      "variants": {
+        "ice_female_3_blue": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_blue_3.png"
+        },
+        "ice_female_3_white": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_white_3.png"
+        },
+        "ice_female_3_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_sapphire_3.png"
+        },
+        "ice_female_3_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_siliver_3.png"
+        },
+        "ice_male_3_blue": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_blue_3_male.png"
+        },
+        "ice_male_3_white": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_white_3_male.png"
+        },
+        "ice_male_3_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_sapphire_3_male.png"
+        },
+        "ice_male_3_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_siliver_3_male.png"
+        },
+        "ice_female_4_blue": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_blue_4.png"
+        },
+        "ice_female_4_white": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_white_4.png"
+        },
+        "ice_female_4_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_sapphire_4.png"
+        },
+        "ice_female_4_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_siliver_4.png"
+        },
+        "ice_male_4_blue": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_blue_4_male.png"
+        },
+        "ice_male_4_white": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_white_4_male.png"
+        },
+        "ice_male_4_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_sapphire_4_male.png"
+        },
+        "ice_male_4_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_siliver_4_male.png"
+        },
+        "ice_female_5_blue": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_blue_5.png"
+        },
+        "ice_female_5_white": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_white_5.png"
+        },
+        "ice_female_5_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_sapphire_5.png"
+        },
+        "ice_female_5_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_siliver_5.png"
+        },
+        "ice_male_5_blue": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_blue_5_male.png"
+        },
+        "ice_male_5_white": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_white_5_male.png"
+        },
+        "ice_male_5_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_sapphire_5_male.png"
+        },
+        "ice_male_5_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_ice_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_ice.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_ice.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/ice_siliver_5_male.png"
+        },
+        "fire_female_3_red": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_red_3.png"
+        },
+        "fire_female_3_green": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_green_3.png"
+        },
+        "fire_female_3_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_bronze_3.png"
+        },
+        "fire_female_3_gray": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_gray_3.png"
+        },
+        "fire_male_3_red": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_red_3_male.png"
+        },
+        "fire_male_3_green": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_green_3_male.png"
+        },
+        "fire_male_3_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_bronze_3_male.png"
+        },
+        "fire_male_3_gray": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_gray_3_male.png"
+        },
+        "fire_female_4_red": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_red_4.png"
+        },
+        "fire_female_4_green": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_green_4.png"
+        },
+        "fire_female_4_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_bronze_4.png"
+        },
+        "fire_female_4_gray": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_gray_4.png"
+        },
+        "fire_male_4_red": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_red_4_male.png"
+        },
+        "fire_male_4_green": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_green_4_male.png"
+        },
+        "fire_male_4_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_bronze_4_male.png"
+        },
+        "fire_male_4_gray": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_gray_4_male.png"
+        },
+        "fire_female_5_red": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_red_5.png"
+        },
+        "fire_female_5_green": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_green_5.png"
+        },
+        "fire_female_5_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_bronze_5.png"
+        },
+        "fire_female_5_gray": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "side",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_gray_5.png"
+        },
+        "fire_male_5_red": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_red_5_male.png"
+        },
+        "fire_male_5_green": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_green_5_male.png"
+        },
+        "fire_male_5_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_bronze_5_male.png"
+        },
+        "fire_male_5_gray": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_fire.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_fire.rest",
+          "sleep": "back",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/fire_gray_5_male.png"
+        },
+        "lightning_female_3_electric": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_electric_3.png"
+        },
+        "lightning_female_3_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_amethyst_3.png"
+        },
+        "lightning_female_3_copper": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_copper_3.png"
+        },
+        "lightning_female_3_black": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_black_3.png"
+        },
+        "lightning_male_3_electric": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_electric_3_male.png"
+        },
+        "lightning_male_3_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_amethyst_3_male.png"
+        },
+        "lightning_male_3_copper": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_copper_3_male.png"
+        },
+        "lightning_male_3_black": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_3.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_3.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_black_3_male.png"
+        },
+        "lightning_female_4_electric": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_electric_4.png"
+        },
+        "lightning_female_4_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_amethyst_4.png"
+        },
+        "lightning_female_4_copper": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_copper_4.png"
+        },
+        "lightning_female_4_black": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_black_4.png"
+        },
+        "lightning_male_4_electric": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_electric_4_male.png"
+        },
+        "lightning_male_4_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_amethyst_4_male.png"
+        },
+        "lightning_male_4_copper": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_copper_4_male.png"
+        },
+        "lightning_male_4_black": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_black_4_male.png"
+        },
+        "lightning_female_5_electric": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_electric_5.png"
+        },
+        "lightning_female_5_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_amethyst_5.png"
+        },
+        "lightning_female_5_copper": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_copper_5.png"
+        },
+        "lightning_female_5_black": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_black_5.png"
+        },
+        "lightning_male_5_electric": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_electric_5_male.png"
+        },
+        "lightning_male_5_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_amethyst_5_male.png"
+        },
+        "lightning_male_5_copper": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_copper_5_male.png"
+        },
+        "lightning_male_5_black": {
+          "model": "dragonmaid:geo/appearance/wings/native_ice_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/native_fire_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/native_lightning.rest.animation.json",
+          "prefix": "animation.dragonmaid.native_lightning.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native_dragon/lightning_black_5_male.png"
+        }
+      }
+    },
+    "dragonmaid:native_long_wings_miya": {
+      "slot": "wing",
+      "author": "彌亞",
+      "variants": {
+        "ice_female_4_blue": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_blue_4.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/ice_female_4_blue/miya_wing.png"
+        },
+        "ice_female_4_white": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_white_4.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/ice_female_4_white/miya_wing.png"
+        },
+        "ice_female_4_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_sapphire_4.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/ice_female_4_sapphire/miya_wing.png"
+        },
+        "ice_female_4_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_siliver_4.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/ice_female_4_siliver/miya_wing.png"
+        },
+        "ice_female_3_blue": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_blue_4_on_3.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/ice_female_4_blue/miya_wing.png"
+        },
+        "ice_female_3_white": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_white_4_on_3.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/ice_female_4_white/miya_wing.png"
+        },
+        "ice_female_3_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_sapphire_4_on_3.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/ice_female_4_sapphire/miya_wing.png"
+        },
+        "ice_female_3_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_siliver_4_on_3.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/ice_female_4_siliver/miya_wing.png"
+        },
+        "ice_female_5_blue": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_blue_5.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/ice_female_5_blue/miya_wing.png"
+        },
+        "ice_female_5_white": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_white_5.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/ice_female_5_white/miya_wing.png"
+        },
+        "ice_female_5_sapphire": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_sapphire_5.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/ice_female_5_sapphire/miya_wing.png"
+        },
+        "ice_female_5_siliver": {
+          "model": "dragonmaid:geo/appearance/wings/ice_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/ice_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/ice_female_siliver_5.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/ice_female_5_siliver/miya_wing.png"
+        },
+        "fire_female_4_red": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_red_4.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/fire_female_4_red/miya_wing.png"
+        },
+        "fire_female_4_green": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_green_4.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/fire_female_4_green/miya_wing.png"
+        },
+        "fire_female_4_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_bronze_4.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/fire_female_4_bronze/miya_wing.png"
+        },
+        "fire_female_4_gray": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_gray_4.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/fire_female_4_gray/miya_wing.png"
+        },
+        "fire_female_3_red": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_red_4_on_3.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/fire_female_4_red/miya_wing.png"
+        },
+        "fire_female_3_green": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_green_4_on_3.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/fire_female_4_green/miya_wing.png"
+        },
+        "fire_female_3_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_bronze_4_on_3.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/fire_female_4_bronze/miya_wing.png"
+        },
+        "fire_female_3_gray": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_gray_4_on_3.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/fire_female_4_gray/miya_wing.png"
+        },
+        "fire_female_5_red": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_red_5.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/fire_female_5_red/miya_wing.png"
+        },
+        "fire_female_5_green": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_green_5.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/fire_female_5_green/miya_wing.png"
+        },
+        "fire_female_5_bronze": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_bronze_5.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/fire_female_5_bronze/miya_wing.png"
+        },
+        "fire_female_5_gray": {
+          "model": "dragonmaid:geo/appearance/wings/fire_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/fire_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/fire_female_gray_5.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/fire_female_5_gray/miya_wing.png"
+        },
+        "lightning_female_4_electric": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_electric_4.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_electric/miya_wing.png"
+        },
+        "lightning_female_4_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_amethyst_4.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_amethyst/miya_wing.png"
+        },
+        "lightning_female_4_copper": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_copper_4.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_copper/miya_wing.png"
+        },
+        "lightning_female_4_black": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_black_4.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_black/miya_wing.png"
+        },
+        "lightning_female_3_electric": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_electric_4_on_3.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_electric/miya_wing.png"
+        },
+        "lightning_female_3_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_amethyst_4_on_3.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_amethyst/miya_wing.png"
+        },
+        "lightning_female_3_copper": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_copper_4_on_3.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_copper/miya_wing.png"
+        },
+        "lightning_female_3_black": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_4.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_4.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_black_4_on_3.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/lightning_female_4_black/miya_wing.png"
+        },
+        "lightning_female_5_electric": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_electric_5.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_electric/miya_wing.png"
+        },
+        "lightning_female_5_amethyst": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_amethyst_5.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_amethyst/miya_wing.png"
+        },
+        "lightning_female_5_copper": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_copper_5.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_copper/miya_wing.png"
+        },
+        "lightning_female_5_black": {
+          "model": "dragonmaid:geo/appearance/wings/lightning_long_5.geo.json",
+          "membrane": "dragonmaid:wing_membranes/appearance/lightning_long_5.json",
+          "rest": "dragonmaid:animations/appearance/wings/long_shared.rest.animation.json",
+          "prefix": "animation.dragonmaid.long.rest",
+          "sleep": "regular",
+          "texture": "dragonmaid:textures/appearance/wings/native/lightning_female_black_5.png",
+          "pattern": "dragonmaid:textures/appearance/fan_v1/lightning_female_5_black/miya_wing.png"
+        }
+      }
+    }
+  }
+}

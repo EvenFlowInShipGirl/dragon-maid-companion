@@ -28,6 +28,8 @@ public class ModItems {  // 创建一个物品管理类，集中保存本MOD添�
             ITEMS.register("trinity_dragon_gem", TrinityDragonGemItem::new);
     public static final RegistryObject<ReinforcedDragonHornItem> REINFORCED_DRAGON_HORN =
             ITEMS.register("reinforced_dragon_horn", ReinforcedDragonHornItem::new);
+    public static final RegistryObject<DragonMirrorItem> DRAGON_MIRROR =
+            ITEMS.register("dragon_mirror", DragonMirrorItem::new);
     public static final RegistryObject<GuardianTagItem> GUARDIAN_TAG =
             ITEMS.register("guardian_tag", GuardianTagItem::new);
     public static final RegistryObject<DragonBreathEmblemItem> DRAGON_BREATH_EMBLEM =

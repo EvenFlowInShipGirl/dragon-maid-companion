@@ -10,6 +10,8 @@ import net.minecraft.world.level.pathfinder.PathFinder;
 import net.minecraft.world.phys.Vec3;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.tags.FluidTags;
+import net.minecraft.world.phys.AABB;
 import net.minecraft.world.level.pathfinder.Node;
 import net.minecraft.world.level.pathfinder.Path;
 import java.util.Set;
@@ -35,6 +37,42 @@ public final class HumanoidAmphibiousNavigation extends AmphibiousPathNavigation
                     if (next != null && next.type == BlockPathTypes.WATER_BORDER && isNeighborValid(next, current))
                         neighbors[count++] = next;
                 }
+                return from == BlockPathTypes.WATER_BORDER ? addShoreNeighbors(neighbors, current, count) : count;
+            }
+
+            private int addShoreNeighbors(Node[] neighbors, Node current, int count) {
+                BlockPos source = current.asBlockPos();
+                BlockPos wet = level.getFluidState(source).is(FluidTags.WATER) ? source : source.below();
+                var fluid = level.getFluidState(wet);
+                if (!fluid.is(FluidTags.WATER)) return count;
+
+                double surface = wet.getY() + fluid.getHeight(level, wet);
+                double radius = mob.getBbWidth() * 0.5;
+                for (Direction direction : Direction.Plane.HORIZONTAL) {
+                    for (int rise = 1; rise <= 2; rise++) {
+                        BlockPos feet = source.relative(direction).above(rise);
+                        BlockPos bank = feet.below();
+                        var shape = level.getBlockState(bank).getCollisionShape(level, bank);
+                        if (shape.isEmpty() || getBlockPathTypeRaw(level, bank) == BlockPathTypes.FENCE
+                                || !level.getFluidState(feet).isEmpty()) continue;
+                        double landing = bank.getY() + shape.max(Direction.Axis.Y);
+                        if (landing <= surface || landing > surface + 1.25) continue;
+                        double x = feet.getX() + 0.5, z = feet.getZ() + 0.5;
+                        AABB lip = new AABB(x - radius, landing + 0.001, z - radius,
+                                x + radius, landing + mob.getBbHeight(), z + radius)
+                                .expandTowards(-direction.getStepX(), 0, -direction.getStepZ());
+                        // This extra edge represents rising out of the water before stepping over
+                        // the lip. Both the landing and the space back to the water need to fit.
+                        if (!level.noCollision(mob, lip)) continue;
+                        Node next = findAcceptedNode(feet.getX(), feet.getY(), feet.getZ(), 0, landing,
+                                direction, BlockPathTypes.WATER_BORDER);
+                        if (next == null || !isNeighborValid(next, current)) continue;
+                        boolean alreadyLinked = false;
+                        for (int i = 0; i < count; i++) alreadyLinked |= neighbors[i].equals(next);
+                        if (!alreadyLinked) neighbors[count++] = next;
+                        break;
+                    }
+                }
                 return count;
             }
 
@@ -48,6 +86,12 @@ public final class HumanoidAmphibiousNavigation extends AmphibiousPathNavigation
         return new PathFinder(nodeEvaluator, maxNodes);
     }
     @Override protected Vec3 getTempMobPos() { return mob.position(); }
+    @Override protected double getGroundY(Vec3 wanted) {
+        if (mob.isInWater()) return wanted.y;
+        BlockPos support = BlockPos.containing(wanted).below();
+        var shape = level.getBlockState(support).getCollisionShape(level, support);
+        return shape.isEmpty() ? wanted.y : support.getY() + shape.max(Direction.Axis.Y);
+    }
 
     @Override protected @Nullable Path createPath(Set<BlockPos> targets, int regionOffset, boolean includeEntity,
                                                    int accuracy, float range) {

@@ -164,7 +164,8 @@ public final class RecallServiceGameTests {
         });
     }
 
-    @GameTest(template = "empty", timeoutTicks = 200)
+    // Keep the invalidation cases separate from the mass of simultaneous chunk leases.
+    @GameTest(template = "empty", batch = "recall_access", timeoutTicks = 200)
     public static void rejectsOtherOwnersInactiveAltarsAndStalePrices(GameTestHelper h) {
         Fixture f = new Fixture(h);
         f.ready(() -> {
@@ -551,6 +552,10 @@ public final class RecallServiceGameTests {
         f.ready(() -> {
             try (f) {
                 EntityDragonBase original = f.dragonIn(nether, true, true, 32);
+                var look = com.example.dragonmaid.appearance.Appearance.DEFAULT.with(
+                        com.example.dragonmaid.appearance.Appearance.Slot.WING, "dragonmaid:native_dragon_wings");
+                com.example.dragonmaid.appearance.Appearance.set(original, look);
+                com.example.dragonmaid.data.CompanionAffinity.ownerHit(original, f.owner.getUUID(), 200F, 200F, false, false);
                 UUID id = original.getUUID();
                 int age = original.getAgeInTicks();
                 f.xp(200);
@@ -561,6 +566,10 @@ public final class RecallServiceGameTests {
                 h.assertTrue(original.isRemoved() && nether.getEntity(id) == null && arrived != original,
                         "Cross-dimension recall left a second source identity");
                 unchanged(h, arrived, f.owner.getUUID(), true, true, 7, age);
+                h.assertTrue(com.example.dragonmaid.appearance.Appearance.of(arrived).equals(look)
+                                && com.example.dragonmaid.data.CompanionAffinity.value(arrived) == 80
+                                && com.example.dragonmaid.data.CompanionAffinity.delaysPatrolReturn(arrived),
+                        "Cross-dimension recall lost wardrobe, bond or patrol state");
                 h.assertTrue(RecallCosts.availablePoints(f.owner) == 50 && arrived.getHunger() == 50,
                         "Cross-dimension recall failed its cost or hunger policy");
                 h.assertTrue(f.ledger().entry(id).dimension().equals(f.level.dimension().location().toString())

@@ -84,7 +84,8 @@ public final class DragonCombatAccessories {
             boolean tail, boolean fireAxe, boolean primaryHit) {
         if (!(victim instanceof LivingEntity living) || dragon.level().isClientSide)
             return victim.hurt(source, base);
-        boolean own = dragon.isTame() && !CompanionRelations.isAlly(dragon, living);
+        if (CombatLists.protectedFrom(dragon, living)) return false;
+        boolean own = dragon.isTame();
         boolean fang = own && dragon instanceof EntityFireDragon
                 && DragonAccessories.hasEffect(dragon, DragonAccessoryBehavior.FIRE_FANG);
         float amount = own ? base * meleeMultiplier(dragon) * (tail ? tailMultiplier(dragon) : 1F) : base;

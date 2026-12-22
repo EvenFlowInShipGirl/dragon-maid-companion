@@ -164,7 +164,7 @@ public final class LongswordProjectiles {
                 || defender.isAlliedTo(attacker)) return false;
         Player owner = defender instanceof Player player ? player : null;
         if (defender instanceof EntityDragonBase dragon) {
-            if (CompanionRelations.isAlly(dragon, attacker)) return false;
+            if (CombatLists.protectedFrom(dragon, attacker)) return false;
             if (dragon.getOwner() instanceof Player player) owner = player;
         } else if (owner != null && CompanionRelations.protectedOwners(attacker).contains(owner.getUUID())) return false;
         return !(attacker instanceof Player player) || !player.isCreative()

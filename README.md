@@ -10,6 +10,9 @@ Dragon Maid Companion is an add-on for Ice and Fire: Dragons. Your tamed fire, i
 - Give companions supplies to carry and have them pick up nearby drops.
 - Ride humanoid companions on the ground and take flight with older dragons.
 - Have your dragons guard you, fight alongside you, and use species-specific attacks.
+- Choose which mobs each companion should seek out, counter, or leave alone.
+- Use the Dragon's Mirror to mix and match features, outfits, and wings. The wardrobe includes artwork by **彌亞** and **发光的三极管**.
+- Build affinity by spending time together and feeding your dragon. At full affinity, a companion can share its own health to save you.
 - Choose a starting companion when you create a world, or find and raise your own dragon.
 - Open the in-game Dragon Maid guide for instructions on feeding, transformations, equipment, and riding.
 
@@ -39,6 +42,8 @@ sh ./gradlew build -PreleaseWithRecall=true
 ```
 
 The JAR is written to `build/release-with-recall/libs/`. Use `sh ./gradlew runClient` or `.\gradlew.bat runClient` to launch the development client.
+
+The Forge build includes the rules in [common](common/) automatically. To check those rules without starting Minecraft, run `sh ./gradlew -p common check` or `.\gradlew.bat -p common check` from the repository root.
 
 ## Report a problem
 

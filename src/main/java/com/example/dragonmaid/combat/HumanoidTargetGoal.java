@@ -37,17 +37,31 @@ public final class HumanoidTargetGoal extends Goal {
         if (entity == dragon || !entity.isAlive() || entity.level() != dragon.level()
                 || CompanionRelations.isAlly(dragon, entity)) return false;
         LivingEntity owner = dragon.getOwner();
+        CombatLists lists = CombatLists.of(dragon);
+        CombatLists.Rule rule = lists.rule(entity);
+        if (rule == CombatLists.Rule.NEVER) return false;
         if (entity instanceof Player player) {
             if (player.isCreative() || player.isSpectator() || dragon.getServer() == null
                     || !dragon.getServer().isPvpAllowed()
                     || owner instanceof Player ownerPlayer && !ownerPlayer.canHarmPlayer(player)) return false;
+        }
+        // A mob looking at us is not yet a hit. Counter-only rules require actual combat.
+        if (rule == CombatLists.Rule.COUNTER || lists.exclusive() && rule == CombatLists.Rule.DEFAULT) {
+            return DragonRetaliation.isAttacker(dragon, entity) || wasHitBy(dragon, entity)
+                    || owner != null && (wasHitBy(owner, entity) || recentlyAttacked(owner, entity))
+                    || CompanionDefense.revision(dragon, entity) >= 0;
         }
         boolean threatened = DragonRetaliation.isAttacker(dragon, entity) || threatens(entity, dragon) || owner != null
                 && (threatens(entity, owner) || recentlyAttacked(owner, entity))
                 || CompanionDefense.isThreat(dragon, entity);
         // Players and foreign companions are neutral until combat, including tamed monsters from other mods.
         if (entity instanceof Player || !CompanionRelations.protectedOwners(entity).isEmpty()) return threatened;
-        return entity instanceof Enemy || WildDragonCombat.isHostileWildDragon(dragon, entity) || threatened;
+        return rule == CombatLists.Rule.ATTACK || entity instanceof Enemy
+                || WildDragonCombat.isHostileWildDragon(dragon, entity) || threatened;
+    }
+
+    static boolean patrolCandidate(EntityDragonBase dragon, LivingEntity candidate) {
+        return candidate instanceof Enemy || CombatLists.of(dragon).rule(candidate) == CombatLists.Rule.ATTACK;
     }
 
     private static boolean recent(LivingEntity actor, int timestamp) {
@@ -61,7 +75,11 @@ public final class HumanoidTargetGoal extends Goal {
 
     private static boolean threatens(LivingEntity attacker, LivingEntity victim) {
         return attacker instanceof Mob mob && mob.getTarget() == victim
-                || victim.getLastHurtByMob() == attacker && recent(victim, victim.getLastHurtByMobTimestamp());
+                || wasHitBy(victim, attacker);
+    }
+
+    private static boolean wasHitBy(LivingEntity victim, LivingEntity attacker) {
+        return victim.getLastHurtByMob() == attacker && recent(victim, victim.getLastHurtByMobTimestamp());
     }
 
     private boolean canSelect(LivingEntity candidate) {
@@ -111,7 +129,8 @@ public final class HumanoidTargetGoal extends Goal {
     private boolean prioritizeOwnerCombat(LivingEntity owner) {
         if (owner == null || !owner.isAlive() || owner.isSpectator() || owner.level() != dragon.level()) return false;
         LivingEntity attacker = owner.getLastHurtByMob();
-        if (recent(owner, owner.getLastHurtByMobTimestamp()) && canSelect(attacker)) {
+        if (recent(owner, owner.getLastHurtByMobTimestamp()) && canSelect(attacker)
+                && !DragonForms.state(dragon).dragonmaid$ignoreOwnerHurtMemory(owner)) {
             dragon.setTarget(attacker);
             return true;
         }
@@ -226,7 +245,7 @@ public final class HumanoidTargetGoal extends Goal {
             if (dragon.getCommand() == 0 && DragonForms.state(dragon).dragonmaid$getKnowledgeLevel() >= 1) {
                 dragon.setTarget(dragon.level().getEntitiesOfClass(Mob.class,
                                 dragon.getBoundingBox().inflate(24),
-                                e -> e instanceof Enemy && canSelect(e))
+                                e -> patrolCandidate(dragon, e) && canSelect(e))
                         .stream().min(Comparator.comparingDouble(dragon::distanceToSqr)).orElse(null));
                 if (dragon.getTarget() != null) return;
             }

@@ -1,5 +1,9 @@
 # Third-Party Notices
 
+## Wardrobe contributors
+
+The humanoid wardrobe includes community artwork contributed by **彌亞** and **发光的三极管**. Their contributions and the portraits shown on the in-game credits screen remain subject to their respective owners' terms. The license for original project artwork does not grant separate rights to reuse these contributions.
+
 ## Minecraft and Ice and Fire
 
 Minecraft is a game by Mojang Studios. [Ice and Fire: Dragons](https://github.com/AlexModGuy/Ice_and_Fire) is an independent project by its original authors and contributors. The add-on calls sound events supplied by Minecraft and Ice and Fire at runtime. Install those dependencies separately to obtain their audio and other resources.

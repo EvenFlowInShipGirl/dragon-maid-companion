@@ -1,6 +1,7 @@
 package com.example.dragonmaid.mixin.client;
 
 import com.example.dragonmaid.client.DragonPanel;
+import com.example.dragonmaid.client.PartnerArt;
 import com.example.dragonmaid.menu.DragonDetailsMenu;
 import com.github.alexthe666.iceandfire.CommonProxy;
 import com.github.alexthe666.iceandfire.client.gui.GuiDragon;
@@ -36,6 +37,14 @@ public abstract class DragonDetailsScreenMixin extends AbstractContainerScreen<C
         Entity client = level.getEntity(reference.getId());
         return client instanceof EntityDragonBase && !client.isRemoved()
                 && client.getUUID().equals(reference.getUUID()) ? client : null;
+    }
+
+    @Inject(method = "renderBg", at = @At(value = "INVOKE", shift = At.Shift.AFTER,
+            target = "Lnet/minecraft/client/gui/GuiGraphics;blit(Lnet/minecraft/resources/ResourceLocation;IIIIII)V"))
+    private void dragonmaid$frame(GuiGraphics graphics, float partial, int mouseX, int mouseY, CallbackInfo ci) {
+        if ((Object) menu instanceof DragonDetailsMenu details) {
+            PartnerArt.details(graphics, leftPos, topPos, menu, details);
+        }
     }
 
     @Inject(method = "renderBg", at = @At("TAIL"))

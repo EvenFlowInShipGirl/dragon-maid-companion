@@ -11,6 +11,8 @@ import com.example.dragonmaid.particle.ModParticles;
 import com.example.dragonmaid.network.PlayerKatanaDrawMessage;
 import com.example.dragonmaid.network.PlayerRiposteMessage;
 import com.github.alexthe666.iceandfire.entity.EntityDragonBase;
+import com.github.alexthe666.iceandfire.entity.EntityHydra;
+import java.util.IdentityHashMap;
 import java.util.Map;
 import java.util.WeakHashMap;
 import net.minecraft.core.particles.DustParticleOptions;
@@ -42,10 +44,12 @@ import net.minecraft.world.item.enchantment.EnchantmentHelper;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
+import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.event.entity.living.LivingHurtEvent;
 import net.minecraftforge.event.entity.living.LivingEntityUseItemEvent;
 import net.minecraftforge.event.entity.living.LivingKnockBackEvent;
 import net.minecraftforge.event.entity.player.PlayerInteractEvent;
+import net.minecraftforge.event.level.ExplosionEvent;
 import net.minecraftforge.eventbus.api.EventPriority;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
@@ -75,8 +79,7 @@ public final class BladeCombat {
 
     private static final Map<LivingEntity, LongswordParry> GUARDS = new WeakHashMap<>();
     private static final ThreadLocal<Boolean> COUNTER_IN_PROGRESS = new ThreadLocal<>();
-    private record ExplosionHit(LivingEntity defender, DamageSource source, Vec3 center) {}
-    private static final ThreadLocal<ExplosionHit> EXPLOSION_HIT = new ThreadLocal<>();
+    private static final Map<DamageSource, Vec3> BLAST_CENTERS = new IdentityHashMap<>();
 
     private BladeCombat() {}
 
@@ -116,8 +119,16 @@ public final class BladeCombat {
                 && player.getMainHandItem().getItem() instanceof CompanionBladeItem) {
             ItemStack held = player.getMainHandItem();
             float amount = event.getAmount();
-            if (SpecialWeapons.isKatana(held)) amount *= KatanaCharge.lightArmorMultiplier(defender.getArmorValue());
-            event.setAmount(amount + CompanionBladeItem.undeadBonus(held, defender));
+            boolean katana = SpecialWeapons.isKatana(held);
+            if (katana) amount *= KatanaCharge.lightArmorMultiplier(defender.getArmorValue());
+            amount += CompanionBladeItem.undeadBonus(held, defender);
+            // IAF checks its five-point reserve before Forge calls this event. Check the
+            // boosted hit too, leaving IAF's earlier head damage tracking in charge.
+            if (katana && defender instanceof EntityHydra hydra && hydra.getHeadCount() > 1
+                    && !source.is(DamageTypeTags.BYPASSES_INVULNERABILITY) && hydra.getHealth() <= amount + 5.0F) {
+                amount = 0;
+            }
+            event.setAmount(amount);
         }
 
         if (defender instanceof EntityDragonBase dragon) LongswordProjectiles.observeRangedDamage(dragon, source);
@@ -203,17 +214,19 @@ public final class BladeCombat {
         return (extraPhysical && incoming.lengthSqr() == 0) || facesIncoming(defender, incoming);
     }
 
-    public static boolean hurtFromExplosion(Entity entity, DamageSource source, float amount, Vec3 center) {
-        if (!(entity instanceof LivingEntity defender) || !longswordGuardActive(defender) || !source.is(DamageTypeTags.IS_EXPLOSION))
-            return entity.hurt(source, amount);
-        ExplosionHit previous = EXPLOSION_HIT.get();
-        EXPLOSION_HIT.set(new ExplosionHit(defender, source, center));
-        try {
-            return defender.hurt(source, amount);
-        } finally {
-            if (previous == null) EXPLOSION_HIT.remove();
-            else EXPLOSION_HIT.set(previous);
-        }
+    // Forge fires Detonate before the damage loop. All victims share its DamageSource,
+    // so we can resolve the actual center without redirecting Entity.hurt like InfNexus.
+    @SubscribeEvent
+    public static void rememberBlastCenter(ExplosionEvent.Detonate event) {
+        if (!(event.getLevel() instanceof ServerLevel)) return;
+        var blast = event.getExplosion();
+        DamageSource source = blast.getDamageSource();
+        if (source.is(DamageTypeTags.IS_EXPLOSION)) BLAST_CENTERS.put(source, blast.getPosition());
+    }
+
+    @SubscribeEvent
+    public static void clearBlastCenters(TickEvent.ServerTickEvent event) {
+        if (event.phase == TickEvent.Phase.END && !BLAST_CENTERS.isEmpty()) BLAST_CENTERS.clear();
     }
 
     private static LivingEntity eligibleCounterAttacker(LivingEntity defender, DamageSource source) {
@@ -391,9 +404,8 @@ public final class BladeCombat {
 
     static Vec3 incomingDirection(LivingEntity defender, DamageSource source) {
         if (source.is(DamageTypeTags.IS_EXPLOSION)) {
-            ExplosionHit hit = EXPLOSION_HIT.get();
-            if (hit != null && hit.defender() == defender && hit.source() == source)
-                return horizontal(hit.center().subtract(defender.position()));
+            Vec3 center = BLAST_CENTERS.get(source);
+            if (center != null) return horizontal(center.subtract(defender.position()));
         }
         if (LongswordProjectiles.isProjectile(source) && source.getDirectEntity() != null) {
             Vec3 direction = horizontal(source.getDirectEntity().getDeltaMovement()).reverse();

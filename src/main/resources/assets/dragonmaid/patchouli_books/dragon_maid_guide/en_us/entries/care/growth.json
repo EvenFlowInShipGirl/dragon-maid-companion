@@ -7,7 +7,7 @@
     {
       "type": "patchouli:spotlight",
       "title": "Feeding Your Dragon",
-      "text": "Both forms share health, hunger, and age. Bring food for the journey. Growth pauses while injured; $(l:dragonmaid:care/injury)healing comes first$(/l).",
+      "text": "Both forms share health, hunger and age. Meat and Dragon Meals can $(l:dragonmaid:care/relationship)build trust$(/l).$(br2)Severe injury pauses growth. $(l:dragonmaid:care/injury)Help your dragon heal$(/l) first.",
       "item": "iceandfire:dragon_meal",
       "link_recipe": false
     },
@@ -25,7 +25,7 @@
       "type": "patchouli:spotlight",
       "item": "dragonmaid:wild_dragon_trial_bait",
       "link_recipe": false,
-      "text": "Use Buckthorn Dragon Meal on a stage I–IV wild dragon to feed it by hand.$(br2)Sneak and use it on the ground to set it down. Nearby wild dragons will follow the scent and eat it."
+      "text": "Use Buckthorn Dragon Meal on a stage I–IV wild dragon to feed it.$(br2)Sneak and use it on the ground to lure wild dragons. Use it with an empty main hand to pick it up. The bait can fall or be thrown by blasts and still lure dragons."
     }
   ]
 }

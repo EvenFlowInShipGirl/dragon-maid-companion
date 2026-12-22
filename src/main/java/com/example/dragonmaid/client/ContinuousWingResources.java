@@ -29,6 +29,23 @@ final class ContinuousWingResources extends SimplePreparableReloadListener<Map<R
                 result.put(mesh.model,mesh);
             } catch(Exception error) {LoggerFactory.getLogger("DragonMaidWings").warn("Keeping original wings for {}: {}",location,error.toString());}
         }
+        // Some shapes share a GEO but not the membrane's UV/anchors. Bind by profile location.
+        for (var entry:resources.listResources("wing_membranes/appearance",id ->
+                id.getNamespace().equals("dragonmaid") && id.getPath().endsWith(".json")).entrySet()) {
+            var location=entry.getKey();
+            try(var input=entry.getValue().openAsReader()) {
+                // Native swept V4 has a single painted web per panel. Keep both windings, but
+                // sample the painted UV for both sides instead of the transparent reverse strip.
+                boolean shared=location.getPath().matches("wing_membranes/appearance/native_(ice|fire|lightning)_[345]\\.json");
+                var mesh=ContinuousWingMesh.parse(JsonParser.parseReader(input).getAsJsonObject(),shared);
+                ContinuousWingMesh.require(location.getPath().equals("wing_membranes/appearance/"+mesh.id+".json"),"profile identity");
+                try(var geometry=resources.getResourceOrThrow(mesh.model).open()) {
+                    String hash=HexFormat.of().formatHex(MessageDigest.getInstance("SHA-256").digest(geometry.readAllBytes()));
+                    ContinuousWingMesh.require(hash.equals(mesh.modelHash),"model resource changed");
+                }
+                result.put(location,mesh);
+            } catch(Exception error) {LoggerFactory.getLogger("DragonMaidWings").warn("Keeping original wings for {}: {}",location,error.toString());}
+        }
         return Map.copyOf(result);
     }
     @Override protected void apply(Map<ResourceLocation,ContinuousWingMesh> prepared,ResourceManager resources,ProfilerFiller profiler) {meshes=prepared;ContinuousWingRenderType.clear();}

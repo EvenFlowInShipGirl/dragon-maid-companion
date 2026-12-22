@@ -31,7 +31,9 @@ public final class ModEntities {
 
     public static final RegistryObject<EntityType<BuckthornBait>> BUCKTHORN_BAIT =
             TYPES.register("buckthorn_bait", () -> EntityType.Builder.<BuckthornBait>of(BuckthornBait::new, MobCategory.MISC)
-                    .sized(0.6F, 0.36F).fireImmune().clientTrackingRange(8).updateInterval(10)
+                    .sized(EntityType.SHEEP.getWidth() * BuckthornBait.SIZE_RELATIVE_TO_SHEEP,
+                            EntityType.SHEEP.getHeight() * BuckthornBait.SIZE_RELATIVE_TO_SHEEP)
+                    .fireImmune().clientTrackingRange(8)
                     .build(DragonMaid.MODID + ":buckthorn_bait"));
 
     private ModEntities() {}

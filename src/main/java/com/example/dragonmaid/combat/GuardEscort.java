@@ -1,5 +1,7 @@
 package com.example.dragonmaid.combat;
 
+import com.example.dragonmaid.data.CompanionAffinity;
+import com.example.dragonmaid.data.DragonForms;
 import com.example.dragonmaid.DragonMaidConfig;
 import com.example.dragonmaid.movement.HumanoidFlight;
 import com.example.dragonmaid.movement.HumanoidHazards;
@@ -221,7 +223,7 @@ public final class GuardEscort {
             navigation.stop();
             return;
         }
-        updateOwnerMotion(owner);
+        updateOwnerMotion(owner, false);
         if (nearShelter) {
             // A close owner can still be across a wall. Hand off to the door-aware ground navigator.
             if (pathCooldown == 0 && navigation.isDone()) {
@@ -237,7 +239,7 @@ public final class GuardEscort {
 
     public void move(LivingEntity owner, LivingEntity target, BreathProfile profile, boolean pursueMelee, double clawReach) {
         if (pathCooldown > 0) pathCooldown--;
-        updateOwnerMotion(owner);
+        updateOwnerMotion(owner, target == null);
         double radius = combatMovementRadius(dragon, target);
         double ownerDistance = dragon.distanceToSqr(owner);
         if (target == null) {
@@ -447,7 +449,7 @@ public final class GuardEscort {
     }
 
     /** The goal already ticks on the server. Ignore tiny jitter, not the owner's actual walking. */
-    private void updateOwnerMotion(LivingEntity owner) {
+    private void updateOwnerMotion(LivingEntity owner, boolean idle) {
         if (motionOwner != owner) {
             motionOwner = owner;
             lastOwnerX = owner.getX();
@@ -466,7 +468,10 @@ public final class GuardEscort {
             ownerStillTicks = 0;
             if (!ownerFollowing) {
                 ownerTravel += Math.sqrt(deltaSqr);
-                if (ownerTravel >= 1.0) ownerFollowing = true;
+                double threshold = idle && patrolling && DragonForms.isHumanoid(dragon) && dragon.onGround()
+                        && !dragon.isInWaterOrBubble() && !dragon.isInLava()
+                        && CompanionAffinity.delaysPatrolReturn(dragon) ? 5.0 : 1.0;
+                if (ownerTravel >= threshold) ownerFollowing = true;
             }
         } else if (++ownerStillTicks >= 10) {
             ownerStillTicks = 10;

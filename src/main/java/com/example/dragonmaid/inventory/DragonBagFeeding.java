@@ -2,6 +2,7 @@ package com.example.dragonmaid.inventory;
 
 import com.example.dragonmaid.accessory.DragonStorage;
 import com.example.dragonmaid.accessory.DragonStorageInventory;
+import com.example.dragonmaid.data.CompanionAffinity;
 import com.example.dragonmaid.data.DragonForms;
 import com.example.dragonmaid.data.InjuryRecovery;
 import com.github.alexthe666.iceandfire.api.FoodUtils;
@@ -49,7 +50,8 @@ public final class DragonBagFeeding {
             var data = dragon.getPersistentData();
             data.putLong(LAST_BITE, now);
             data.putInt(CALM_DELAY, 80 + dragon.getRandom().nextInt(41));
-            if (dragonMeal) dragon.growDragon(1);
+            CompanionAffinity.Meal meal = dragonMeal ? CompanionAffinity.Meal.grow(dragon, 1)
+                    : CompanionAffinity.Meal.meat(dragon);
             dragon.setHunger(dragon.getHunger() + food);
             if (dragonMeal) {
                 float normal = Math.min(dragon.getHealth(), (int) (dragon.getMaxHealth() / 2F));
@@ -59,6 +61,7 @@ public final class DragonBagFeeding {
             }
             feedback(dragon, bite, dragonMeal);
             dragon.eatFoodBonus(bite);
+            meal.finish(dragon);
             return;
         }
         NO_FOOD.put(bag, new Checked(bag.revision(), slots, canGainHunger));

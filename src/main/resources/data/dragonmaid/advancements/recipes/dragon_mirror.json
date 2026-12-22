@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dragon_scales": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [ { "tag": "iceandfire:scales/dragon" } ] } },
+    "has_recipe": { "trigger": "minecraft:recipe_unlocked", "conditions": { "recipe": "dragonmaid:dragon_mirror" } }
+  },
+  "requirements": [["has_dragon_scales","has_recipe"]],
+  "rewards": { "recipes": ["dragonmaid:dragon_mirror"] }
+}

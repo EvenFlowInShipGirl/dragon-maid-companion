@@ -2,6 +2,8 @@ package com.example.dragonmaid.starter;
 
 import com.example.dragonmaid.accessory.DragonAccessories;
 import com.example.dragonmaid.data.DragonForms;
+import com.example.dragonmaid.data.GrowthRules;
+import com.example.dragonmaid.appearance.Appearance;
 import com.example.dragonmaid.item.DragonAccessoryItem;
 import com.example.dragonmaid.item.OldWorldEnderSealItem;
 import com.github.alexthe666.iceandfire.entity.EntityDragonBase;
@@ -33,9 +35,10 @@ public final class StarterSettings {
     public Form form=Form.HUMANOID;
     public int days=75,knowledge=1,species=1,color;
     public String name="";
+    public Appearance appearance = Appearance.DEFAULT;
     public final List<ItemStack> accessories=new ArrayList<>(Collections.nCopies(DragonAccessories.MAX_SLOTS,ItemStack.EMPTY));
-    public static int stage(int days){return days>=100?5:days>=75?4:days>=50?3:days>=25?2:1;}
-    public boolean canBeHuman(){return stage(days)>=3&&knowledge>=1;}
+    public static int stage(int days){return GrowthRules.stage(days);}
+    public boolean canBeHuman(){return GrowthRules.canStartHumanoid(days, knowledge);}
     public boolean isEgg(){return form==Form.EGG;}
     public int slots(){return isEgg()?0:DragonAccessories.unlockedSlots(stage(days),knowledge);}
     public static boolean isStarterAccessory(Item item) {
@@ -61,10 +64,12 @@ public final class StarterSettings {
     public CompoundTag save(){
         var n=new CompoundTag();n.putBoolean("Enabled",enabled);n.putBoolean("Horn",horn);n.putBoolean("Male",male);n.putString("Form",form.key());
         n.putInt("Days",days);n.putInt("Knowledge",knowledge);n.putInt("Species",species);n.putInt("Color",color);n.putString("Name",name);
+        appearance.save(n);
         var list=new ListTag();for(int i=0;i<accessories.size();i++)if(!accessories.get(i).isEmpty()){var item=accessories.get(i).save(new CompoundTag());item.putInt("Slot",i);list.add(item);}n.put("Accessories",list);return n;
     }
     public static StarterSettings load(CompoundTag n){
         var s=new StarterSettings();s.enabled=n.getBoolean("Enabled");s.horn=n.getBoolean("Horn");s.male=n.getBoolean("Male");
+        s.appearance = Appearance.load(n);
         s.form=switch(n.getString("Form")){
             case "human" -> Form.HUMANOID;
             case "egg" -> Form.EGG;
@@ -98,6 +103,7 @@ public final class StarterSettings {
         if(d==null)throw new IllegalStateException("Starting dragon type unavailable");
         d.setTame(true);d.setOwnerUUID(owner);d.setCustomName(name.isBlank()?Component.translatable("starter.dragonmaid.default_name"):Component.literal(name));
         d.setGender(male);d.setVariant(color);d.setAgeInDays(days);d.growDragon(0);d.setHunger(100);
+        Appearance.set(d, appearance);
         var state=DragonForms.state(d);state.dragonmaid$setKnowledge(switch(knowledge){case 1->300;case 2->1000;case 3->2500;default->0;});state.dragonmaid$setKnowledgeLevel(knowledge);
         state.dragonmaid$setHumanoid(form==Form.HUMANOID&&canBeHuman());d.setCommand(2);d.setOrderedToSit(false);d.setInSittingPose(false);
         var inventory=state.dragonmaid$getAccessories();

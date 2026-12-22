@@ -1,11 +1,10 @@
 package com.example.dragonmaid.item;
 
 import com.example.dragonmaid.DragonMaid;
-import com.example.dragonmaid.combat.KatanaCharge;
+import com.example.dragonmaid.combat.WeaponRules;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.contents.TranslatableContents;
-import net.minecraft.util.Mth;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
@@ -41,10 +40,6 @@ public final class BladeEnchantments {
     public static final RegistryObject<Enchantment> QUICK_DRAW =
             ENCHANTMENTS.register("quick_draw", () -> new BladeEnchantment(KATANA));
 
-    private static final float[] WINDSTEP_SPEED = {KatanaCharge.CHARGING_MOVE_SCALE, .60F, .90F, 1.20F};
-    private static final float[] SECOND_CHANCE_PROBABILITY = {0F, .125F, .25F, .35F};
-    private static final float[] DEFLECTION_PROBABILITY = {0F, .15F, .30F, .50F};
-
     private BladeEnchantments() {}
 
     public static void register(IEventBus bus) {
@@ -53,7 +48,7 @@ public final class BladeEnchantments {
 
     public static float chargeMovement(ItemStack katana) {
         int level = EnchantmentHelper.getItemEnchantmentLevel(WINDSTEP.get(), katana);
-        return WINDSTEP_SPEED[Mth.clamp(level, 0, WINDSTEP_SPEED.length - 1)];
+        return WeaponRules.chargeMovement(level);
     }
 
     public static boolean hasWindstep(ItemStack katana) {
@@ -62,21 +57,21 @@ public final class BladeEnchantments {
 
     public static int chargeStageTicks(ItemStack katana) {
         int level = EnchantmentHelper.getItemEnchantmentLevel(QUICK_DRAW.get(), katana);
-        return KatanaCharge.STAGE_TICKS - 4 * Mth.clamp(level, 0, 3);
+        return WeaponRules.chargeStageTicks(level);
     }
 
     public static float counterChance(ItemStack longsword) {
         int level = EnchantmentHelper.getItemEnchantmentLevel(SECOND_CHANCE.get(), longsword);
-        return SECOND_CHANCE_PROBABILITY[Mth.clamp(level, 0, SECOND_CHANCE_PROBABILITY.length - 1)];
+        return WeaponRules.counterChance(level);
     }
 
     public static int parryBonusTicks(ItemStack longsword) {
-        return 5 * Mth.clamp(EnchantmentHelper.getItemEnchantmentLevel(STEADY_GUARD.get(), longsword), 0, 3);
+        return WeaponRules.parryBonusTicks(EnchantmentHelper.getItemEnchantmentLevel(STEADY_GUARD.get(), longsword));
     }
 
     public static float deflectionChance(ItemStack longsword) {
         int level = EnchantmentHelper.getItemEnchantmentLevel(DEFLECTION.get(), longsword);
-        return DEFLECTION_PROBABILITY[Mth.clamp(level, 0, DEFLECTION_PROBABILITY.length - 1)];
+        return WeaponRules.deflectionChance(level);
     }
 
     @SubscribeEvent(priority = EventPriority.LOWEST)
@@ -97,7 +92,7 @@ public final class BladeEnchantments {
             super(Rarity.RARE, category, new EquipmentSlot[]{EquipmentSlot.MAINHAND});
         }
 
-        @Override public int getMaxLevel() { return 3; }
+        @Override public int getMaxLevel() { return WeaponRules.MAX_ENCHANTMENT_LEVEL; }
         @Override public int getMinCost(int level) { return 10 + 8 * (level - 1); }
         @Override public int getMaxCost(int level) { return getMinCost(level) + 20; }
     }

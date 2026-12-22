@@ -29,7 +29,7 @@ public abstract class DragonLogicMixin {
 
     @Inject(method = "updateDragonAttack", at = @At("HEAD"), cancellable = true)
     private void dragonmaid$attacks(CallbackInfo ci) {
-        if (DragonForms.isHumanoid(dragon)) {
+        if (DragonForms.isHumanoid(dragon) || com.example.dragonmaid.combat.BondRescueGoal.sweeping(dragon)) {
             ci.cancel();
         } else if (dragon.level() instanceof ServerLevel level
                 && dragon.getAnimation() == EntityDragonBase.ANIMATION_TAILWHACK

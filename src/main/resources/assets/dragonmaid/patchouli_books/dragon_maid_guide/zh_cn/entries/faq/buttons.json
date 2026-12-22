@@ -7,7 +7,7 @@
     {
       "type": "dragonmaid:first_page_title",
       "title": "切换面板",
-      "text": "伙伴面板有“详细信息”“龙的装备”和“$(l:dragonmaid:learning/books)知识等级$(/l)”三个页签；当前页签会暗下来，点击其他页签即可切换。$(br2)龙一阶自带一格饰品栏，三阶再添一格；知识一级、二级、三级各添一格，最多五格。"
+      "text": "在伙伴面板右侧切换页签。想教龙读书，选「$(l:dragonmaid:learning/books)知识等级$(/l)」。想看好感度，选「$(l:dragonmaid:care/relationship)伙伴关系$(/l)」。$(br2)一阶有一格饰品栏，三阶再添一格。知识每升一级再添一格，最多五格。"
     },
     {
       "type": "patchouli:text",

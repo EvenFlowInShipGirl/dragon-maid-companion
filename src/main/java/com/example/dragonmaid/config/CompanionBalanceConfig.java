@@ -14,14 +14,13 @@ public final class CompanionBalanceConfig {
     public static ForgeConfigSpec.DoubleValue MAX_HEALTH, MAX_ATTACK, MELEE_MULTIPLIER, HUMANOID_HEALTH_MULTIPLIER;
     public static ForgeConfigSpec.DoubleValue FIRE_DAMAGE, ICE_DAMAGE, LIGHTNING_DAMAGE;
     public static ForgeConfigSpec.DoubleValue SCALE_CHANCE, MOVEMENT_MULTIPLIER, KNOCKBACK_CAP;
-    public static ForgeConfigSpec.BooleanValue LIMIT_ARMOR_GROWTH;
 
     public record Values(int fullGrowthDays, double maxHealth, double maxAttack, double meleeMultiplier,
-                         boolean limitArmorGrowth, double fireDamage, double iceDamage, double lightningDamage,
+                         double fireDamage, double iceDamage, double lightningDamage,
                          double scaleChance, int visualAge, int movementAge, double movementMultiplier,
                          double knockbackCap, double humanoidHealthMultiplier) {}
 
-    private static final Values DEFAULTS = new Values(125, 0, 0, 1, true, 1, 1, 1, 1, 10, 10, 1.10, .66, 1);
+    private static final Values DEFAULTS = new Values(125, 0, 0, 1, 1, 1, 1, 1, 10, 10, 1.10, .66, 1);
     private static volatile Values active = DEFAULTS;
     private static volatile boolean captured;
     private CompanionBalanceConfig() {}
@@ -44,9 +43,6 @@ public final class CompanionBalanceConfig {
         MAX_ATTACK = b.comment("Base melee endpoint before companionDamage.meleeMultiplier, weapons and accessories.",
                         "0 inherits IAF's maximumDamage (1 + dragonAttackDamage).")
                 .translation("config.dragonmaid.maximumBaseMeleeDamage").worldRestart().defineInRange("maximumBaseMeleeDamage", 0.0, 0.0, 1000000.0);
-        LIMIT_ARMOR_GROWTH = b.comment("Cap OWNED dragons' innate armor growth at fullGrowthDays (normally 20 innate armor).",
-                        "False preserves IAF's uncapped age-based innate armor. Equipment and accessory armor are separate; wild dragons are untouched.")
-                .translation("config.dragonmaid.limitInnateArmorGrowth").worldRestart().define("limitInnateArmorGrowth", true);
         b.pop();
 
         b.comment("Final outgoing elemental damage multipliers for owned dragons: native, humanoid, miniature and charge attacks.",
@@ -89,7 +85,7 @@ public final class CompanionBalanceConfig {
     /** Also used by isolated tests to exercise exactly the world-loading capture path. */
     public static void capture() {
         active = new Values(FULL_GROWTH_DAYS.get(), MAX_HEALTH.get(), MAX_ATTACK.get(), MELEE_MULTIPLIER.get(),
-                LIMIT_ARMOR_GROWTH.get(), FIRE_DAMAGE.get(), ICE_DAMAGE.get(), LIGHTNING_DAMAGE.get(),
+                FIRE_DAMAGE.get(), ICE_DAMAGE.get(), LIGHTNING_DAMAGE.get(),
                 SCALE_CHANCE.get(), VISUAL_AGE.get(), MOVEMENT_AGE.get(), MOVEMENT_MULTIPLIER.get(), KNOCKBACK_CAP.get(),
                 HUMANOID_HEALTH_MULTIPLIER.get());
         captured = true;

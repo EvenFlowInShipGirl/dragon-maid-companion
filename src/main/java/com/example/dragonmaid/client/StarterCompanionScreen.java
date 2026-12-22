@@ -4,6 +4,7 @@ import com.example.dragonmaid.starter.*;
 import com.example.dragonmaid.starter.StarterSettings.Form;
 import com.example.dragonmaid.accessory.DragonAccessories;
 import com.example.dragonmaid.data.DragonForms;
+import com.example.dragonmaid.appearance.Appearance;
 import com.github.alexthe666.iceandfire.entity.EntityDragonBase;
 import com.mojang.blaze3d.platform.Lighting;
 import com.mojang.blaze3d.vertex.PoseStack;
@@ -43,6 +44,7 @@ public final class StarterCompanionScreen extends Screen {
     private final List<Button> accessoryButtons=new ArrayList<>();
     private int left,right,contentWidth,previewWidth,gridY,rowHeight;
     private Button form;
+    private final WardrobeControls.Camera wardrobeCamera=new WardrobeControls.Camera();
     public StarterCompanionScreen(CreateWorldScreen parent){
         super(text("title"));this.parent=parent;limits=StarterConfig.limits(true);draft=((StarterWorldOptions)parent).dragonmaid$starter().copy();draft.normalize(limits);
     }
@@ -53,6 +55,10 @@ public final class StarterCompanionScreen extends Screen {
         int panel=Math.min(width-24,660);left=(width-panel)/2;previewWidth=Math.max(78,(int)(panel*.3));right=left+previewWidth+12;contentWidth=panel-previewWidth-12;
         gridY=91;rowHeight=Math.max(34,Math.min(58,(height-128)/3));int half=(contentWidth-10)/2;
         boolean egg=draft.isEgg();
+        if(category==1 && !egg) {
+            gridY=height<260?83:90;
+            rowHeight=Math.min(46,Math.max(33,(height-176)/2));
+        }
         addRenderableWidget(Button.builder(text("attributes"),b->{commitInputs();category=0;page=0;rebuildWidgets();}).bounds(right,32,half,20).build());
         addRenderableWidget(Button.builder(text("appearance"),b->{commitInputs();category=1;page=0;rebuildWidgets();}).bounds(right+half+10,32,half,20).build());
         addRenderableWidget(Button.builder(text(draft.enabled?"enabled":"disabled"),b->{commitInputs();draft.enabled=!draft.enabled;rebuildWidgets();}).bounds(right,61,contentWidth,20).build());
@@ -78,8 +84,34 @@ public final class StarterCompanionScreen extends Screen {
             label(text("name"),0,1);name=new EditBox(font,right,gridY+rowHeight+12,contentWidth,20,text("name"));name.setMaxLength(48);
             name.setValue(egg?"":draft.name);name.setHint(egg?Component.literal("—"):text("default_name"));
             name.active=!egg;name.setEditable(!egg);name.setResponder(v->{draft.name=v;previewDirty=true;});addRenderableWidget(name);
+            if(!egg) {
+                if(draft.species!=RANDOM) previewSpecies=draft.species;
+                if(draft.color!=RANDOM) previewColor=draft.color;
+                int y=gridY+rowHeight+36;
+                if(height-y>122) {
+                    labels.add(WardrobeControls.text("title"));labelPositions.add(new int[]{right,y+3});y+=16;
+                }
+                String target=Appearance.key(previewSpecies,draft.male,StarterSettings.stage(draft.days),previewColor);
+                WardrobeControls.grid(this::addRenderableWidget,right,y,contentWidth,height-31-y,target,draft.appearance,
+                        (slot,id)->{
+                            commitInputs();draft.appearance=draft.appearance.with(slot,id);
+                            if(!wardrobeCamera.manual) wardrobeCamera.aim(slot);
+                            rebuildWidgets();
+                        },slot->{
+                            commitInputs();rebuildPreview();
+                            if(preview!=null) minecraft.setScreen(WardrobeScreen.choose(this,preview,slot,wardrobeCamera));
+                        });
+            }
         }
         int footer=height-28;
+        if(category==1 && !egg) {
+            int w=Math.min(116,previewWidth);
+            addRenderableWidget(new WardrobeControls.PartButton(left+(previewWidth-w)/2,footer,w,20,
+                    WardrobeControls.text("thanks"),null,b->{
+                        commitInputs();
+                        minecraft.setScreen(new WardrobeThanksScreen(this));
+                    }));
+        }
         var previous=addRenderableWidget(Button.builder(Component.literal("<"),b->{commitInputs();page--;rebuildWidgets();}).bounds(right,footer,24,20).build());previous.active=category==0&&page>0;
         var next=addRenderableWidget(Button.builder(Component.literal(">"),b->{commitInputs();page++;rebuildWidgets();}).bounds(right+76,footer,24,20).build());next.active=!egg&&category==0&&page<1;
         addRenderableWidget(Button.builder(Component.translatable("gui.done"),b->onClose()).bounds(right+contentWidth-76,footer,76,20).build());
@@ -158,7 +190,15 @@ public final class StarterCompanionScreen extends Screen {
         if(knowledge!=null&&knowledge.active){knowledge.tick();if(!knowledge.isFocused()&&!knowledge.getValue().equals(Integer.toString(draft.knowledge))){draft.knowledge=limits.knowledge(number(knowledge,draft.knowledge));knowledge.setValue(Integer.toString(draft.knowledge));changed();}}
         if(name!=null)name.tick();if(preview!=null)preview.tickCount++;
     }
-    @Override public boolean keyPressed(int key,int scan,int modifiers){if(key==257||key==335){commitInputs();changed();setFocused(null);return true;}return super.keyPressed(key,scan,modifiers);}
+    @Override public boolean keyPressed(int key,int scan,int modifiers){if((key==257||key==335) && getFocused() instanceof EditBox){commitInputs();changed();setFocused(null);return true;}return super.keyPressed(key,scan,modifiers);}
+    @Override public boolean mouseDragged(double x,double y,int button,double dx,double dy) {
+        if(category==1 && !draft.isEgg() && button==0 && wardrobeCamera.contains(x,y)) {wardrobeCamera.drag(dx,dy);return true;}
+        return super.mouseDragged(x,y,button,dx,dy);
+    }
+    @Override public boolean mouseScrolled(double x,double y,double delta) {
+        if(category==1 && !draft.isEgg() && wardrobeCamera.contains(x,y)) {wardrobeCamera.wheel(delta);return true;}
+        return super.mouseScrolled(x,y,delta);
+    }
     private void renderPreview(GuiGraphics graphics, int mouseX, int mouseY, float partial) {
         rebuildPreview();
         int top = 61, bottom = height - 34;
@@ -180,6 +220,10 @@ public final class StarterCompanionScreen extends Screen {
             return;
         }
         if (preview == null) return;
+        if (category==1) {
+            wardrobeCamera.render(graphics,preview,draft.appearance,left,top,previewWidth,bottom-top,partial);
+            return;
+        }
         float turn = (float)Math.atan((centerX - mouseX) / 40.0);
         float pitch = (float)Math.atan((centerY - mouseY) / 40.0) * 20;
         float bodyYaw = 180 + turn * 20;

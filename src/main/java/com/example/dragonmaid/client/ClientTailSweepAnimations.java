@@ -113,6 +113,8 @@ public final class ClientTailSweepAnimations {
         var frame = frame(dragon, partial);
         // The jumping entity keeps facing its target while descending. Its authored
         // Root rotation supplies the spin; never freeze its world-facing to takeoff yaw.
-        return frame == null || frame.armed() ? ordinaryYaw : Mth.rotLerp(1 - frame.weight(), frame.yaw(), ordinaryYaw);
+        // Rescue sweeps also track the attacker's position until contact.
+        return frame == null || frame.armed() || frame.motion().rescue()
+                ? ordinaryYaw : Mth.rotLerp(1 - frame.weight(), frame.yaw(), ordinaryYaw);
     }
 }

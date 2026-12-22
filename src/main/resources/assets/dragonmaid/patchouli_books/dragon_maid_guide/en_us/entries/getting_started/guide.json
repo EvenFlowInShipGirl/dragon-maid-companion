@@ -2,7 +2,7 @@
   "name": "A Keeper's Handbook",
   "icon": "dragonmaid:dragon_maid_guide",
   "category": "dragonmaid:getting_started",
-  "sortnum": 1,
+  "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:spotlight",

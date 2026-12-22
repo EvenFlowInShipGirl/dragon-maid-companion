@@ -25,6 +25,7 @@ public final class DragonMaidConfig {
     public static final ForgeConfigSpec.IntValue ROAR_COOLDOWN;
     public static final ForgeConfigSpec.DoubleValue GUARD_COMBAT_RADIUS;
     public static final ForgeConfigSpec.DoubleValue GUARD_TELEPORT_DISTANCE;
+    public static final ForgeConfigSpec.DoubleValue RESCUE_SWEEP_DAMAGE, RESCUE_SWEEP_KNOCKBACK;
     public static final ForgeConfigSpec.IntValue MATURE_SCALES;
     public static final ForgeConfigSpec.DoubleValue LONGSWORD_GUARD_DELAY;
     public static final ForgeConfigSpec.DoubleValue LONGSWORD_PARRY_WINDOW;
@@ -79,6 +80,10 @@ public final class DragonMaidConfig {
         GUARD_TELEPORT_DISTANCE = b.comment("Escort distance from the owner that triggers safe pet-style teleport attempts.",
                         "The effective threshold is at least guardCombatRadius + 1.")
                 .translation("config.dragonmaid.guardTeleportDistance").defineInRange("guardTeleportDistance", 16.0, 6.0, 64.0);
+        RESCUE_SWEEP_DAMAGE = b.comment("Base melee damage multiplier for a full-affinity rescue sweep.")
+                .translation("config.dragonmaid.rescueSweepDamage").defineInRange("rescueSweepDamage", 3.0, 0.0, 20.0);
+        RESCUE_SWEEP_KNOCKBACK = b.comment("Knockback multiplier for a full-affinity rescue sweep.")
+                .translation("config.dragonmaid.rescueSweepKnockback").defineInRange("rescueSweepKnockback", 3.0, 0.0, 20.0);
         b.push("matureShedding");
         MATURE_SCALES = b.comment("Scales per successful NEW growth day after companionGrowth.fullGrowthDays. Zero disables shedding.")
                 .translation("config.dragonmaid.matureScalesPerDay").worldRestart().defineInRange("matureScalesPerDay", 1, 0, 16);

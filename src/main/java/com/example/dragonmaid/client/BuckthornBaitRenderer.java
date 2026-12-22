@@ -28,7 +28,7 @@ public final class BuckthornBaitRenderer extends EntityRenderer<BuckthornBait> {
     private BuckthornBaitRenderer(EntityRendererProvider.Context context) {
         super(context);
         blocks = context.getBlockRenderDispatcher();
-        shadowRadius = .22F;
+        shadowRadius = .82F;
     }
 
     @SubscribeEvent
@@ -46,6 +46,7 @@ public final class BuckthornBaitRenderer extends EntityRenderer<BuckthornBait> {
                        MultiBufferSource buffers, int light) {
         pose.pushPose();
         pose.mulPose(Axis.YP.rotationDegrees(-yaw));
+        pose.scale(BuckthornBait.MODEL_SCALE, BuckthornBait.MODEL_SCALE, BuckthornBait.MODEL_SCALE);
         pose.translate(-.5, 0, -.5);
         var model = blocks.getBlockModelShaper().getModelManager().getModel(MODEL);
         blocks.getModelRenderer().renderModel(pose.last(), buffers.getBuffer(Sheets.cutoutBlockSheet()), null,

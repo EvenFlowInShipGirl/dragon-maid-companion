@@ -1,5 +1,6 @@
 package com.example.dragonmaid.item;
 
+import com.example.dragonmaid.accessory.AccessoryRules;
 import com.github.alexthe666.iceandfire.entity.EntityDragonBase;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
@@ -34,11 +35,11 @@ public final class SustainingAccessoryItem extends DragonAccessoryItem {
     }
 
     static int wardingArmorBonus(EntityDragonBase dragon) {
-        return 4 - wardingToughnessBonus(dragon);
+        return AccessoryRules.wardingArmor(dragon.getDragonStage());
     }
 
     static int wardingToughnessBonus(EntityDragonBase dragon) {
-        return Math.max(0, Math.min(5, dragon.getDragonStage()) - 2);
+        return AccessoryRules.wardingToughness(dragon.getDragonStage());
     }
 
     @Override public boolean regeneratesHealth(ItemStack stack, EntityDragonBase dragon) {

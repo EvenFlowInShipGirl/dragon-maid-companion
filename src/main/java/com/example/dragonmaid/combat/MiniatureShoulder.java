@@ -10,7 +10,6 @@ import com.github.alexthe666.iceandfire.entity.EntityGorgon;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
-import net.minecraft.world.entity.monster.Enemy;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.util.Mth;
 import net.minecraft.server.level.ServerPlayer;
@@ -87,8 +86,9 @@ public final class MiniatureShoulder {
         long now = level.getGameTime();
         Nearby nearby = NEARBY.get(owner);
         if (nearby == null || now < nearby.sampled() || now - nearby.sampled() >= 10 || range > nearby.range()) {
-            List<UUID> attackers = level.getEntitiesOfClass(Mob.class, owner.getBoundingBox().inflate(range + 2),
-                    mob -> mob instanceof Enemy || threatensOwnerOrPet(mob, owner)).stream().map(Mob::getUUID).toList();
+            // The carrier's nearby cache is shared, but each perched dragon has its own rules.
+            List<UUID> attackers = level.getEntitiesOfClass(Mob.class, owner.getBoundingBox().inflate(range + 2))
+                    .stream().map(Mob::getUUID).toList();
             nearby = new Nearby(now, range, attackers);
             NEARBY.put(owner, nearby);
         }
@@ -96,7 +96,7 @@ public final class MiniatureShoulder {
         double bestDistance = reach;
         for (UUID id : nearby.threats()) {
             if (level.getEntity(id) instanceof Mob mob
-                    && (threatensOwnerOrPet(mob, owner) || mob instanceof Enemy
+                    && (threatensOwnerOrPet(mob, owner) || HumanoidTargetGoal.patrolCandidate(dragon, mob)
                         && DragonForms.state(dragon).dragonmaid$getKnowledgeLevel() >= 1)
                     && eligible(dragon, mob, bestDistance)) {
                 best = mob;

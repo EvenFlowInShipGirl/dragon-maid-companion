@@ -42,6 +42,7 @@ final class IceFemaleModel extends GeoModel<IceFemaleAnimatable> {
             asset("animations/shared/dragon_shared.breath_followup.animation.json"),
             asset("animations/breath/fire_ice/dragon_fire_ice.breath_first.animation.json"),
             asset("animations/shared/dragon_shared.tail_sweep.animation.json"),
+            asset("animations/shared/dragon_shared.rescue_giant_tail.animation.json"),
             asset("animations/shared/dragon_shared.armed_tail_spin.animation.json"),
             asset("animations/shared/dragon_shared.waterfowl_blade_tail.animation.json"),
             asset("animations/shared/dragon_lightning.wing_thrust.animation.json"),
@@ -66,6 +67,7 @@ final class IceFemaleModel extends GeoModel<IceFemaleAnimatable> {
     private final ResourceLocation[] animationFallbacks;
     private final HumanoidModel<EntityDragonBase> vanillaPose;
     private SharedAnimationPose rig;
+    WardrobeWings.Rest wingRest;
     private float[] targetPose, walkPose, eyePose, legacyTailPose, legacyTailWalkPose;
     private final Map<EntityDragonBase, SharedAnimationPose.Transition> transitions = new WeakHashMap<>();
     private final Map<EntityDragonBase, BreathPoseLayer> breathLayers = new WeakHashMap<>();
@@ -178,6 +180,7 @@ final class IceFemaleModel extends GeoModel<IceFemaleAnimatable> {
     void clearWorldState() {
         heldItemsStowed = false;
         tridentPose = false;
+        wingRest = null;
         airTridentPose = false;
         airTridentReleased = false;
         tridentGripZ = 0;
@@ -194,6 +197,7 @@ final class IceFemaleModel extends GeoModel<IceFemaleAnimatable> {
 
     @Override public void setCustomAnimations(IceFemaleAnimatable animatable, long instanceId,
             AnimationState<IceFemaleAnimatable> state) {
+        wingRest = null;
         tridentPose = false;
         airTridentPose = false;
         airTridentReleased = false;
@@ -298,6 +302,8 @@ final class IceFemaleModel extends GeoModel<IceFemaleAnimatable> {
         int mode;
         boolean locomotionEyes = false;
         if (sleepPose) {
+            if(state.getController() instanceof IceFemaleAnimatable.SleepController clock)
+                wingRest=clock.wings(assets.kneelingSleep());
             // GeckoLib has evaluated the sleep sequence, including its authored Root.
             // Blending from the previous final pose also fades out the procedural tail.
             rig.capture(targetPose);
@@ -416,6 +422,7 @@ final class IceFemaleModel extends GeoModel<IceFemaleAnimatable> {
                 case EXIT -> sitExit;
                 default -> throw new IllegalStateException("Inactive sitting pose");
             };
+            wingRest=WardrobeWings.Rest.of(animation,sit.tick());
             if (sit.phase() == SitTimeline.Phase.LOOP) rig.sample(animation, sit.tick(), targetPose);
             else rig.sampleOnce(animation, sit.tick(), targetPose);
             if (seatedForge && forgeFrame != null) {
